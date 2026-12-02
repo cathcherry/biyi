@@ -10,7 +10,7 @@ import { ERROR_TYPES, gradeFromErrors, type ErrorId } from '../pedagogy/errors';
 import { speak, ttsAvailable, chineseVoices } from '../audio/tts';
 import { gloss, homophoneCount, isHan, STRUCTURES, type Lexicon } from '../data/store';
 import type { WordEntry } from '../data/types';
-import { makeItem } from '../pedagogy/session';
+import { exposureOf, makeItem } from '../pedagogy/session';
 import { PhotoCapture } from './Photos';
 import { Kbd, useHotkeys, useScrollTop } from '../components/hotkeys';
 
@@ -76,7 +76,19 @@ function Runner({ s }: { s: SessionState }) {
       if (!p.session) return p;
       const items = p.session.items.slice();
       items[p.session.idx] = { ...items[p.session.idx], done: true, result: gradeFromErrors(errors) };
-      if (retry) items.splice(Math.min(items.length, p.session.idx + 4), 0, retry);
+      if (retry) {
+        // re-ask the failed character a few items later, at a place where neither its context word
+        // reveals an upcoming target nor a recent item displayed it
+        const exp = (x: SessionItem) => exposureOf(lx, x);
+        const r = exp(retry);
+        let at = Math.min(items.length, p.session.idx + 4);
+        for (let k = at; k <= Math.min(items.length, at + 6); k++) {
+          const before = items.slice(Math.max(p.session.idx + 1, k - 3), k).some((x) => exp(x).shown.some((ch) => r.targets.includes(ch) && ch !== retry.c));
+          const after = items.slice(k, k + 3).some((x) => r.shown.some((ch) => exp(x).targets.includes(ch)));
+          if (!before && !after) { at = k; break; }
+        }
+        items.splice(at, 0, retry);
+      }
       return { ...p, session: { ...p.session, items, idx: p.session.idx + 1 } };
     });
   };
@@ -87,7 +99,8 @@ function Runner({ s }: { s: SessionState }) {
     const ms = Date.now() - started.current;
     record(item.c, item, errors, { wrote: wrote || undefined, conf: conf || undefined, note: note || undefined, cued: hints.length > 0, hints: hints.length ? hints : undefined, media: photo ? { id: photo } : undefined }, ms);
     for (const o of others) record(o, { mode: item.mode, word: item.word, sentenceId: item.sentenceId }, ['forgot'], { note: L('na mesma resposta de ', 'in the same answer as ') + item.c });
-    const retry = g <= 1 && !item.retry ? makeItem(lx, item.c, progress, Math.random() < 0.5 ? 'visual' : 'word', { retry: true }) : undefined;
+    const pending = new Set(s.items.slice(s.idx + 1).map((x) => x.c));
+    const retry = g <= 1 && !item.retry ? makeItem(lx, item.c, progress, Math.random() < 0.5 ? 'visual' : 'word', { retry: true }, pending) : undefined;
     advance(retry);
   };
 

@@ -9,6 +9,7 @@ import { safeGloss } from './Session';
 import { candidateWords } from '../pedagogy/session';
 import { gloss } from '../data/store';
 import { Kbd, useHotkeys, useScrollTop } from '../components/hotkeys';
+import { spread } from '../pedagogy/order';
 import { levelLabel, levelsOf } from '../data/curriculum';
 
 export const DIAG_LEVELS = [
@@ -60,7 +61,19 @@ function RecallDiag({ level, batch }: { level: number; batch: number }) {
   const { lx, progress, setDiagnosis, L, lang } = useApp();
   const [round, setRound] = useState(0);
   // the queue is fixed for the duration of a batch, recomputed for the next one
-  const queue = useMemo(() => lx.chars.filter((e) => e.lv === level && progress.chars[e.c]?.diag === undefined).slice(0, batch).map((e) => e.c), [level, batch, round]);
+  // context words avoid other characters of this batch, and the order keeps any character that was
+  // displayed (cue or revealed answer) away from the next items where it is the hidden target
+  const plan = useMemo(() => {
+    const cs = lx.chars.filter((e) => e.lv === level && progress.chars[e.c]?.diag === undefined).slice(0, batch).map((e) => e.c);
+    const avoid = new Set(cs);
+    const withWords = cs.map((c) => {
+      const all = candidateWords(lx, c, [level, 7]);
+      const clean = all.filter((w) => ![...w.s].some((ch) => ch !== c && avoid.has(ch)));
+      return { c, w: (clean.length ? clean : all)[0] };
+    });
+    return spread(withWords, (x) => ({ targets: [x.c], shown: x.w ? [...x.w.s] : [x.c] }));
+  }, [level, batch, round]);
+  const queue = plan.map((x) => x.c);
   const [i, setI] = useState(0);
   const [shown, setShown] = useState(false);
   const [last, setLast] = useState<string | null>(null);
@@ -88,7 +101,7 @@ function RecallDiag({ level, batch }: { level: number; batch: number }) {
     </div>
   );
   const e = lx.byChar.get(c)!;
-  const w = candidateWords(lx, c, [level, 7])[0];
+  const w = plan[i].w;
   return (
     <div className={`diag-card compact ${shown ? 'shown' : ''}`} ref={card}>
       <div className="diag-top muted small">

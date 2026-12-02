@@ -7,6 +7,7 @@ import type { Progress } from '../progress/model';
 import { dayKey } from '../progress/model';
 import type { Competency, PersonalItem, VocabAttempt } from '../progress/knowledge';
 import type { Lexicon } from '../data/store';
+import { spread } from './order';
 
 export interface VocabExercise {
   id: string;
@@ -104,7 +105,9 @@ export function buildVocabSession(lx: Lexicon, progress: Progress, path: Learnin
     if (it.srs?.[comp] && it.srs[comp]!.due > Date.now() + DAY / 2 && !keys) continue;
     tasks.push({ key: it.key, comp, ex: exerciseFor(comp, lx, it), why: it.priority && it.priority >= 2 ? 'priority' : 'path' });
   }
-  return tasks;
+  // words sharing characters (环境 / 处境) are kept apart: revealing one must not give away the next
+  const chars = (t: VocabTask) => [...(progress.items[t.key]?.form || '')].filter((c) => lx.byChar.has(c));
+  return spread(tasks, (t) => ({ targets: chars(t), shown: chars(t) }));
 }
 
 function exerciseFor(comp: Competency, lx: Lexicon, it?: PersonalItem): string {
