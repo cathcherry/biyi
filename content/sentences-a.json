@@ -1,0 +1,1822 @@
+[
+ {
+  "target": "出租车",
+  "zh": "下雨了，我们坐出租车去机场吧。",
+  "py": "Xià yǔ le, wǒmen zuò chūzūchē qù jīchǎng ba.",
+  "pt": "Está chovendo, vamos de táxi para o aeroporto.",
+  "level": 1
+ },
+ {
+  "target": "打电话",
+  "zh": "我今天晚上要给妈妈打电话。",
+  "py": "Wǒ jīntiān wǎnshang yào gěi māma dǎ diànhuà.",
+  "pt": "Hoje à noite vou telefonar para a minha mãe.",
+  "level": 1
+ },
+ {
+  "target": "电脑",
+  "zh": "我的电脑坏了，不能上网。",
+  "py": "Wǒ de diànnǎo huài le, bù néng shàngwǎng.",
+  "pt": "Meu computador quebrou, não consigo acessar a internet.",
+  "level": 1
+ },
+ {
+  "target": "电视",
+  "zh": "吃完晚饭，一家人坐在一起看电视。",
+  "py": "Chī wán wǎnfàn, yìjiārén zuò zài yìqǐ kàn diànshì.",
+  "pt": "Depois do jantar, a família toda se senta junta para ver televisão.",
+  "level": 1
+ },
+ {
+  "target": "电影",
+  "zh": "周末我们一起去看电影吧。",
+  "py": "Zhōumò wǒmen yìqǐ qù kàn diànyǐng ba.",
+  "pt": "No fim de semana vamos juntos ver um filme.",
+  "level": 1
+ },
+ {
+  "target": "飞机",
+  "zh": "我们坐飞机去北京，两个小时就到了。",
+  "py": "Wǒmen zuò fēijī qù Běijīng, liǎng gè xiǎoshí jiù dào le.",
+  "pt": "Fomos de avião para Pequim e chegamos em apenas duas horas.",
+  "level": 1
+ },
+ {
+  "target": "汉语",
+  "zh": "我下个月要参加汉语水平考试。",
+  "py": "Wǒ xià gè yuè yào cānjiā Hànyǔ Shuǐpíng Kǎoshì.",
+  "pt": "No mês que vem vou fazer o Exame de Proficiência em Língua Chinesa (HSK).",
+  "level": 1
+ },
+ {
+  "target": "米饭",
+  "zh": "中国南方人喜欢吃米饭。",
+  "py": "Zhōngguó nánfāng rén xǐhuan chī mǐfàn.",
+  "pt": "Os chineses do sul gostam de comer arroz.",
+  "level": 1
+ },
+ {
+  "target": "朋友",
+  "zh": "他是我小时候最好的朋友。",
+  "py": "Tā shì wǒ xiǎo shíhou zuì hǎo de péngyou.",
+  "pt": "Ele é o meu melhor amigo de infância.",
+  "level": 1
+ },
+ {
+  "target": "苹果",
+  "zh": "这个苹果又大又红。",
+  "py": "Zhège píngguǒ yòu dà yòu hóng.",
+  "pt": "Esta maçã é grande e vermelha.",
+  "level": 1
+ },
+ {
+  "target": "睡觉",
+  "zh": "太晚了，快去睡觉吧。",
+  "py": "Tài wǎn le, kuài qù shuìjiào ba.",
+  "pt": "Já está muito tarde, vá dormir logo.",
+  "level": 1
+ },
+ {
+  "target": "医院",
+  "zh": "他生病了，现在在医院。",
+  "py": "Tā shēngbìng le, xiànzài zài yīyuàn.",
+  "pt": "Ele ficou doente e agora está no hospital.",
+  "level": 1
+ },
+ {
+  "target": "椅子",
+  "zh": "这把椅子太高了，坐着不舒服。",
+  "py": "Zhè bǎ yǐzi tài gāo le, zuò zhe bù shūfu.",
+  "pt": "Esta cadeira é alta demais, não é confortável sentar nela.",
+  "level": 1
+ },
+ {
+  "target": "桌子",
+  "zh": "我把书放在桌子上了。",
+  "py": "Wǒ bǎ shū fàng zài zhuōzi shang le.",
+  "pt": "Coloquei o livro em cima da mesa.",
+  "level": 1
+ },
+ {
+  "target": "学校",
+  "zh": "我家离学校很近，走路十分钟。",
+  "py": "Wǒ jiā lí xuéxiào hěn jìn, zǒulù shí fēnzhōng.",
+  "pt": "Minha casa fica perto da escola, a dez minutos a pé.",
+  "level": 1
+ },
+ {
+  "target": "水果",
+  "zh": "我每天都吃很多水果，比如苹果和西瓜。",
+  "py": "Wǒ měi tiān dōu chī hěn duō shuǐguǒ, bǐrú píngguǒ hé xīguā.",
+  "pt": "Como muitas frutas todos os dias, como maçã e melancia.",
+  "level": 1
+ },
+ {
+  "target": "认识",
+  "zh": "我们是在北京认识的。",
+  "py": "Wǒmen shì zài Běijīng rènshi de.",
+  "pt": "Nós nos conhecemos em Pequim.",
+  "level": 1
+ },
+ {
+  "target": "漂亮",
+  "zh": "她今天打扮得很漂亮。",
+  "py": "Tā jīntiān dǎban de hěn piàoliang.",
+  "pt": "Hoje ela se arrumou e está muito bonita.",
+  "level": 1
+ },
+ {
+  "target": "没关系",
+  "zh": "“对不起，我忘了你的生日。”“没关系！”",
+  "py": "“Duìbuqǐ, wǒ wàng le nǐ de shēngrì.” “Méi guānxi!”",
+  "pt": "“Desculpe, esqueci o seu aniversário.” “Não tem problema!”",
+  "level": 1
+ },
+ {
+  "target": "不客气",
+  "zh": "“谢谢你帮我。”“不客气！”",
+  "py": "“Xièxie nǐ bāng wǒ.” “Bú kèqi!”",
+  "pt": "“Obrigado por me ajudar.” “De nada!”",
+  "level": 1
+ },
+ {
+  "target": "儿子",
+  "zh": "我儿子在北京工作，很少回家。",
+  "py": "Wǒ érzi zài Běijīng gōngzuò, hěn shǎo huí jiā.",
+  "pt": "Meu filho trabalha em Pequim e raramente volta para casa.",
+  "level": 1
+ },
+ {
+  "target": "女儿",
+  "zh": "他们的女儿今年上大学了。",
+  "py": "Tāmen de nǚ'ér jīnnián shàng dàxué le.",
+  "pt": "A filha deles entrou na faculdade este ano.",
+  "level": 1
+ },
+ {
+  "target": "医生",
+  "zh": "医生说我要多休息、多喝水。",
+  "py": "Yīshēng shuō wǒ yào duō xiūxi, duō hē shuǐ.",
+  "pt": "O médico disse que preciso descansar mais e beber mais água.",
+  "level": 1
+ },
+ {
+  "target": "后面",
+  "zh": "学校后面有一个小公园。",
+  "py": "Xuéxiào hòumiàn yǒu yí gè xiǎo gōngyuán.",
+  "pt": "Atrás da escola há um pequeno parque.",
+  "level": 1
+ },
+ {
+  "target": "前面",
+  "zh": "银行就在前面，走两分钟就到了。",
+  "py": "Yínháng jiù zài qiánmiàn, zǒu liǎng fēnzhōng jiù dào le.",
+  "pt": "O banco fica logo ali na frente; em dois minutos você chega.",
+  "level": 1
+ },
+ {
+  "target": "喝",
+  "zh": "我每天早上喝一杯牛奶。",
+  "py": "Wǒ měi tiān zǎoshang hē yì bēi niúnǎi.",
+  "pt": "Eu bebo um copo de leite toda manhã.",
+  "level": 1
+ },
+ {
+  "target": "买",
+  "zh": "我想去超市买一些水果。",
+  "py": "Wǒ xiǎng qù chāoshì mǎi yìxiē shuǐguǒ.",
+  "pt": "Quero ir ao supermercado comprar algumas frutas.",
+  "level": 1
+ },
+ {
+  "target": "写",
+  "zh": "这个汉字怎么写？我忘了。",
+  "py": "Zhège Hànzì zěnme xiě? Wǒ wàng le.",
+  "pt": "Como se escreve este caractere? Esqueci.",
+  "level": 1
+ },
+ {
+  "target": "冷",
+  "zh": "冬天北京很冷，要多穿衣服。",
+  "py": "Dōngtiān Běijīng hěn lěng, yào duō chuān yīfu.",
+  "pt": "No inverno faz muito frio em Pequim; é preciso vestir mais roupa.",
+  "level": 1
+ },
+ {
+  "target": "热",
+  "zh": "今天太热了，我们去游泳吧。",
+  "py": "Jīntiān tài rè le, wǒmen qù yóuyǒng ba.",
+  "pt": "Hoje está quente demais, vamos nadar.",
+  "level": 1
+ },
+ {
+  "target": "猫",
+  "zh": "我家的猫喜欢在沙发上睡觉。",
+  "py": "Wǒ jiā de māo xǐhuan zài shāfā shang shuìjiào.",
+  "pt": "O gato da minha casa gosta de dormir no sofá.",
+  "level": 1
+ },
+ {
+  "target": "狗",
+  "zh": "每天晚上我都带狗出去散步。",
+  "py": "Měi tiān wǎnshang wǒ dōu dài gǒu chūqu sànbù.",
+  "pt": "Todas as noites eu levo o cachorro para passear.",
+  "level": 1
+ },
+ {
+  "target": "钱",
+  "zh": "我的钱不够，不能买这个手机。",
+  "py": "Wǒ de qián bú gòu, bù néng mǎi zhège shǒujī.",
+  "pt": "Não tenho dinheiro suficiente para comprar este celular.",
+  "level": 1
+ },
+ {
+  "target": "茶",
+  "zh": "中国人很喜欢喝绿茶。",
+  "py": "Zhōngguó rén hěn xǐhuan hē lǜchá.",
+  "pt": "Os chineses gostam muito de beber chá verde.",
+  "level": 1
+ },
+ {
+  "target": "坐",
+  "zh": "我每天坐地铁去上班。",
+  "py": "Wǒ měi tiān zuò dìtiě qù shàngbān.",
+  "pt": "Todos os dias vou trabalhar de metrô.",
+  "level": 1
+ },
+ {
+  "target": "菜",
+  "zh": "妈妈做的菜特别好吃。",
+  "py": "Māma zuò de cài tèbié hǎochī.",
+  "pt": "A comida que a mamãe faz é especialmente gostosa.",
+  "level": 1
+ },
+ {
+  "target": "帮助",
+  "zh": "谢谢大家对我的帮助。",
+  "py": "Xièxie dàjiā duì wǒ de bāngzhù.",
+  "pt": "Obrigado a todos pela ajuda.",
+  "level": 2
+ },
+ {
+  "target": "报纸",
+  "zh": "爷爷每天早上都要看报纸。",
+  "py": "Yéye měi tiān zǎoshang dōu yào kàn bàozhǐ.",
+  "pt": "Todas as manhãs o vovô lê o jornal.",
+  "level": 2
+ },
+ {
+  "target": "宾馆",
+  "zh": "我们住的宾馆离火车站很近。",
+  "py": "Wǒmen zhù de bīnguǎn lí huǒchēzhàn hěn jìn.",
+  "pt": "O hotel onde ficamos é perto da estação de trem.",
+  "level": 2
+ },
+ {
+  "target": "唱歌",
+  "zh": "她很喜欢唱歌，声音也很好听。",
+  "py": "Tā hěn xǐhuan chànggē, shēngyīn yě hěn hǎotīng.",
+  "pt": "Ela adora cantar e tem uma voz muito bonita.",
+  "level": 2
+ },
+ {
+  "target": "打篮球",
+  "zh": "下课以后，男生们常常去打篮球。",
+  "py": "Xià kè yǐhòu, nánshēngmen chángcháng qù dǎ lánqiú.",
+  "pt": "Depois da aula, os meninos costumam ir jogar basquete.",
+  "level": 2
+ },
+ {
+  "target": "房间",
+  "zh": "我的房间很小，但是很干净。",
+  "py": "Wǒ de fángjiān hěn xiǎo, dànshì hěn gānjìng.",
+  "pt": "Meu quarto é pequeno, mas muito limpo.",
+  "level": 2
+ },
+ {
+  "target": "服务员",
+  "zh": "服务员，请给我们两杯咖啡。",
+  "py": "Fúwùyuán, qǐng gěi wǒmen liǎng bēi kāfēi.",
+  "pt": "Garçom, traga-nos dois cafés, por favor.",
+  "level": 2
+ },
+ {
+  "target": "公共汽车",
+  "zh": "我每天坐公共汽车上学。",
+  "py": "Wǒ měi tiān zuò gōnggòng qìchē shàngxué.",
+  "pt": "Todos os dias vou à escola de ônibus.",
+  "level": 2
+ },
+ {
+  "target": "公司",
+  "zh": "他在一家外国公司上班。",
+  "py": "Tā zài yì jiā wàiguó gōngsī shàngbān.",
+  "pt": "Ele trabalha numa empresa estrangeira.",
+  "level": 2
+ },
+ {
+  "target": "孩子",
+  "zh": "孩子们在公园里玩得很开心。",
+  "py": "Háizimen zài gōngyuán lǐ wán de hěn kāixīn.",
+  "pt": "As crianças estão se divertindo muito no parque.",
+  "level": 2
+ },
+ {
+  "target": "火车站",
+  "zh": "我去火车站接朋友。",
+  "py": "Wǒ qù huǒchēzhàn jiē péngyou.",
+  "pt": "Vou à estação de trem buscar um amigo.",
+  "level": 2
+ },
+ {
+  "target": "机场",
+  "zh": "飞机下午到，我去机场接你。",
+  "py": "Fēijī xiàwǔ dào, wǒ qù jīchǎng jiē nǐ.",
+  "pt": "O avião chega à tarde; vou te buscar no aeroporto.",
+  "level": 2
+ },
+ {
+  "target": "鸡蛋",
+  "zh": "我早饭吃了两个鸡蛋。",
+  "py": "Wǒ zǎofàn chī le liǎng gè jīdàn.",
+  "pt": "No café da manhã comi dois ovos.",
+  "level": 2
+ },
+ {
+  "target": "教室",
+  "zh": "上课了，学生们都走进了教室。",
+  "py": "Shàngkè le, xuéshengmen dōu zǒu jìn le jiàoshì.",
+  "pt": "A aula começou e os alunos entraram na sala de aula.",
+  "level": 2
+ },
+ {
+  "target": "介绍",
+  "zh": "我来介绍一下，这是我的同事小王。",
+  "py": "Wǒ lái jièshào yíxià, zhè shì wǒ de tóngshì Xiǎo Wáng.",
+  "pt": "Deixe-me apresentar: este é meu colega Xiao Wang.",
+  "level": 2
+ },
+ {
+  "target": "咖啡",
+  "zh": "我每天早上都要喝一杯咖啡。",
+  "py": "Wǒ měi tiān zǎoshang dōu yào hē yì bēi kāfēi.",
+  "pt": "Todas as manhãs eu tomo uma xícara de café.",
+  "level": 2
+ },
+ {
+  "target": "考试",
+  "zh": "明天有数学考试，我今天晚上要复习。",
+  "py": "Míngtiān yǒu shùxué kǎoshì, wǒ jīntiān wǎnshang yào fùxí.",
+  "pt": "Amanhã tenho prova de matemática; hoje à noite preciso revisar.",
+  "level": 2
+ },
+ {
+  "target": "快乐",
+  "zh": "祝你生日快乐，天天开心！",
+  "py": "Zhù nǐ shēngrì kuàilè, tiāntiān kāixīn!",
+  "pt": "Feliz aniversário, que você seja feliz todos os dias!",
+  "level": 2
+ },
+ {
+  "target": "旅游",
+  "zh": "今年夏天我们打算去云南旅游。",
+  "py": "Jīnnián xiàtiān wǒmen dǎsuan qù Yúnnán lǚyóu.",
+  "pt": "Neste verão pretendemos viajar a passeio para Yunnan.",
+  "level": 2
+ },
+ {
+  "target": "牛奶",
+  "zh": "冰箱里没有牛奶了，我去买一瓶。",
+  "py": "Bīngxiāng lǐ méiyǒu niúnǎi le, wǒ qù mǎi yì píng.",
+  "pt": "Acabou o leite na geladeira; vou comprar uma garrafa.",
+  "level": 2
+ },
+ {
+  "target": "旁边",
+  "zh": "银行旁边有一家咖啡店。",
+  "py": "Yínháng pángbiān yǒu yì jiā kāfēidiàn.",
+  "pt": "Ao lado do banco há uma cafeteria.",
+  "level": 2
+ },
+ {
+  "target": "跑步",
+  "zh": "我每天早上去公园跑步。",
+  "py": "Wǒ měi tiān zǎoshang qù gōngyuán pǎobù.",
+  "pt": "Todas as manhãs vou correr no parque.",
+  "level": 2
+ },
+ {
+  "target": "妻子",
+  "zh": "他和妻子是在大学认识的。",
+  "py": "Tā hé qīzi shì zài dàxué rènshi de.",
+  "pt": "Ele e a esposa se conheceram na universidade.",
+  "level": 2
+ },
+ {
+  "target": "起床",
+  "zh": "我每天早上六点起床。",
+  "py": "Wǒ měi tiān zǎoshang liù diǎn qǐchuáng.",
+  "pt": "Eu me levanto da cama às seis da manhã todos os dias.",
+  "level": 2
+ },
+ {
+  "target": "铅笔",
+  "zh": "请用铅笔写，写错了可以擦。",
+  "py": "Qǐng yòng qiānbǐ xiě, xiě cuò le kěyǐ cā.",
+  "pt": "Por favor, escreva a lápis; se errar, dá para apagar.",
+  "level": 2
+ },
+ {
+  "target": "生病",
+  "zh": "她生病了，今天没来上课。",
+  "py": "Tā shēngbìng le, jīntiān méi lái shàngkè.",
+  "pt": "Ela ficou doente e não veio à aula hoje.",
+  "level": 2
+ },
+ {
+  "target": "手表",
+  "zh": "这块手表是我爸爸送给我的。",
+  "py": "Zhè kuài shǒubiǎo shì wǒ bàba sòng gěi wǒ de.",
+  "pt": "Este relógio de pulso foi presente do meu pai.",
+  "level": 2
+ },
+ {
+  "target": "手机",
+  "zh": "我的手机没电了，可以用一下你的吗？",
+  "py": "Wǒ de shǒujī méi diàn le, kěyǐ yòng yíxià nǐ de ma?",
+  "pt": "A bateria do meu celular acabou; posso usar o seu?",
+  "level": 2
+ },
+ {
+  "target": "说话",
+  "zh": "上课的时候请不要说话。",
+  "py": "Shàngkè de shíhou qǐng búyào shuōhuà.",
+  "pt": "Por favor, não conversem durante a aula.",
+  "level": 2
+ },
+ {
+  "target": "踢足球",
+  "zh": "周末我常常和朋友一起踢足球。",
+  "py": "Zhōumò wǒ chángcháng hé péngyou yìqǐ tī zúqiú.",
+  "pt": "Nos fins de semana costumo jogar futebol com amigos.",
+  "level": 2
+ },
+ {
+  "target": "跳舞",
+  "zh": "她从五岁开始学跳舞。",
+  "py": "Tā cóng wǔ suì kāishǐ xué tiàowǔ.",
+  "pt": "Ela começou a aprender a dançar aos cinco anos.",
+  "level": 2
+ },
+ {
+  "target": "西瓜",
+  "zh": "夏天吃西瓜最舒服了。",
+  "py": "Xiàtiān chī xīguā zuì shūfu le.",
+  "pt": "No verão, comer melancia é a melhor coisa.",
+  "level": 2
+ },
+ {
+  "target": "希望",
+  "zh": "我希望明天是个好天气。",
+  "py": "Wǒ xīwàng míngtiān shì gè hǎo tiānqì.",
+  "pt": "Espero que amanhã faça tempo bom.",
+  "level": 2
+ },
+ {
+  "target": "休息",
+  "zh": "你工作太累了，应该好好休息一下。",
+  "py": "Nǐ gōngzuò tài lèi le, yīnggāi hǎohǎo xiūxi yíxià.",
+  "pt": "Você trabalhou demais, deveria descansar bem.",
+  "level": 2
+ },
+ {
+  "target": "颜色",
+  "zh": "你最喜欢什么颜色？我喜欢蓝色。",
+  "py": "Nǐ zuì xǐhuan shénme yánsè? Wǒ xǐhuan lánsè.",
+  "pt": "Qual é a sua cor favorita? Eu gosto de azul.",
+  "level": 2
+ },
+ {
+  "target": "眼睛",
+  "zh": "她的眼睛又大又漂亮。",
+  "py": "Tā de yǎnjing yòu dà yòu piàoliang.",
+  "pt": "Os olhos dela são grandes e bonitos.",
+  "level": 2
+ },
+ {
+  "target": "游泳",
+  "zh": "夏天我常常去海边游泳。",
+  "py": "Xiàtiān wǒ chángcháng qù hǎibiān yóuyǒng.",
+  "pt": "No verão costumo ir nadar na praia.",
+  "level": 2
+ },
+ {
+  "target": "运动",
+  "zh": "多做运动对身体有好处。",
+  "py": "Duō zuò yùndòng duì shēntǐ yǒu hǎochù.",
+  "pt": "Fazer mais exercício faz bem à saúde.",
+  "level": 2
+ },
+ {
+  "target": "丈夫",
+  "zh": "她的丈夫是一名医生。",
+  "py": "Tā de zhàngfu shì yì míng yīshēng.",
+  "pt": "O marido dela é médico.",
+  "level": 2
+ },
+ {
+  "target": "右边",
+  "zh": "超市在银行的右边。",
+  "py": "Chāoshì zài yínháng de yòubian.",
+  "pt": "O supermercado fica à direita do banco.",
+  "level": 2
+ },
+ {
+  "target": "左边",
+  "zh": "从这儿往前走，银行就在你的左边。",
+  "py": "Cóng zhèr wǎng qián zǒu, yínháng jiù zài nǐ de zuǒbian.",
+  "pt": "Siga em frente daqui e o banco estará à sua esquerda.",
+  "level": 2
+ },
+ {
+  "target": "笑",
+  "zh": "这个故事太有意思了，大家都笑了。",
+  "py": "Zhège gùshi tài yǒu yìsi le, dàjiā dōu xiào le.",
+  "pt": "A história era tão engraçada que todos riram.",
+  "level": 2
+ },
+ {
+  "target": "找",
+  "zh": "我在找我的眼镜，你看见了吗？",
+  "py": "Wǒ zài zhǎo wǒ de yǎnjìng, nǐ kànjiàn le ma?",
+  "pt": "Estou procurando meus óculos; você viu?",
+  "level": 2
+ },
+ {
+  "target": "远",
+  "zh": "我家离公司很远，坐地铁要一个小时。",
+  "py": "Wǒ jiā lí gōngsī hěn yuǎn, zuò dìtiě yào yí gè xiǎoshí.",
+  "pt": "Minha casa fica longe da empresa; de metrô leva uma hora.",
+  "level": 2
+ },
+ {
+  "target": "贵",
+  "zh": "这个包太贵了，有便宜一点儿的吗？",
+  "py": "Zhège bāo tài guì le, yǒu piányi yìdiǎnr de ma?",
+  "pt": "Esta bolsa é cara demais; tem alguma um pouco mais barata?",
+  "level": 2
+ },
+ {
+  "target": "累",
+  "zh": "我今天工作了十个小时，太累了。",
+  "py": "Wǒ jīntiān gōngzuò le shí gè xiǎoshí, tài lèi le.",
+  "pt": "Hoje trabalhei dez horas, estou cansadíssimo.",
+  "level": 2
+ },
+ {
+  "target": "忙",
+  "zh": "最近工作很忙，没有时间休息。",
+  "py": "Zuìjìn gōngzuò hěn máng, méiyǒu shíjiān xiūxi.",
+  "pt": "Ultimamente o trabalho está muito corrido; não tenho tempo para descansar.",
+  "level": 2
+ },
+ {
+  "target": "慢",
+  "zh": "你说得太快了，请说慢一点儿。",
+  "py": "Nǐ shuō de tài kuài le, qǐng shuō màn yìdiǎnr.",
+  "pt": "Você fala rápido demais; por favor, fale mais devagar.",
+  "level": 2
+ },
+ {
+  "target": "票",
+  "zh": "电影票已经卖完了。",
+  "py": "Diànyǐngpiào yǐjīng mài wán le.",
+  "pt": "Os ingressos do cinema já esgotaram.",
+  "level": 2
+ },
+ {
+  "target": "药",
+  "zh": "医生让我每天吃三次药。",
+  "py": "Yīshēng ràng wǒ měi tiān chī sān cì yào.",
+  "pt": "O médico mandou eu tomar o remédio três vezes por dia.",
+  "level": 2
+ },
+ {
+  "target": "雪",
+  "zh": "昨天晚上下了一场大雪。",
+  "py": "Zuótiān wǎnshang xià le yì cháng dà xuě.",
+  "pt": "Ontem à noite caiu muita neve.",
+  "level": 2
+ },
+ {
+  "target": "鱼",
+  "zh": "中国人过年的时候一定要吃鱼。",
+  "py": "Zhōngguó rén guònián de shíhou yídìng yào chī yú.",
+  "pt": "No Ano Novo, os chineses sempre comem peixe.",
+  "level": 2
+ },
+ {
+  "target": "懂",
+  "zh": "老师说的话你听懂了吗？",
+  "py": "Lǎoshī shuō de huà nǐ tīng dǒng le ma?",
+  "pt": "Você entendeu o que o professor disse?",
+  "level": 2
+ },
+ {
+  "target": "错",
+  "zh": "对不起，我打错电话了。",
+  "py": "Duìbuqǐ, wǒ dǎ cuò diànhuà le.",
+  "pt": "Desculpe, liguei para o número errado.",
+  "level": 2
+ },
+ {
+  "target": "卖",
+  "zh": "这家店卖的面包很好吃。",
+  "py": "Zhè jiā diàn mài de miànbāo hěn hǎochī.",
+  "pt": "O pão que esta loja vende é muito gostoso.",
+  "level": 2
+ },
+ {
+  "target": "玩",
+  "zh": "这个周末我们去海边玩吧。",
+  "py": "Zhège zhōumò wǒmen qù hǎibiān wán ba.",
+  "pt": "Neste fim de semana vamos nos divertir na praia.",
+  "level": 2
+ },
+ {
+  "target": "爱好",
+  "zh": "我的爱好是看书和听音乐。",
+  "py": "Wǒ de àihào shì kàn shū hé tīng yīnyuè.",
+  "pt": "Meus hobbies são ler e ouvir música.",
+  "level": 3
+ },
+ {
+  "target": "安静",
+  "zh": "图书馆里很安静，大家都在看书。",
+  "py": "Túshūguǎn lǐ hěn ānjìng, dàjiā dōu zài kàn shū.",
+  "pt": "A biblioteca está muito silenciosa; todos estão lendo.",
+  "level": 3
+ },
+ {
+  "target": "办法",
+  "zh": "别着急，我们一起想办法。",
+  "py": "Bié zháojí, wǒmen yìqǐ xiǎng bànfǎ.",
+  "pt": "Não se preocupe, vamos pensar numa solução juntos.",
+  "level": 3
+ },
+ {
+  "target": "办公室",
+  "zh": "经理在办公室等你。",
+  "py": "Jīnglǐ zài bàngōngshì děng nǐ.",
+  "pt": "O gerente está te esperando no escritório.",
+  "level": 3
+ },
+ {
+  "target": "帮忙",
+  "zh": "这个箱子太重了，你能帮忙吗？",
+  "py": "Zhège xiāngzi tài zhòng le, nǐ néng bāngmáng ma?",
+  "pt": "Esta caixa é pesada demais; você pode dar uma mão?",
+  "level": 3
+ },
+ {
+  "target": "鼻子",
+  "zh": "我感冒了，鼻子不舒服。",
+  "py": "Wǒ gǎnmào le, bízi bù shūfu.",
+  "pt": "Estou resfriado e meu nariz está incomodando.",
+  "level": 3
+ },
+ {
+  "target": "比赛",
+  "zh": "这场足球比赛太精彩了。",
+  "py": "Zhè chǎng zúqiú bǐsài tài jīngcǎi le.",
+  "pt": "Esta partida de futebol foi emocionante demais.",
+  "level": 3
+ },
+ {
+  "target": "必须",
+  "zh": "坐飞机出国必须带护照。",
+  "py": "Zuò fēijī chūguó bìxū dài hùzhào.",
+  "pt": "Para viajar de avião ao exterior, é obrigatório levar o passaporte.",
+  "level": 3
+ },
+ {
+  "target": "变化",
+  "zh": "这几年，我的家乡发生了很大的变化。",
+  "py": "Zhè jǐ nián, wǒ de jiāxiāng fāshēng le hěn dà de biànhuà.",
+  "pt": "Nos últimos anos, minha cidade natal passou por grandes mudanças.",
+  "level": 3
+ },
+ {
+  "target": "别人",
+  "zh": "不要随便拿别人的东西。",
+  "py": "Búyào suíbiàn ná biérén de dōngxi.",
+  "pt": "Não pegue as coisas dos outros sem permissão.",
+  "level": 3
+ },
+ {
+  "target": "参加",
+  "zh": "他报名参加了学校的跑步比赛。",
+  "py": "Tā bàomíng cānjiā le xuéxiào de pǎobù bǐsài.",
+  "pt": "Ele se inscreveu e participou da corrida da escola.",
+  "level": 3
+ },
+ {
+  "target": "超市",
+  "zh": "学校附近有一家超市，二十四小时开门。",
+  "py": "Xuéxiào fùjìn yǒu yì jiā chāoshì, èrshísì xiǎoshí kāi mén.",
+  "pt": "Perto da escola há um supermercado aberto 24 horas.",
+  "level": 3
+ },
+ {
+  "target": "成绩",
+  "zh": "她这次考试的成绩是全班第一。",
+  "py": "Tā zhè cì kǎoshì de chéngjì shì quán bān dì-yī.",
+  "pt": "A nota dela nesta prova foi a melhor da turma.",
+  "level": 3
+ },
+ {
+  "target": "城市",
+  "zh": "我喜欢住在大城市，因为生活很方便。",
+  "py": "Wǒ xǐhuan zhù zài dà chéngshì, yīnwèi shēnghuó hěn fāngbiàn.",
+  "pt": "Gosto de morar em cidade grande, porque a vida é muito prática.",
+  "level": 3
+ },
+ {
+  "target": "迟到",
+  "zh": "明天早点儿起床，不要迟到。",
+  "py": "Míngtiān zǎo diǎnr qǐchuáng, búyào chídào.",
+  "pt": "Amanhã levante cedo, não chegue atrasado.",
+  "level": 3
+ },
+ {
+  "target": "除了",
+  "zh": "除了小王，大家都来了。",
+  "py": "Chúle Xiǎo Wáng, dàjiā dōu lái le.",
+  "pt": "Todos vieram, exceto o Xiao Wang.",
+  "level": 3
+ },
+ {
+  "target": "词典",
+  "zh": "不认识的字可以查词典。",
+  "py": "Bú rènshi de zì kěyǐ chá cídiǎn.",
+  "pt": "Os caracteres que você não conhece pode procurar no dicionário.",
+  "level": 3
+ },
+ {
+  "target": "聪明",
+  "zh": "这个孩子非常聪明，什么都一学就会。",
+  "py": "Zhège háizi fēicháng cōngming, shénme dōu yì xué jiù huì.",
+  "pt": "Esta criança é muito inteligente; aprende tudo de primeira.",
+  "level": 3
+ },
+ {
+  "target": "打扫",
+  "zh": "周末我要把房间打扫干净。",
+  "py": "Zhōumò wǒ yào bǎ fángjiān dǎsǎo gānjìng.",
+  "pt": "No fim de semana vou fazer uma faxina no quarto.",
+  "level": 3
+ },
+ {
+  "target": "担心",
+  "zh": "别担心，我已经长大了，能照顾好自己。",
+  "py": "Bié dānxīn, wǒ yǐjīng zhǎngdà le, néng zhàogù hǎo zìjǐ.",
+  "pt": "Não se preocupe, já cresci e sei cuidar de mim.",
+  "level": 3
+ },
+ {
+  "target": "地铁",
+  "zh": "坐地铁去比坐公共汽车快多了。",
+  "py": "Zuò dìtiě qù bǐ zuò gōnggòng qìchē kuài duō le.",
+  "pt": "Ir de metrô é muito mais rápido do que de ônibus.",
+  "level": 3
+ },
+ {
+  "target": "电梯",
+  "zh": "我家住在十八楼，每天都要坐电梯。",
+  "py": "Wǒ jiā zhù zài shíbā lóu, měi tiān dōu yào zuò diàntī.",
+  "pt": "Moro no 18º andar, então pego o elevador todos os dias.",
+  "level": 3
+ },
+ {
+  "target": "动物",
+  "zh": "熊猫是一种很可爱的动物。",
+  "py": "Xióngmāo shì yì zhǒng hěn kě'ài de dòngwù.",
+  "pt": "O panda é um animal muito fofo.",
+  "level": 3
+ },
+ {
+  "target": "锻炼",
+  "zh": "爷爷每天早上去公园锻炼身体。",
+  "py": "Yéye měi tiān zǎoshang qù gōngyuán duànliàn shēntǐ.",
+  "pt": "Todas as manhãs o vovô vai ao parque se exercitar.",
+  "level": 3
+ },
+ {
+  "target": "耳朵",
+  "zh": "他的耳朵不太好，你说话要大声一点儿。",
+  "py": "Tā de ěrduo bú tài hǎo, nǐ shuōhuà yào dàshēng yìdiǎnr.",
+  "pt": "Ele não escuta bem; fale um pouco mais alto.",
+  "level": 3
+ },
+ {
+  "target": "发烧",
+  "zh": "孩子发烧到三十九度，得马上去医院。",
+  "py": "Háizi fāshāo dào sānshíjiǔ dù, děi mǎshàng qù yīyuàn.",
+  "pt": "A criança está com 39 graus de febre; precisa ir ao hospital já.",
+  "level": 3
+ },
+ {
+  "target": "发现",
+  "zh": "我回到家才发现钥匙丢了。",
+  "py": "Wǒ huí dào jiā cái fāxiàn yàoshi diū le.",
+  "pt": "Só ao chegar em casa percebi que tinha perdido a chave.",
+  "level": 3
+ },
+ {
+  "target": "方便",
+  "zh": "住在地铁站旁边，出门很方便。",
+  "py": "Zhù zài dìtiězhàn pángbiān, chūmén hěn fāngbiàn.",
+  "pt": "Morando ao lado da estação de metrô, sair de casa é muito prático.",
+  "level": 3
+ },
+ {
+  "target": "放心",
+  "zh": "你放心吧，我一定会准时到的。",
+  "py": "Nǐ fàngxīn ba, wǒ yídìng huì zhǔnshí dào de.",
+  "pt": "Fique tranquilo, com certeza chegarei na hora.",
+  "level": 3
+ },
+ {
+  "target": "复习",
+  "zh": "考试以前要好好复习。",
+  "py": "Kǎoshì yǐqián yào hǎohǎo fùxí.",
+  "pt": "Antes da prova é preciso revisar bem a matéria.",
+  "level": 3
+ },
+ {
+  "target": "干净",
+  "zh": "你的手太脏了，快去洗干净。",
+  "py": "Nǐ de shǒu tài zāng le, kuài qù xǐ gānjìng.",
+  "pt": "Suas mãos estão muito sujas; vá lavá-las até ficarem limpas.",
+  "level": 3
+ },
+ {
+  "target": "感冒",
+  "zh": "天气变冷了，小心别感冒。",
+  "py": "Tiānqì biàn lěng le, xiǎoxīn bié gǎnmào.",
+  "pt": "O tempo esfriou; cuidado para não se resfriar.",
+  "level": 3
+ },
+ {
+  "target": "感兴趣",
+  "zh": "我对中国历史很感兴趣。",
+  "py": "Wǒ duì Zhōngguó lìshǐ hěn gǎn xìngqù.",
+  "pt": "Eu me interesso muito pela história da China.",
+  "level": 3
+ },
+ {
+  "target": "刮风",
+  "zh": "外面刮风了，把窗户关上吧。",
+  "py": "Wàimiàn guā fēng le, bǎ chuānghu guān shang ba.",
+  "pt": "Está ventando lá fora; feche a janela.",
+  "level": 3
+ },
+ {
+  "target": "关心",
+  "zh": "谢谢你这么关心我。",
+  "py": "Xièxie nǐ zhème guānxīn wǒ.",
+  "pt": "Obrigado por se preocupar tanto comigo.",
+  "level": 3
+ },
+ {
+  "target": "关于",
+  "zh": "这是一本关于中国文化的书。",
+  "py": "Zhè shì yì běn guānyú Zhōngguó wénhuà de shū.",
+  "pt": "Este é um livro sobre a cultura chinesa.",
+  "level": 3
+ },
+ {
+  "target": "国家",
+  "zh": "每个国家都有自己的文化。",
+  "py": "Měi gè guójiā dōu yǒu zìjǐ de wénhuà.",
+  "pt": "Cada país tem sua própria cultura.",
+  "level": 3
+ },
+ {
+  "target": "害怕",
+  "zh": "小时候我很害怕打针。",
+  "py": "Xiǎo shíhou wǒ hěn hàipà dǎzhēn.",
+  "pt": "Quando era pequeno, eu tinha muito medo de tomar injeção.",
+  "level": 3
+ },
+ {
+  "target": "护照",
+  "zh": "在机场，警察检查了我的护照。",
+  "py": "Zài jīchǎng, jǐngchá jiǎnchá le wǒ de hùzhào.",
+  "pt": "No aeroporto, o policial verificou o meu passaporte.",
+  "level": 3
+ },
+ {
+  "target": "欢迎",
+  "zh": "欢迎大家来中国旅游！",
+  "py": "Huānyíng dàjiā lái Zhōngguó lǚyóu!",
+  "pt": "Sejam todos bem-vindos para viajar pela China!",
+  "level": 3
+ },
+ {
+  "target": "环境",
+  "zh": "这里的环境很好，又安静又干净。",
+  "py": "Zhèlǐ de huánjìng hěn hǎo, yòu ānjìng yòu gānjìng.",
+  "pt": "O ambiente aqui é muito bom: tranquilo e limpo.",
+  "level": 3
+ },
+ {
+  "target": "回答",
+  "zh": "请用汉语回答我的问题。",
+  "py": "Qǐng yòng Hànyǔ huídá wǒ de wèntí.",
+  "pt": "Por favor, responda à minha pergunta em chinês.",
+  "level": 3
+ },
+ {
+  "target": "会议",
+  "zh": "明天上午九点有一个重要的会议。",
+  "py": "Míngtiān shàngwǔ jiǔ diǎn yǒu yí gè zhòngyào de huìyì.",
+  "pt": "Amanhã às nove da manhã há uma reunião importante.",
+  "level": 3
+ },
+ {
+  "target": "或者",
+  "zh": "你可以坐地铁或者坐公共汽车去。",
+  "py": "Nǐ kěyǐ zuò dìtiě huòzhě zuò gōnggòng qìchē qù.",
+  "pt": "Você pode ir de metrô ou de ônibus.",
+  "level": 3
+ },
+ {
+  "target": "机会",
+  "zh": "我希望有机会去中国留学。",
+  "py": "Wǒ xīwàng yǒu jīhuì qù Zhōngguó liúxué.",
+  "pt": "Espero ter a oportunidade de estudar na China.",
+  "level": 3
+ },
+ {
+  "target": "季节",
+  "zh": "一年有四个季节，我最喜欢秋天。",
+  "py": "Yì nián yǒu sì gè jìjié, wǒ zuì xǐhuan qiūtiān.",
+  "pt": "O ano tem quatro estações; minha favorita é o outono.",
+  "level": 3
+ },
+ {
+  "target": "检查",
+  "zh": "写完以后，请再检查一遍有没有错字。",
+  "py": "Xiě wán yǐhòu, qǐng zài jiǎnchá yí biàn yǒu méiyǒu cuò zì.",
+  "pt": "Depois de escrever, verifique mais uma vez se há caracteres errados.",
+  "level": 3
+ },
+ {
+  "target": "简单",
+  "zh": "这道题很简单，大家都会做。",
+  "py": "Zhè dào tí hěn jiǎndān, dàjiā dōu huì zuò.",
+  "pt": "Esta questão é muito simples; todos sabem resolver.",
+  "level": 3
+ },
+ {
+  "target": "见面",
+  "zh": "我们好久没见面了，你最近怎么样？",
+  "py": "Wǒmen hǎo jiǔ méi jiànmiàn le, nǐ zuìjìn zěnmeyàng?",
+  "pt": "Faz muito tempo que não nos vemos; como você tem andado?",
+  "level": 3
+ },
+ {
+  "target": "健康",
+  "zh": "祝你身体健康，工作顺利！",
+  "py": "Zhù nǐ shēntǐ jiànkāng, gōngzuò shùnlì!",
+  "pt": "Desejo-lhe saúde e sucesso no trabalho!",
+  "level": 3
+ },
+ {
+  "target": "节目",
+  "zh": "这个电视节目很受欢迎。",
+  "py": "Zhège diànshì jiémù hěn shòu huānyíng.",
+  "pt": "Este programa de televisão é muito popular.",
+  "level": 3
+ },
+ {
+  "target": "节日",
+  "zh": "春节是中国最重要的节日。",
+  "py": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì.",
+  "pt": "A Festa da Primavera é a data festiva mais importante da China.",
+  "level": 3
+ },
+ {
+  "target": "结婚",
+  "zh": "他们结婚已经十年了。",
+  "py": "Tāmen jiéhūn yǐjīng shí nián le.",
+  "pt": "Eles estão casados há dez anos.",
+  "level": 3
+ },
+ {
+  "target": "结束",
+  "zh": "比赛结束以后，大家都很高兴。",
+  "py": "Bǐsài jiéshù yǐhòu, dàjiā dōu hěn gāoxìng.",
+  "pt": "Depois que o jogo terminou, todos ficaram muito felizes.",
+  "level": 3
+ },
+ {
+  "target": "解决",
+  "zh": "这个问题很难解决，我们需要大家的帮助。",
+  "py": "Zhège wèntí hěn nán jiějué, wǒmen xūyào dàjiā de bāngzhù.",
+  "pt": "Este problema é difícil de resolver; precisamos da ajuda de todos.",
+  "level": 3
+ },
+ {
+  "target": "经理",
+  "zh": "我们公司的经理对工作要求很高。",
+  "py": "Wǒmen gōngsī de jīnglǐ duì gōngzuò yāoqiú hěn gāo.",
+  "pt": "O gerente da nossa empresa é muito exigente com o trabalho.",
+  "level": 3
+ },
+ {
+  "target": "句子",
+  "zh": "请用这个词写一个句子。",
+  "py": "Qǐng yòng zhège cí xiě yí gè jùzi.",
+  "pt": "Por favor, escreva uma frase com esta palavra.",
+  "level": 3
+ },
+ {
+  "target": "决定",
+  "zh": "我决定明年去中国学习汉语。",
+  "py": "Wǒ juédìng míngnián qù Zhōngguó xuéxí Hànyǔ.",
+  "pt": "Decidi ir à China estudar chinês no ano que vem.",
+  "level": 3
+ },
+ {
+  "target": "可爱",
+  "zh": "邻居家的小狗真可爱。",
+  "py": "Línjū jiā de xiǎo gǒu zhēn kě'ài.",
+  "pt": "O cachorrinho do vizinho é muito fofo.",
+  "level": 3
+ },
+ {
+  "target": "客人",
+  "zh": "今天晚上家里有客人，妈妈做了很多菜。",
+  "py": "Jīntiān wǎnshang jiā lǐ yǒu kèrén, māma zuò le hěn duō cài.",
+  "pt": "Hoje à noite temos visitas em casa; a mamãe fez muita comida.",
+  "level": 3
+ },
+ {
+  "target": "空调",
+  "zh": "天太热了，把空调打开吧。",
+  "py": "Tiān tài rè le, bǎ kōngtiáo dǎkāi ba.",
+  "pt": "Está quente demais; ligue o ar-condicionado.",
+  "level": 3
+ },
+ {
+  "target": "裤子",
+  "zh": "这条裤子有点儿长，能换短一点儿的吗？",
+  "py": "Zhè tiáo kùzi yǒudiǎnr cháng, néng huàn duǎn yìdiǎnr de ma?",
+  "pt": "Esta calça está um pouco comprida; posso trocar por uma mais curta?",
+  "level": 3
+ },
+ {
+  "target": "筷子",
+  "zh": "很多外国人不会用筷子吃饭。",
+  "py": "Hěn duō wàiguó rén bú huì yòng kuàizi chīfàn.",
+  "pt": "Muitos estrangeiros não sabem comer de hashi.",
+  "level": 3
+ },
+ {
+  "target": "离开",
+  "zh": "他十八岁就离开了家乡。",
+  "py": "Tā shíbā suì jiù líkāi le jiāxiāng.",
+  "pt": "Ele saiu da sua terra natal aos dezoito anos.",
+  "level": 3
+ },
+ {
+  "target": "礼物",
+  "zh": "这是我从巴西带来的礼物，希望你喜欢。",
+  "py": "Zhè shì wǒ cóng Bāxī dài lái de lǐwù, xīwàng nǐ xǐhuan.",
+  "pt": "Este é um presente que trouxe do Brasil; espero que goste.",
+  "level": 3
+ },
+ {
+  "target": "历史",
+  "zh": "北京是一个有三千多年历史的城市。",
+  "py": "Běijīng shì yí gè yǒu sānqiān duō nián lìshǐ de chéngshì.",
+  "pt": "Pequim é uma cidade com mais de três mil anos de história.",
+  "level": 3
+ },
+ {
+  "target": "练习",
+  "zh": "要想说好汉语，就要多听多说多练习。",
+  "py": "Yào xiǎng shuō hǎo Hànyǔ, jiù yào duō tīng duō shuō duō liànxí.",
+  "pt": "Para falar bem chinês, é preciso ouvir, falar e praticar muito.",
+  "level": 3
+ },
+ {
+  "target": "聊天",
+  "zh": "我们一边喝茶一边聊天。",
+  "py": "Wǒmen yìbiān hē chá yìbiān liáotiān.",
+  "pt": "Conversamos enquanto tomamos chá.",
+  "level": 3
+ },
+ {
+  "target": "了解",
+  "zh": "我对这个城市还不太了解。",
+  "py": "Wǒ duì zhège chéngshì hái bú tài liǎojiě.",
+  "pt": "Ainda não conheço bem esta cidade.",
+  "level": 3
+ },
+ {
+  "target": "邻居",
+  "zh": "我的邻居是一位很热情的老人。",
+  "py": "Wǒ de línjū shì yí wèi hěn rèqíng de lǎorén.",
+  "pt": "Meu vizinho é um senhor de idade muito simpático.",
+  "level": 3
+ },
+ {
+  "target": "留学",
+  "zh": "她打算明年去美国留学。",
+  "py": "Tā dǎsuan míngnián qù Měiguó liúxué.",
+  "pt": "Ela pretende ir estudar nos Estados Unidos no ano que vem.",
+  "level": 3
+ },
+ {
+  "target": "马上",
+  "zh": "别着急，车马上就来了。",
+  "py": "Bié zháojí, chē mǎshàng jiù lái le.",
+  "pt": "Calma, o carro já vai chegar.",
+  "level": 3
+ },
+ {
+  "target": "满意",
+  "zh": "老师对我的作业很满意。",
+  "py": "Lǎoshī duì wǒ de zuòyè hěn mǎnyì.",
+  "pt": "O professor ficou muito satisfeito com a minha lição de casa.",
+  "level": 3
+ },
+ {
+  "target": "面包",
+  "zh": "我早饭常常吃面包、喝牛奶。",
+  "py": "Wǒ zǎofàn chángcháng chī miànbāo, hē niúnǎi.",
+  "pt": "No café da manhã costumo comer pão e tomar leite.",
+  "level": 3
+ },
+ {
+  "target": "奶奶",
+  "zh": "我小时候是奶奶带大的。",
+  "py": "Wǒ xiǎo shíhou shì nǎinai dài dà de.",
+  "pt": "Quando eu era pequeno, foi a minha avó paterna quem me criou.",
+  "level": 3
+ },
+ {
+  "target": "年轻",
+  "zh": "她看起来很年轻，不像四十岁。",
+  "py": "Tā kàn qǐlái hěn niánqīng, bú xiàng sìshí suì.",
+  "pt": "Ela parece muito jovem; não aparenta ter quarenta anos.",
+  "level": 3
+ },
+ {
+  "target": "努力",
+  "zh": "只要努力，就一定能成功。",
+  "py": "Zhǐyào nǔlì, jiù yídìng néng chénggōng.",
+  "pt": "Basta se esforçar para, com certeza, ter sucesso.",
+  "level": 3
+ },
+ {
+  "target": "爬山",
+  "zh": "周末我们一起去爬山吧。",
+  "py": "Zhōumò wǒmen yìqǐ qù páshān ba.",
+  "pt": "No fim de semana vamos juntos escalar a montanha.",
+  "level": 3
+ },
+ {
+  "target": "奇怪",
+  "zh": "真奇怪，他今天怎么没来上班？",
+  "py": "Zhēn qíguài, tā jīntiān zěnme méi lái shàngbān?",
+  "pt": "Que estranho, por que ele não veio trabalhar hoje?",
+  "level": 3
+ },
+ {
+  "target": "起飞",
+  "zh": "飞机马上就要起飞了，请关上手机。",
+  "py": "Fēijī mǎshàng jiù yào qǐfēi le, qǐng guān shang shǒujī.",
+  "pt": "O avião vai decolar em breve; por favor, desliguem os celulares.",
+  "level": 3
+ },
+ {
+  "target": "清楚",
+  "zh": "你能再说一遍吗？我刚才没听清楚。",
+  "py": "Nǐ néng zài shuō yí biàn ma? Wǒ gāngcái méi tīng qīngchu.",
+  "pt": "Pode repetir? Não ouvi direito agora há pouco.",
+  "level": 3
+ },
+ {
+  "target": "请假",
+  "zh": "我发烧了，要跟老师请假。",
+  "py": "Wǒ fāshāo le, yào gēn lǎoshī qǐngjià.",
+  "pt": "Estou com febre; preciso pedir dispensa ao professor.",
+  "level": 3
+ },
+ {
+  "target": "热情",
+  "zh": "这里的人都很热情，常常帮助我。",
+  "py": "Zhèlǐ de rén dōu hěn rèqíng, chángcháng bāngzhù wǒ.",
+  "pt": "As pessoas daqui são muito calorosas e sempre me ajudam.",
+  "level": 3
+ },
+ {
+  "target": "认真",
+  "zh": "他做什么事情都很认真。",
+  "py": "Tā zuò shénme shìqing dōu hěn rènzhēn.",
+  "pt": "Ele faz tudo com muita dedicação.",
+  "level": 3
+ },
+ {
+  "target": "容易",
+  "zh": "这个汉字很容易写错。",
+  "py": "Zhège Hànzì hěn róngyì xiě cuò.",
+  "pt": "Este caractere é muito fácil de escrever errado.",
+  "level": 3
+ },
+ {
+  "target": "上网",
+  "zh": "我每天晚上都上网看新闻。",
+  "py": "Wǒ měi tiān wǎnshang dōu shàngwǎng kàn xīnwén.",
+  "pt": "Toda noite eu entro na internet para ler as notícias.",
+  "level": 3
+ },
+ {
+  "target": "生气",
+  "zh": "他又迟到了，老师很生气。",
+  "py": "Tā yòu chídào le, lǎoshī hěn shēngqì.",
+  "pt": "Ele chegou atrasado de novo, e o professor ficou muito bravo.",
+  "level": 3
+ },
+ {
+  "target": "声音",
+  "zh": "请把电视的声音开小一点儿。",
+  "py": "Qǐng bǎ diànshì de shēngyīn kāi xiǎo yìdiǎnr.",
+  "pt": "Por favor, abaixe um pouco o som da televisão.",
+  "level": 3
+ },
+ {
+  "target": "世界",
+  "zh": "我想去世界上很多地方旅游。",
+  "py": "Wǒ xiǎng qù shìjiè shang hěn duō dìfang lǚyóu.",
+  "pt": "Quero viajar para muitos lugares do mundo.",
+  "level": 3
+ },
+ {
+  "target": "数学",
+  "zh": "她数学很好，每次考试都得满分。",
+  "py": "Tā shùxué hěn hǎo, měi cì kǎoshì dōu dé mǎnfēn.",
+  "pt": "Ela é muito boa em matemática; tira nota máxima em toda prova.",
+  "level": 3
+ },
+ {
+  "target": "司机",
+  "zh": "出租车司机把我送到了机场。",
+  "py": "Chūzūchē sījī bǎ wǒ sòng dào le jīchǎng.",
+  "pt": "O taxista me levou até o aeroporto.",
+  "level": 3
+ },
+ {
+  "target": "太阳",
+  "zh": "早上六点，太阳就出来了。",
+  "py": "Zǎoshang liù diǎn, tàiyáng jiù chūlái le.",
+  "pt": "Às seis da manhã o sol já tinha nascido.",
+  "level": 3
+ },
+ {
+  "target": "提高",
+  "zh": "他的成绩提高了很多。",
+  "py": "Tā de chéngjì tígāo le hěn duō.",
+  "pt": "As notas dele melhoraram muito.",
+  "level": 3
+ },
+ {
+  "target": "体育",
+  "zh": "我最喜欢上体育课。",
+  "py": "Wǒ zuì xǐhuan shàng tǐyù kè.",
+  "pt": "Minha aula preferida é a de educação física.",
+  "level": 3
+ },
+ {
+  "target": "同事",
+  "zh": "我和同事们一起去吃午饭。",
+  "py": "Wǒ hé tóngshìmen yìqǐ qù chī wǔfàn.",
+  "pt": "Fui almoçar com os colegas de trabalho.",
+  "level": 3
+ },
+ {
+  "target": "头发",
+  "zh": "她的头发又长又黑。",
+  "py": "Tā de tóufa yòu cháng yòu hēi.",
+  "pt": "O cabelo dela é longo e preto.",
+  "level": 3
+ },
+ {
+  "target": "突然",
+  "zh": "正在吃饭的时候，外面突然下起了大雨。",
+  "py": "Zhèngzài chīfàn de shíhou, wàimiàn tūrán xià qǐ le dà yǔ.",
+  "pt": "Enquanto comíamos, de repente começou a chover forte lá fora.",
+  "level": 3
+ },
+ {
+  "target": "图书馆",
+  "zh": "我常常去图书馆借书。",
+  "py": "Wǒ chángcháng qù túshūguǎn jiè shū.",
+  "pt": "Costumo ir à biblioteca pegar livros emprestados.",
+  "level": 3
+ },
+ {
+  "target": "完成",
+  "zh": "我终于完成了今天的工作。",
+  "py": "Wǒ zhōngyú wánchéng le jīntiān de gōngzuò.",
+  "pt": "Finalmente concluí o trabalho de hoje.",
+  "level": 3
+ },
+ {
+  "target": "文化",
+  "zh": "学习一门语言，也要了解它的文化。",
+  "py": "Xuéxí yì mén yǔyán, yě yào liǎojiě tā de wénhuà.",
+  "pt": "Ao aprender uma língua, também é preciso conhecer a sua cultura.",
+  "level": 3
+ },
+ {
+  "target": "习惯",
+  "zh": "我已经习惯了这里的生活。",
+  "py": "Wǒ yǐjīng xíguàn le zhèlǐ de shēnghuó.",
+  "pt": "Já me acostumei à vida daqui.",
+  "level": 3
+ },
+ {
+  "target": "洗澡",
+  "zh": "我每天晚上睡觉以前洗澡。",
+  "py": "Wǒ měi tiān wǎnshang shuìjiào yǐqián xǐzǎo.",
+  "pt": "Tomo banho toda noite antes de dormir.",
+  "level": 3
+ },
+ {
+  "target": "相信",
+  "zh": "我相信你一定能通过这次考试。",
+  "py": "Wǒ xiāngxìn nǐ yídìng néng tōngguò zhè cì kǎoshì.",
+  "pt": "Acredito que você com certeza vai passar nesta prova.",
+  "level": 3
+ },
+ {
+  "target": "香蕉",
+  "zh": "我早上吃了一个香蕉和一个苹果。",
+  "py": "Wǒ zǎoshang chī le yí gè xiāngjiāo hé yí gè píngguǒ.",
+  "pt": "De manhã comi uma banana e uma maçã.",
+  "level": 3
+ },
+ {
+  "target": "小心",
+  "zh": "下雪了，路上开车要小心。",
+  "py": "Xià xuě le, lùshang kāichē yào xiǎoxīn.",
+  "pt": "Nevou; dirija com cuidado na estrada.",
+  "level": 3
+ },
+ {
+  "target": "新闻",
+  "zh": "你看今天的新闻了吗？出了一件大事。",
+  "py": "Nǐ kàn jīntiān de xīnwén le ma? Chū le yí jiàn dà shì.",
+  "pt": "Você viu as notícias de hoje? Aconteceu uma coisa importante.",
+  "level": 3
+ },
+ {
+  "target": "新鲜",
+  "zh": "这些水果很新鲜，是今天早上刚到的。",
+  "py": "Zhèxiē shuǐguǒ hěn xīnxiān, shì jīntiān zǎoshang gāng dào de.",
+  "pt": "Estas frutas são muito frescas; chegaram hoje de manhã.",
+  "level": 3
+ },
+ {
+  "target": "信用卡",
+  "zh": "我没带钱，可以用信用卡吗？",
+  "py": "Wǒ méi dài qián, kěyǐ yòng xìnyòngkǎ ma?",
+  "pt": "Não trouxe dinheiro; posso pagar com cartão de crédito?",
+  "level": 3
+ },
+ {
+  "target": "行李箱",
+  "zh": "你的行李箱太重了，我帮你拿吧。",
+  "py": "Nǐ de xínglixiāng tài zhòng le, wǒ bāng nǐ ná ba.",
+  "pt": "Sua mala está pesada demais; deixe que eu levo.",
+  "level": 3
+ },
+ {
+  "target": "选择",
+  "zh": "这两个工作都不错，我不知道该选择哪个。",
+  "py": "Zhè liǎng gè gōngzuò dōu búcuò, wǒ bù zhīdào gāi xuǎnzé nǎge.",
+  "pt": "Os dois empregos são bons; não sei qual escolher.",
+  "level": 3
+ },
+ {
+  "target": "爷爷",
+  "zh": "我爷爷年轻的时候是一名医生。",
+  "py": "Wǒ yéye niánqīng de shíhou shì yì míng yīshēng.",
+  "pt": "Meu avô paterno era médico quando jovem.",
+  "level": 3
+ },
+ {
+  "target": "音乐",
+  "zh": "我做作业的时候喜欢听音乐。",
+  "py": "Wǒ zuò zuòyè de shíhou xǐhuan tīng yīnyuè.",
+  "pt": "Gosto de ouvir música enquanto faço a lição de casa.",
+  "level": 3
+ },
+ {
+  "target": "银行",
+  "zh": "下午我要去银行取钱。",
+  "py": "Xiàwǔ wǒ yào qù yínháng qǔ qián.",
+  "pt": "À tarde preciso ir ao banco sacar dinheiro.",
+  "level": 3
+ },
+ {
+  "target": "饮料",
+  "zh": "冰箱里有很多饮料，你自己拿吧。",
+  "py": "Bīngxiāng lǐ yǒu hěn duō yǐnliào, nǐ zìjǐ ná ba.",
+  "pt": "Há muitas bebidas na geladeira; pegue você mesmo.",
+  "level": 3
+ },
+ {
+  "target": "影响",
+  "zh": "玩手机太多会影响学习。",
+  "py": "Wán shǒujī tài duō huì yǐngxiǎng xuéxí.",
+  "pt": "Mexer demais no celular pode prejudicar os estudos.",
+  "level": 3
+ },
+ {
+  "target": "游戏",
+  "zh": "弟弟每天都玩电脑游戏。",
+  "py": "Dìdi měi tiān dōu wán diànnǎo yóuxì.",
+  "pt": "Meu irmão mais novo joga jogos de computador todos os dias.",
+  "level": 3
+ },
+ {
+  "target": "有名",
+  "zh": "这家饭店的烤鸭很有名。",
+  "py": "Zhè jiā fàndiàn de kǎoyā hěn yǒumíng.",
+  "pt": "O pato laqueado deste restaurante é muito famoso.",
+  "level": 3
+ },
+ {
+  "target": "遇到",
+  "zh": "我在超市遇到了我的老同学。",
+  "py": "Wǒ zài chāoshì yùdào le wǒ de lǎo tóngxué.",
+  "pt": "Encontrei por acaso um antigo colega de escola no supermercado.",
+  "level": 3
+ },
+ {
+  "target": "愿意",
+  "zh": "你愿意和我一起去吗？",
+  "py": "Nǐ yuànyì hé wǒ yìqǐ qù ma?",
+  "pt": "Você está disposto a ir comigo?",
+  "level": 3
+ },
+ {
+  "target": "着急",
+  "zh": "时间还早，你不用着急。",
+  "py": "Shíjiān hái zǎo, nǐ búyòng zháojí.",
+  "pt": "Ainda é cedo; você não precisa ficar aflito.",
+  "level": 3
+ },
+ {
+  "target": "照顾",
+  "zh": "我生病的时候，妈妈一直照顾我。",
+  "py": "Wǒ shēngbìng de shíhou, māma yìzhí zhàogù wǒ.",
+  "pt": "Quando fiquei doente, minha mãe cuidou de mim o tempo todo.",
+  "level": 3
+ },
+ {
+  "target": "照片",
+  "zh": "这是我们全家人的照片。",
+  "py": "Zhè shì wǒmen quánjiā rén de zhàopiàn.",
+  "pt": "Esta é uma foto da nossa família inteira.",
+  "level": 3
+ },
+ {
+  "target": "终于",
+  "zh": "等了一个小时，公共汽车终于来了。",
+  "py": "Děng le yí gè xiǎoshí, gōnggòng qìchē zhōngyú lái le.",
+  "pt": "Depois de esperar uma hora, o ônibus finalmente chegou.",
+  "level": 3
+ },
+ {
+  "target": "重要",
+  "zh": "我觉得健康比钱更重要。",
+  "py": "Wǒ juéde jiànkāng bǐ qián gèng zhòngyào.",
+  "pt": "Acho que a saúde é mais importante que o dinheiro.",
+  "level": 3
+ },
+ {
+  "target": "周末",
+  "zh": "这个周末你有什么打算？",
+  "py": "Zhège zhōumò nǐ yǒu shénme dǎsuan?",
+  "pt": "Quais são seus planos para este fim de semana?",
+  "level": 3
+ },
+ {
+  "target": "注意",
+  "zh": "过马路的时候要注意安全。",
+  "py": "Guò mǎlù de shíhou yào zhùyì ānquán.",
+  "pt": "Ao atravessar a rua, preste atenção à segurança.",
+  "level": 3
+ },
+ {
+  "target": "自行车",
+  "zh": "我的自行车坏了，今天只能走路去学校。",
+  "py": "Wǒ de zìxíngchē huài le, jīntiān zhǐ néng zǒulù qù xuéxiào.",
+  "pt": "Minha bicicleta quebrou; hoje só posso ir a pé para a escola.",
+  "level": 3
+ },
+ {
+  "target": "作业",
+  "zh": "今天的作业太多了，我做到十一点。",
+  "py": "Jīntiān de zuòyè tài duō le, wǒ zuò dào shíyī diǎn.",
+  "pt": "A lição de casa de hoje era tanta que fiquei fazendo até as onze.",
+  "level": 3
+ },
+ {
+  "target": "最后",
+  "zh": "比赛的最后五分钟，我们进了一个球。",
+  "py": "Bǐsài de zuìhòu wǔ fēnzhōng, wǒmen jìn le yí gè qiú.",
+  "pt": "Nos últimos cinco minutos do jogo, marcamos um gol.",
+  "level": 3
+ },
+ {
+  "target": "中间",
+  "zh": "照片中间的人是我爸爸。",
+  "py": "Zhàopiàn zhōngjiān de rén shì wǒ bàba.",
+  "pt": "A pessoa no meio da foto é o meu pai.",
+  "level": 3
+ },
+ {
+  "target": "主要",
+  "zh": "他来中国的主要目的是学汉语。",
+  "py": "Tā lái Zhōngguó de zhǔyào mùdì shì xué Hànyǔ.",
+  "pt": "O principal objetivo dele ao vir à China é aprender chinês.",
+  "level": 3
+ },
+ {
+  "target": "记得",
+  "zh": "你还记得我们第一次见面的地方吗？",
+  "py": "Nǐ hái jìde wǒmen dì-yī cì jiànmiàn de dìfang ma?",
+  "pt": "Você ainda se lembra do lugar onde nos vimos pela primeira vez?",
+  "level": 3
+ },
+ {
+  "target": "街道",
+  "zh": "晚上的街道上没有什么人。",
+  "py": "Wǎnshang de jiēdào shang méiyǒu shénme rén.",
+  "pt": "À noite quase não há ninguém nas ruas.",
+  "level": 3
+ },
+ {
+  "target": "经过",
+  "zh": "从我家到公司要经过一个公园。",
+  "py": "Cóng wǒ jiā dào gōngsī yào jīngguò yí gè gōngyuán.",
+  "pt": "Da minha casa até a empresa, passo por um parque.",
+  "level": 3
+ },
+ {
+  "target": "搬",
+  "zh": "下个月我们要搬到上海去住。",
+  "py": "Xià gè yuè wǒmen yào bān dào Shànghǎi qù zhù.",
+  "pt": "No mês que vem vamos nos mudar para Xangai.",
+  "level": 3
+ },
+ {
+  "target": "饱",
+  "zh": "谢谢，我已经吃饱了。",
+  "py": "Xièxie, wǒ yǐjīng chī bǎo le.",
+  "pt": "Obrigado, já estou satisfeito.",
+  "level": 3
+ },
+ {
+  "target": "饿",
+  "zh": "我从早上到现在什么都没吃，饿死了。",
+  "py": "Wǒ cóng zǎoshang dào xiànzài shénme dōu méi chī, è sǐ le.",
+  "pt": "Não comi nada desde a manhã; estou morrendo de fome.",
+  "level": 3
+ },
+ {
+  "target": "换",
+  "zh": "这件衣服太小了，我想换一件大的。",
+  "py": "Zhè jiàn yīfu tài xiǎo le, wǒ xiǎng huàn yí jiàn dà de.",
+  "pt": "Esta roupa é pequena demais; quero trocar por uma maior.",
+  "level": 3
+ },
+ {
+  "target": "借",
+  "zh": "我可以借一下你的笔吗？",
+  "py": "Wǒ kěyǐ jiè yíxià nǐ de bǐ ma?",
+  "pt": "Posso pegar a sua caneta emprestada?",
+  "level": 3
+ },
+ {
+  "target": "渴",
+  "zh": "我渴了，想喝点儿水。",
+  "py": "Wǒ kě le, xiǎng hē diǎnr shuǐ.",
+  "pt": "Estou com sede, quero beber um pouco de água.",
+  "level": 3
+ },
+ {
+  "target": "哭",
+  "zh": "电影的最后，很多观众都哭了。",
+  "py": "Diànyǐng de zuìhòu, hěn duō guānzhòng dōu kū le.",
+  "pt": "No final do filme, muitos espectadores choraram.",
+  "level": 3
+ },
+ {
+  "target": "胖",
+  "zh": "我最近吃得太多，胖了不少。",
+  "py": "Wǒ zuìjìn chī de tài duō, pàng le bù shǎo.",
+  "pt": "Ultimamente comi demais e engordei bastante.",
+  "level": 3
+ },
+ {
+  "target": "骑",
+  "zh": "我小时候学过骑马。",
+  "py": "Wǒ xiǎo shíhou xué guo qí mǎ.",
+  "pt": "Quando eu era pequeno, aprendi a andar a cavalo.",
+  "level": 3
+ },
+ {
+  "target": "伞",
+  "zh": "下雨了，别忘了带伞。",
+  "py": "Xià yǔ le, bié wàng le dài sǎn.",
+  "pt": "Está chovendo, não esqueça o guarda-chuva.",
+  "level": 3
+ },
+ {
+  "target": "试",
+  "zh": "这件衣服我可以试一下吗？",
+  "py": "Zhè jiàn yīfu wǒ kěyǐ shì yíxià ma?",
+  "pt": "Posso experimentar esta roupa?",
+  "level": 3
+ },
+ {
+  "target": "瘦",
+  "zh": "她最近瘦了很多，因为每天都去跑步。",
+  "py": "Tā zuìjìn shòu le hěn duō, yīnwèi měi tiān dōu qù pǎobù.",
+  "pt": "Ela emagreceu muito ultimamente, porque corre todos os dias.",
+  "level": 3
+ },
+ {
+  "target": "疼",
+  "zh": "我牙疼，得去看医生。",
+  "py": "Wǒ yá téng, děi qù kàn yīshēng.",
+  "pt": "Estou com dor de dente; preciso ir ao médico.",
+  "level": 3
+ },
+ {
+  "target": "甜",
+  "zh": "这个西瓜又大又甜。",
+  "py": "Zhège xīguā yòu dà yòu tián.",
+  "pt": "Esta melancia é grande e doce.",
+  "level": 3
+ },
+ {
+  "target": "碗",
+  "zh": "我饿了，吃了两碗米饭。",
+  "py": "Wǒ è le, chī le liǎng wǎn mǐfàn.",
+  "pt": "Eu estava com fome e comi duas tigelas de arroz.",
+  "level": 3
+ },
+ {
+  "target": "像",
+  "zh": "她长得很像她妈妈。",
+  "py": "Tā zhǎng de hěn xiàng tā māma.",
+  "pt": "Ela é muito parecida com a mãe.",
+  "level": 3
+ },
+ {
+  "target": "层",
+  "zh": "这座大楼一共有三十层。",
+  "py": "Zhè zuò dàlóu yígòng yǒu sānshí céng.",
+  "pt": "Este prédio tem trinta andares no total.",
+  "level": 3
+ },
+ {
+  "target": "船",
+  "zh": "我们坐船从重庆到了上海。",
+  "py": "Wǒmen zuò chuán cóng Chóngqìng dào le Shànghǎi.",
+  "pt": "Fomos de barco de Chongqing até Xangai.",
+  "level": 3
+ },
+ {
+  "target": "灯",
+  "zh": "离开房间的时候，请关灯。",
+  "py": "Líkāi fángjiān de shíhou, qǐng guān dēng.",
+  "pt": "Ao sair do quarto, por favor, apague a luz.",
+  "level": 3
+ },
+ {
+  "target": "脚",
+  "zh": "我走了一天的路，脚很疼。",
+  "py": "Wǒ zǒu le yì tiān de lù, jiǎo hěn téng.",
+  "pt": "Andei o dia inteiro e meus pés estão doendo.",
+  "level": 3
+ },
+ {
+  "target": "脸",
+  "zh": "听到老师表扬她，她的脸一下子红了。",
+  "py": "Tīngdào lǎoshī biǎoyáng tā, tā de liǎn yíxiàzi hóng le.",
+  "pt": "Ao ouvir o elogio do professor, o rosto dela ficou vermelho na hora.",
+  "level": 3
+ },
+ {
+  "target": "鸟",
+  "zh": "树上有一只小鸟在唱歌。",
+  "py": "Shù shang yǒu yì zhī xiǎo niǎo zài chànggē.",
+  "pt": "Há um passarinho cantando na árvore.",
+  "level": 3
+ },
+ {
+  "target": "蓝",
+  "zh": "今天天气很好，天很蓝。",
+  "py": "Jīntiān tiānqì hěn hǎo, tiān hěn lán.",
+  "pt": "Hoje o tempo está ótimo e o céu está bem azul.",
+  "level": 3
+ },
+ {
+  "target": "绿",
+  "zh": "春天来了，树都绿了。",
+  "py": "Chūntiān lái le, shù dōu lǜ le.",
+  "pt": "A primavera chegou e as árvores ficaram verdes.",
+  "level": 3
+ },
+ {
+  "target": "刻",
+  "zh": "现在是下午三点一刻。",
+  "py": "Xiànzài shì xiàwǔ sān diǎn yí kè.",
+  "pt": "Agora são três e quinze da tarde.",
+  "level": 3
+ },
+ {
+  "target": "双",
+  "zh": "我想买一双运动鞋。",
+  "py": "Wǒ xiǎng mǎi yì shuāng yùndòngxié.",
+  "pt": "Quero comprar um par de tênis.",
+  "level": 3
+ },
+ {
+  "target": "辆",
+  "zh": "楼下停着一辆红色的汽车。",
+  "py": "Lóu xià tíng zhe yí liàng hóngsè de qìchē.",
+  "pt": "Há um carro vermelho estacionado lá embaixo.",
+  "level": 3
+ },
+ {
+  "target": "张",
+  "zh": "我买了两张去上海的火车票。",
+  "py": "Wǒ mǎi le liǎng zhāng qù Shànghǎi de huǒchēpiào.",
+  "pt": "Comprei duas passagens de trem para Xangai.",
+  "level": 3
+ },
+ {
+  "target": "花",
+  "zh": "春天到了，公园里的花都开了。",
+  "py": "Chūntiān dào le, gōngyuán lǐ de huā dōu kāi le.",
+  "pt": "A primavera chegou e as flores do parque desabrocharam.",
+  "level": 3
+ },
+ {
+  "target": "讲",
+  "zh": "爸爸每天晚上给孩子讲故事。",
+  "py": "Bàba měi tiān wǎnshang gěi háizi jiǎng gùshi.",
+  "pt": "Todas as noites o papai conta histórias para o filho.",
+  "level": 3
+ },
+ {
+  "target": "教",
+  "zh": "我妈妈在中学教英语。",
+  "py": "Wǒ māma zài zhōngxué jiāo Yīngyǔ.",
+  "pt": "Minha mãe dá aula de inglês numa escola de ensino médio.",
+  "level": 3
+ },
+ {
+  "target": "接",
+  "zh": "下班以后，我要去学校接孩子。",
+  "py": "Xiàbān yǐhòu, wǒ yào qù xuéxiào jiē háizi.",
+  "pt": "Depois do trabalho, preciso buscar meu filho na escola.",
+  "level": 3
+ },
+ {
+  "target": "旧",
+  "zh": "这个手机太旧了，我想买个新的。",
+  "py": "Zhège shǒujī tài jiù le, wǒ xiǎng mǎi gè xīn de.",
+  "pt": "Este celular está velho demais; quero comprar um novo.",
+  "level": 3
+ },
+ {
+  "target": "短",
+  "zh": "冬天白天短，晚上长。",
+  "py": "Dōngtiān báitiān duǎn, wǎnshang cháng.",
+  "pt": "No inverno os dias são curtos e as noites, longas.",
+  "level": 3
+ }
+]

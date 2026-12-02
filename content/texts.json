@@ -1,0 +1,2017 @@
+[
+ {
+  "id": "t3-01",
+  "level": 3,
+  "genre": "cotidiano",
+  "title": "我的周末",
+  "titlePt": "O meu fim de semana",
+  "sentences": [
+   {
+    "zh": "周末我一般起得比较晚。",
+    "py": "Zhōumò wǒ yìbān qǐ de bǐjiào wǎn.",
+    "pt": "No fim de semana, eu costumo acordar bem tarde."
+   },
+   {
+    "zh": "吃完早饭以后，我常常去附近的公园跑步。",
+    "py": "Chīwán zǎofàn yǐhòu, wǒ chángcháng qù fùjìn de gōngyuán pǎobù.",
+    "pt": "Depois do café da manhã, muitas vezes vou correr no parque aqui perto."
+   },
+   {
+    "zh": "中午我和朋友一起去饭馆吃饭，我们最喜欢吃面条。",
+    "py": "Zhōngwǔ wǒ hé péngyou yìqǐ qù fànguǎn chīfàn, wǒmen zuì xǐhuan chī miàntiáo.",
+    "pt": "Ao meio-dia vou almoçar num restaurante com amigos; o que mais gostamos de comer é macarrão."
+   },
+   {
+    "zh": "下午我在家里打扫房间，洗衣服，有时候也看一会儿书。",
+    "py": "Xiàwǔ wǒ zài jiā li dǎsǎo fángjiān, xǐ yīfu, yǒu shíhou yě kàn yíhuìr shū.",
+    "pt": "À tarde fico em casa arrumando o quarto e lavando roupa; às vezes também leio um pouco.",
+    "p": true
+   },
+   {
+    "zh": "晚上我给妈妈打电话，告诉她我这一周的生活。",
+    "py": "Wǎnshang wǒ gěi māma dǎ diànhuà, gàosu tā wǒ zhè yì zhōu de shēnghuó.",
+    "pt": "À noite ligo para a minha mãe e conto para ela como foi a minha semana."
+   },
+   {
+    "zh": "虽然周末很简单，但是我觉得很舒服。",
+    "py": "Suīrán zhōumò hěn jiǎndān, dànshì wǒ juéde hěn shūfu.",
+    "pt": "Meu fim de semana é simples, mas eu me sinto muito bem assim."
+   }
+  ],
+  "keywords": [
+   "周末",
+   "起得比较晚",
+   "吃完早饭",
+   "公园跑步",
+   "饭馆",
+   "面条",
+   "打扫房间",
+   "洗衣服",
+   "看一会儿书",
+   "打电话",
+   "生活",
+   "简单",
+   "舒服"
+  ],
+  "task": {
+   "zh": "写一写你的周末：你一般几点起床？上午、下午和晚上都做什么？你觉得你的周末怎么样？",
+   "pt": "Escreva sobre o seu fim de semana: a que horas você costuma acordar? O que faz de manhã, à tarde e à noite? O que você acha do seu fim de semana?"
+  }
+ },
+ {
+  "id": "t3-02",
+  "level": 3,
+  "genre": "narrativo",
+  "title": "一把雨伞",
+  "titlePt": "Um guarda-chuva",
+  "sentences": [
+   {
+    "zh": "上个星期三，我下课的时候突然下起了大雨。",
+    "py": "Shàng ge xīngqīsān, wǒ xiàkè de shíhou tūrán xiàqǐ le dàyǔ.",
+    "pt": "Na quarta-feira passada, quando a aula acabou, de repente começou a chover forte."
+   },
+   {
+    "zh": "我没有带伞，只好站在教学楼门口等雨停。",
+    "py": "Wǒ méiyǒu dài sǎn, zhǐhǎo zhàn zài jiàoxuélóu ménkǒu děng yǔ tíng.",
+    "pt": "Eu não tinha trazido guarda-chuva, então tive que ficar na porta do prédio das salas de aula esperando a chuva parar."
+   },
+   {
+    "zh": "这时，一个不认识的女同学走过来，问我要去哪儿。",
+    "py": "Zhè shí, yí ge bú rènshi de nǚ tóngxué zǒu guòlai, wèn wǒ yào qù nǎr.",
+    "pt": "Nesse momento, uma colega que eu não conhecia se aproximou e me perguntou para onde eu ia."
+   },
+   {
+    "zh": "我说我要去图书馆。",
+    "py": "Wǒ shuō wǒ yào qù túshūguǎn.",
+    "pt": "Eu disse que ia para a biblioteca."
+   },
+   {
+    "zh": "她笑着说：“我也去那儿，我们一起走吧。”",
+    "py": "Tā xiàozhe shuō: \"Wǒ yě qù nàr, wǒmen yìqǐ zǒu ba.\"",
+    "pt": "Ela sorriu e disse: “Eu também vou para lá, vamos juntas.”"
+   },
+   {
+    "zh": "就这样，我们打着一把伞走到了图书馆。",
+    "py": "Jiù zhèyàng, wǒmen dǎzhe yì bǎ sǎn zǒudào le túshūguǎn.",
+    "pt": "E assim fomos até a biblioteca debaixo de um só guarda-chuva.",
+    "p": true
+   },
+   {
+    "zh": "后来，她成了我在中国的第一个好朋友。",
+    "py": "Hòulái, tā chéngle wǒ zài Zhōngguó de dì-yī ge hǎo péngyou.",
+    "pt": "Depois, ela se tornou a minha primeira grande amiga na China."
+   }
+  ],
+  "keywords": [
+   "上个星期三",
+   "下课",
+   "突然",
+   "大雨",
+   "没有带伞",
+   "只好",
+   "门口",
+   "不认识",
+   "图书馆",
+   "一起走吧",
+   "一把伞",
+   "第一个好朋友"
+  ],
+  "task": {
+   "zh": "写一个你在国外得到别人帮助的小故事：什么时候？在哪儿？发生了什么？后来怎么样了？",
+   "pt": "Escreva uma pequena história em que alguém ajudou você no exterior: quando foi? Onde? O que aconteceu? E depois?"
+  }
+ },
+ {
+  "id": "t3-03",
+  "level": 3,
+  "genre": "cultural",
+  "title": "中国人的春节",
+  "titlePt": "O Ano-Novo Chinês",
+  "sentences": [
+   {
+    "zh": "春节是中国最重要的节日。",
+    "py": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì.",
+    "pt": "A Festa da Primavera é a festa mais importante da China."
+   },
+   {
+    "zh": "春节以前，很多人不管离家多远，都要回家和家人见面。",
+    "py": "Chūnjié yǐqián, hěn duō rén bùguǎn lí jiā duō yuǎn, dōu yào huíjiā hé jiārén jiànmiàn.",
+    "pt": "Antes da festa, muita gente, por mais longe que esteja de casa, volta para encontrar a família."
+   },
+   {
+    "zh": "大家一起打扫房子，在门上贴红色的“福”字。",
+    "py": "Dàjiā yìqǐ dǎsǎo fángzi, zài mén shang tiē hóngsè de \"fú\" zì.",
+    "pt": "Todos limpam a casa juntos e colam na porta o caractere “福” (sorte), em vermelho."
+   },
+   {
+    "zh": "过年的前一天晚上，一家人坐在一起吃饭、看电视、聊天，一直到很晚。",
+    "py": "Guònián de qián yì tiān wǎnshang, yì jiā rén zuò zài yìqǐ chīfàn, kàn diànshì, liáotiān, yìzhí dào hěn wǎn.",
+    "pt": "Na noite da véspera do Ano-Novo, a família inteira se senta junta para comer, ver televisão e conversar até tarde.",
+    "p": true
+   },
+   {
+    "zh": "孩子们最高兴，因为他们能收到长辈给的红包。",
+    "py": "Háizimen zuì gāoxìng, yīnwèi tāmen néng shōudào zhǎngbèi gěi de hóngbāo.",
+    "pt": "As crianças são as mais felizes, porque ganham dos mais velhos envelopes vermelhos com dinheiro."
+   },
+   {
+    "zh": "对中国人来说，春节最重要的是一家人在一起。",
+    "py": "Duì Zhōngguórén lái shuō, Chūnjié zuì zhòngyào de shì yì jiā rén zài yìqǐ.",
+    "pt": "Para os chineses, o mais importante da Festa da Primavera é a família estar reunida."
+   }
+  ],
+  "keywords": [
+   "春节",
+   "最重要的节日",
+   "不管",
+   "回家",
+   "打扫房子",
+   "红色",
+   "福",
+   "一家人",
+   "一直到很晚",
+   "孩子们",
+   "红包",
+   "在一起"
+  ],
+  "task": {
+   "zh": "介绍一个你们国家最重要的节日：人们在节日前做什么？节日那天怎么过？这个节日对大家有什么意义？",
+   "pt": "Apresente a festa mais importante do seu país: o que as pessoas fazem antes dela? Como passam o dia? Que significado ela tem para todos?"
+  }
+ },
+ {
+  "id": "t3-04",
+  "level": 3,
+  "genre": "academico",
+  "title": "我怎么学汉字",
+  "titlePt": "Como eu estudo caracteres",
+  "sentences": [
+   {
+    "zh": "学习汉语的时候，我觉得最难的是写汉字。",
+    "py": "Xuéxí Hànyǔ de shíhou, wǒ juéde zuì nán de shì xiě Hànzì.",
+    "pt": "Estudando chinês, o que eu acho mais difícil é escrever os caracteres."
+   },
+   {
+    "zh": "刚开始，我总是记不住，写了就忘。",
+    "py": "Gāng kāishǐ, wǒ zǒngshì jì bu zhù, xiěle jiù wàng.",
+    "pt": "No começo, eu nunca conseguia memorizar: escrevia e logo esquecia."
+   },
+   {
+    "zh": "后来老师告诉我一个好方法：每天只学十个字，但是要多写几遍。",
+    "py": "Hòulái lǎoshī gàosu wǒ yí ge hǎo fāngfǎ: měi tiān zhǐ xué shí ge zì, dànshì yào duō xiě jǐ biàn.",
+    "pt": "Depois, a professora me ensinou um bom método: aprender só dez caracteres por dia, mas escrevê-los várias vezes.",
+    "p": true
+   },
+   {
+    "zh": "我还把新字写在小纸上，放在桌子上和冰箱上。",
+    "py": "Wǒ hái bǎ xīn zì xiě zài xiǎo zhǐ shang, fàng zài zhuōzi shang hé bīngxiāng shang.",
+    "pt": "Eu também escrevo os caracteres novos em papeizinhos e coloco na mesa e na geladeira."
+   },
+   {
+    "zh": "第二天早上，我先不看书，自己写一遍，再检查对不对。",
+    "py": "Dì-èr tiān zǎoshang, wǒ xiān bú kàn shū, zìjǐ xiě yí biàn, zài jiǎnchá duì bu duì.",
+    "pt": "Na manhã seguinte, primeiro escrevo tudo de novo sem olhar o livro e depois confiro se está certo."
+   },
+   {
+    "zh": "现在我已经认识一千多个汉字了，我对自己越来越有信心。",
+    "py": "Xiànzài wǒ yǐjīng rènshi yìqiān duō ge Hànzì le, wǒ duì zìjǐ yuè lái yuè yǒu xìnxīn.",
+    "pt": "Agora já conheço mais de mil caracteres e estou cada vez mais confiante.",
+    "p": true
+   }
+  ],
+  "keywords": [
+   "学习汉语",
+   "最难",
+   "写汉字",
+   "记不住",
+   "好方法",
+   "每天",
+   "十个字",
+   "多写几遍",
+   "小纸",
+   "第二天",
+   "检查",
+   "一千多个",
+   "越来越有信心"
+  ],
+  "task": {
+   "zh": "写一写你学习汉语（或者另一门外语）的方法：你觉得什么最难？你用什么方法？效果怎么样？",
+   "pt": "Escreva sobre o seu método para estudar chinês (ou outra língua estrangeira): o que você acha mais difícil? Que método usa? Qual tem sido o resultado?"
+  }
+ },
+ {
+  "id": "t4-01",
+  "level": 4,
+  "genre": "cotidiano",
+  "title": "搬家",
+  "titlePt": "A mudança",
+  "sentences": [
+   {
+    "zh": "上个月，我从学校宿舍搬到了外面的一套小公寓。",
+    "py": "Shàng ge yuè, wǒ cóng xuéxiào sùshè bāndào le wàimiàn de yí tào xiǎo gōngyù.",
+    "pt": "No mês passado, eu me mudei do alojamento da universidade para um pequeno apartamento fora do campus."
+   },
+   {
+    "zh": "新家离学校不太远，骑自行车只要十分钟。",
+    "py": "Xīn jiā lí xuéxiào bú tài yuǎn, qí zìxíngchē zhǐyào shí fēnzhōng.",
+    "pt": "A casa nova não fica muito longe da universidade: de bicicleta são só dez minutos."
+   },
+   {
+    "zh": "房间虽然不大，但是很干净，窗户也很大，阳光很好。",
+    "py": "Fángjiān suīrán bú dà, dànshì hěn gānjìng, chuānghu yě hěn dà, yángguāng hěn hǎo.",
+    "pt": "O quarto não é grande, mas é bem limpo, a janela é grande e bate muito sol."
+   },
+   {
+    "zh": "搬家那天，我的两个朋友来帮忙。",
+    "py": "Bānjiā nà tiān, wǒ de liǎng ge péngyou lái bāngmáng.",
+    "pt": "No dia da mudança, dois amigos vieram ajudar.",
+    "p": true
+   },
+   {
+    "zh": "我们把箱子一个一个地搬上楼，累得满头大汗。",
+    "py": "Wǒmen bǎ xiāngzi yí ge yí ge de bān shàng lóu, lèi de mǎntóu dàhàn.",
+    "pt": "Levamos as caixas escada acima uma por uma e ficamos exaustos, suando em bicas."
+   },
+   {
+    "zh": "搬完以后，我请他们去楼下的小饭馆吃饭，表示感谢。",
+    "py": "Bānwán yǐhòu, wǒ qǐng tāmen qù lóu xià de xiǎo fànguǎn chīfàn, biǎoshì gǎnxiè.",
+    "pt": "Quando terminamos, convidei os dois para comer no restaurantezinho do térreo, para agradecer."
+   },
+   {
+    "zh": "一个人住以后，我发现生活中有很多事情需要自己解决。",
+    "py": "Yí ge rén zhù yǐhòu, wǒ fāxiàn shēnghuó zhōng yǒu hěn duō shìqing xūyào zìjǐ jiějué.",
+    "pt": "Depois que passei a morar sozinho, descobri que no dia a dia há muitas coisas que eu mesmo preciso resolver.",
+    "p": true
+   },
+   {
+    "zh": "比如，我得自己做饭、交电费，还要学会跟房东打交道。",
+    "py": "Bǐrú, wǒ děi zìjǐ zuòfàn, jiāo diànfèi, hái yào xuéhuì gēn fángdōng dǎ jiāodao.",
+    "pt": "Por exemplo, tenho que cozinhar, pagar a conta de luz e ainda aprender a lidar com o proprietário."
+   },
+   {
+    "zh": "虽然有点儿麻烦，但我觉得自己变得更独立了。",
+    "py": "Suīrán yǒudiǎnr máfan, dàn wǒ juéde zìjǐ biàn de gèng dúlì le.",
+    "pt": "Dá um pouco de trabalho, mas sinto que fiquei mais independente."
+   }
+  ],
+  "keywords": [
+   "搬到",
+   "小公寓",
+   "骑自行车",
+   "干净",
+   "阳光",
+   "帮忙",
+   "箱子",
+   "满头大汗",
+   "表示感谢",
+   "一个人住",
+   "自己解决",
+   "交电费",
+   "打交道",
+   "独立"
+  ],
+  "task": {
+   "zh": "写一写你搬家或者换一个新环境的经历：新的地方怎么样？谁帮了你？这次经历让你有什么变化？",
+   "pt": "Escreva sobre uma mudança de casa ou de ambiente que você viveu: como era o lugar novo? Quem ajudou você? O que essa experiência mudou em você?"
+  }
+ },
+ {
+  "id": "t4-02",
+  "level": 4,
+  "genre": "academico",
+  "title": "我的复习方法",
+  "titlePt": "O meu método de revisão",
+  "sentences": [
+   {
+    "zh": "每次考试以前，很多同学都会觉得紧张。",
+    "py": "Měi cì kǎoshì yǐqián, hěn duō tóngxué dōu huì juéde jǐnzhāng.",
+    "pt": "Antes de cada prova, muitos colegas ficam nervosos."
+   },
+   {
+    "zh": "其实，只要方法正确，复习并不是一件痛苦的事。",
+    "py": "Qíshí, zhǐyào fāngfǎ zhèngquè, fùxí bìng bú shì yí jiàn tòngkǔ de shì.",
+    "pt": "Na verdade, se o método for correto, revisar não é nada sofrido."
+   },
+   {
+    "zh": "首先，我会提前两个星期做一个计划，把要复习的内容分成几个部分。",
+    "py": "Shǒuxiān, wǒ huì tíqián liǎng ge xīngqī zuò yí ge jìhuà, bǎ yào fùxí de nèiróng fēnchéng jǐ ge bùfen.",
+    "pt": "Primeiro, faço um plano com duas semanas de antecedência e divido a matéria a revisar em várias partes.",
+    "p": true
+   },
+   {
+    "zh": "其次，我不会一直看书，而是先合上书，试着自己把重点写下来。",
+    "py": "Qícì, wǒ bú huì yìzhí kàn shū, ér shì xiān héshang shū, shìzhe zìjǐ bǎ zhòngdiǎn xiě xiàlai.",
+    "pt": "Em segundo lugar, não fico só lendo: fecho o livro e tento escrever sozinho os pontos principais."
+   },
+   {
+    "zh": "如果写不出来，就说明这个地方还没有真正掌握。",
+    "py": "Rúguǒ xiě bu chūlai, jiù shuōmíng zhège dìfang hái méiyǒu zhēnzhèng zhǎngwò.",
+    "pt": "Se não consigo escrever, isso mostra que ainda não dominei de verdade aquela parte."
+   },
+   {
+    "zh": "另外，我常常和同学互相提问，这样既有意思，又能发现自己的问题。",
+    "py": "Lìngwài, wǒ chángcháng hé tóngxué hùxiāng tíwèn, zhèyàng jì yǒu yìsi, yòu néng fāxiàn zìjǐ de wèntí.",
+    "pt": "Além disso, muitas vezes eu e meus colegas fazemos perguntas uns aos outros; é divertido e ajuda a descobrir nossos pontos fracos."
+   },
+   {
+    "zh": "最后，考试前一天晚上我一定早点儿睡觉，因为休息好了，脑子才会清楚。",
+    "py": "Zuìhòu, kǎoshì qián yì tiān wǎnshang wǒ yídìng zǎo diǎnr shuìjiào, yīnwèi xiūxi hǎo le, nǎozi cái huì qīngchu.",
+    "pt": "Por último, na noite anterior à prova eu sempre durmo cedo, porque só com descanso a cabeça fica clara.",
+    "p": true
+   }
+  ],
+  "keywords": [
+   "考试",
+   "紧张",
+   "方法正确",
+   "首先",
+   "计划",
+   "分成几个部分",
+   "其次",
+   "合上书",
+   "重点",
+   "写不出来",
+   "掌握",
+   "另外",
+   "互相提问",
+   "最后",
+   "早点儿睡觉"
+  ],
+  "task": {
+   "zh": "介绍你自己准备考试的方法，用“首先……其次……另外……最后……”把步骤说清楚。",
+   "pt": "Apresente o seu método para se preparar para provas, explicando as etapas com “首先……其次……另外……最后……”."
+  }
+ },
+ {
+  "id": "t4-03",
+  "level": 4,
+  "genre": "cultural",
+  "title": "中国人和茶",
+  "titlePt": "Os chineses e o chá",
+  "sentences": [
+   {
+    "zh": "中国是茶的故乡，喝茶的历史已经有几千年了。",
+    "py": "Zhōngguó shì chá de gùxiāng, hē chá de lìshǐ yǐjīng yǒu jǐ qiān nián le.",
+    "pt": "A China é a terra natal do chá, e o hábito de bebê-lo já tem alguns milhares de anos."
+   },
+   {
+    "zh": "在中国，不同的地方有不同的喝茶习惯。",
+    "py": "Zài Zhōngguó, bùtóng de dìfang yǒu bùtóng de hē chá xíguàn.",
+    "pt": "Na China, cada região tem os seus costumes de tomar chá."
+   },
+   {
+    "zh": "南方人比较喜欢绿茶，北方人常喝花茶，而广东人早上喜欢去茶楼，一边喝茶一边吃点心。",
+    "py": "Nánfāng rén bǐjiào xǐhuan lǜchá, běifāng rén cháng hē huāchá, ér Guǎngdōng rén zǎoshang xǐhuan qù chálóu, yìbiān hē chá yìbiān chī diǎnxin.",
+    "pt": "No sul as pessoas preferem chá verde, no norte se bebe muito chá de flores, e os cantoneses gostam de ir de manhã às casas de chá para tomar chá comendo petiscos."
+   },
+   {
+    "zh": "对中国人来说，茶不只是一种饮料，也是一种礼貌。",
+    "py": "Duì Zhōngguórén lái shuō, chá bù zhǐ shì yì zhǒng yǐnliào, yě shì yì zhǒng lǐmào.",
+    "pt": "Para os chineses, o chá não é só uma bebida, é também uma forma de cortesia.",
+    "p": true
+   },
+   {
+    "zh": "家里来了客人，主人一般会先给客人倒一杯热茶。",
+    "py": "Jiā li láile kèrén, zhǔrén yìbān huì xiān gěi kèrén dào yì bēi rè chá.",
+    "pt": "Quando chega uma visita, o anfitrião normalmente começa servindo-lhe uma xícara de chá quente."
+   },
+   {
+    "zh": "朋友见面的时候，大家坐下来慢慢喝茶，也能慢慢聊天。",
+    "py": "Péngyou jiànmiàn de shíhou, dàjiā zuò xiàlai mànmàn hē chá, yě néng mànmàn liáotiān.",
+    "pt": "Quando os amigos se encontram, sentam-se para tomar chá com calma e também conversar com calma."
+   },
+   {
+    "zh": "现在，越来越多的外国人也开始喜欢中国茶了。",
+    "py": "Xiànzài, yuè lái yuè duō de wàiguórén yě kāishǐ xǐhuan Zhōngguó chá le.",
+    "pt": "Hoje, cada vez mais estrangeiros também começam a gostar do chá chinês.",
+    "p": true
+   }
+  ],
+  "keywords": [
+   "茶的故乡",
+   "几千年",
+   "喝茶习惯",
+   "绿茶",
+   "花茶",
+   "茶楼",
+   "一边喝茶一边吃点心",
+   "不只是",
+   "饮料",
+   "礼貌",
+   "客人",
+   "倒一杯热茶",
+   "慢慢聊天",
+   "外国人"
+  ],
+  "task": {
+   "zh": "介绍一种你们国家的饮料或食物：它有多长的历史？人们什么时候、怎么吃（喝）？它和你们的文化有什么关系？",
+   "pt": "Apresente uma bebida ou comida do seu país: quanto tempo de história ela tem? Quando e como as pessoas a consomem? Que relação ela tem com a sua cultura?"
+  }
+ },
+ {
+  "id": "t4-04",
+  "level": 4,
+  "genre": "argumentativo",
+  "title": "网上购物的好处和坏处",
+  "titlePt": "Prós e contras das compras on-line",
+  "sentences": [
+   {
+    "zh": "现在，网上购物已经成了很多人生活中的一部分。",
+    "py": "Xiànzài, wǎngshàng gòuwù yǐjīng chéngle hěn duō rén shēnghuó zhōng de yí bùfen.",
+    "pt": "Hoje, as compras pela internet já fazem parte da vida de muita gente."
+   },
+   {
+    "zh": "网上购物有很多好处。",
+    "py": "Wǎngshàng gòuwù yǒu hěn duō hǎochù.",
+    "pt": "Comprar on-line tem muitas vantagens.",
+    "p": true
+   },
+   {
+    "zh": "第一，它很方便，不用出门，在手机上点几下，东西就会送到家门口。",
+    "py": "Dì-yī, tā hěn fāngbiàn, búyòng chūmén, zài shǒujī shang diǎn jǐ xià, dōngxi jiù huì sòngdào jiā ménkǒu.",
+    "pt": "Primeiro, é muito prático: não é preciso sair de casa; com alguns toques no celular, a encomenda chega à sua porta."
+   },
+   {
+    "zh": "第二，网上的东西种类多，价格也常常比商店便宜。",
+    "py": "Dì-èr, wǎngshàng de dōngxi zhǒnglèi duō, jiàgé yě chángcháng bǐ shāngdiàn piányi.",
+    "pt": "Segundo, na internet há muita variedade, e os preços muitas vezes são mais baixos do que nas lojas."
+   },
+   {
+    "zh": "但是，网上购物也有一些问题。",
+    "py": "Dànshì, wǎngshàng gòuwù yě yǒu yìxiē wèntí.",
+    "pt": "Mas as compras on-line também têm alguns problemas.",
+    "p": true
+   },
+   {
+    "zh": "因为看不到真的东西，所以买到的商品有时候跟照片上不一样。",
+    "py": "Yīnwèi kàn bu dào zhēn de dōngxi, suǒyǐ mǎidào de shāngpǐn yǒu shíhou gēn zhàopiàn shang bù yíyàng.",
+    "pt": "Como não vemos o produto de verdade, às vezes o que chega é diferente da foto."
+   },
+   {
+    "zh": "另外，买东西太容易了，很多人会买很多其实不需要的东西，浪费了不少钱。",
+    "py": "Lìngwài, mǎi dōngxi tài róngyì le, hěn duō rén huì mǎi hěn duō qíshí bù xūyào de dōngxi, làngfèile bù shǎo qián.",
+    "pt": "Além disso, comprar fica fácil demais: muita gente compra várias coisas de que nem precisa e desperdiça bastante dinheiro."
+   },
+   {
+    "zh": "我认为，网上购物本身没有错，关键是我们要学会控制自己，买东西以前先想一想：我真的需要它吗？",
+    "py": "Wǒ rènwéi, wǎngshàng gòuwù běnshēn méiyǒu cuò, guānjiàn shì wǒmen yào xuéhuì kòngzhì zìjǐ, mǎi dōngxi yǐqián xiān xiǎng yi xiǎng: wǒ zhēn de xūyào tā ma?",
+    "pt": "Na minha opinião, comprar on-line em si não é errado; o essencial é aprender a se controlar e, antes de comprar, pensar: eu realmente preciso disso?",
+    "p": true
+   }
+  ],
+  "keywords": [
+   "网上购物",
+   "一部分",
+   "好处",
+   "第一",
+   "方便",
+   "送到家门口",
+   "第二",
+   "价格",
+   "问题",
+   "看不到",
+   "跟照片上不一样",
+   "浪费",
+   "本身没有错",
+   "控制自己",
+   "真的需要"
+  ],
+  "task": {
+   "zh": "选择一个现代生活中的现象（比如外卖、短视频），写一写它的好处和坏处，最后说出你自己的看法。",
+   "pt": "Escolha um fenômeno da vida moderna (por exemplo, delivery de comida ou vídeos curtos), escreva sobre as vantagens e desvantagens e, no final, dê a sua opinião."
+  }
+ },
+ {
+  "id": "t4-05",
+  "level": 4,
+  "genre": "narrativo",
+  "title": "第一次面试",
+  "titlePt": "A minha primeira entrevista",
+  "sentences": [
+   {
+    "zh": "去年夏天，我参加了人生中第一次面试。",
+    "py": "Qùnián xiàtiān, wǒ cānjiāle rénshēng zhōng dì-yī cì miànshì.",
+    "pt": "No verão passado, fiz a primeira entrevista de emprego da minha vida."
+   },
+   {
+    "zh": "那是一家旅游公司，他们需要一个会说汉语和葡萄牙语的翻译。",
+    "py": "Nà shì yì jiā lǚyóu gōngsī, tāmen xūyào yí ge huì shuō Hànyǔ hé Pútáoyáyǔ de fānyì.",
+    "pt": "Era uma agência de turismo que precisava de um tradutor que falasse chinês e português."
+   },
+   {
+    "zh": "面试前一天晚上，我紧张得睡不着觉，一直在想经理会问什么问题。",
+    "py": "Miànshì qián yì tiān wǎnshang, wǒ jǐnzhāng de shuì bu zháo jiào, yìzhí zài xiǎng jīnglǐ huì wèn shénme wèntí.",
+    "pt": "Na noite anterior, eu estava tão nervoso que não conseguia dormir, pensando sem parar no que a gerente ia perguntar."
+   },
+   {
+    "zh": "第二天，我提前半个小时到了公司。",
+    "py": "Dì-èr tiān, wǒ tíqián bàn ge xiǎoshí dàole gōngsī.",
+    "pt": "No dia seguinte, cheguei à empresa meia hora adiantado.",
+    "p": true
+   },
+   {
+    "zh": "经理是一位很亲切的中年女士，她先让我用中文介绍自己，然后让我翻译了一段话。",
+    "py": "Jīnglǐ shì yí wèi hěn qīnqiè de zhōngnián nǚshì, tā xiān ràng wǒ yòng Zhōngwén jièshào zìjǐ, ránhòu ràng wǒ fānyìle yí duàn huà.",
+    "pt": "A gerente era uma senhora de meia-idade muito simpática; primeiro pediu que eu me apresentasse em chinês e depois me fez traduzir um trecho."
+   },
+   {
+    "zh": "因为太紧张，我说错了好几个词，脸一下子就红了。",
+    "py": "Yīnwèi tài jǐnzhāng, wǒ shuōcuòle hǎo jǐ ge cí, liǎn yíxiàzi jiù hóng le.",
+    "pt": "De tão nervoso, errei várias palavras e fiquei vermelho na hora."
+   },
+   {
+    "zh": "经理笑着对我说：“别着急，慢慢说。”",
+    "py": "Jīnglǐ xiàozhe duì wǒ shuō: \"Bié zháojí, mànmàn shuō.\"",
+    "pt": "A gerente sorriu e me disse: “Calma, fale devagar.”"
+   },
+   {
+    "zh": "听了这句话，我放松了很多，后面的回答也顺利多了。",
+    "py": "Tīngle zhè jù huà, wǒ fàngsōngle hěn duō, hòumiàn de huídá yě shùnlì duō le.",
+    "pt": "Ao ouvir isso, relaxei bastante, e as respostas seguintes saíram muito melhor."
+   },
+   {
+    "zh": "一个星期以后，我收到了公司的电话：我通过了！",
+    "py": "Yí ge xīngqī yǐhòu, wǒ shōudàole gōngsī de diànhuà: wǒ tōngguò le!",
+    "pt": "Uma semana depois, recebi uma ligação da empresa: eu tinha passado!",
+    "p": true
+   }
+  ],
+  "keywords": [
+   "去年夏天",
+   "第一次面试",
+   "旅游公司",
+   "翻译",
+   "紧张得睡不着觉",
+   "提前半个小时",
+   "经理",
+   "介绍自己",
+   "说错",
+   "脸一下子就红了",
+   "别着急",
+   "放松",
+   "顺利",
+   "通过了"
+  ],
+  "task": {
+   "zh": "写一写你人生中的一个“第一次”（第一次面试、第一次上台、第一次出国……）：当时你的心情怎么样？发生了什么？结果如何？",
+   "pt": "Escreva sobre uma “primeira vez” da sua vida (primeira entrevista, primeira apresentação, primeira viagem ao exterior…): como você se sentia? O que aconteceu? Qual foi o resultado?"
+  }
+ },
+ {
+  "id": "t4-06",
+  "level": 4,
+  "genre": "social",
+  "title": "共享单车",
+  "titlePt": "As bicicletas compartilhadas",
+  "sentences": [
+   {
+    "zh": "最近几年，在中国的大城市里，到处都能看到共享单车。",
+    "py": "Zuìjìn jǐ nián, zài Zhōngguó de dà chéngshì li, dàochù dōu néng kàndào gòngxiǎng dānchē.",
+    "pt": "Nos últimos anos, nas grandes cidades da China, vemos bicicletas compartilhadas por toda parte."
+   },
+   {
+    "zh": "用法很简单：打开手机，扫一下车上的二维码，车就能骑走了。",
+    "py": "Yòngfǎ hěn jiǎndān: dǎkāi shǒujī, sǎo yíxià chē shang de èrwéimǎ, chē jiù néng qí zǒu le.",
+    "pt": "O uso é simples: você abre o celular, escaneia o QR code da bicicleta e já pode sair pedalando."
+   },
+   {
+    "zh": "到了目的地，把车停好，再在手机上付钱就可以了。",
+    "py": "Dàole mùdìdì, bǎ chē tínghǎo, zài zài shǒujī shang fù qián jiù kěyǐ le.",
+    "pt": "Ao chegar ao destino, basta estacionar a bicicleta e pagar pelo celular."
+   },
+   {
+    "zh": "共享单车给人们的生活带来了很多方便。",
+    "py": "Gòngxiǎng dānchē gěi rénmen de shēnghuó dàiláile hěn duō fāngbiàn.",
+    "pt": "As bicicletas compartilhadas trouxeram muita praticidade para a vida das pessoas.",
+    "p": true
+   },
+   {
+    "zh": "从地铁站到公司的那一段路，走路太远，坐出租车又太贵，骑车正合适。",
+    "py": "Cóng dìtiězhàn dào gōngsī de nà yí duàn lù, zǒulù tài yuǎn, zuò chūzūchē yòu tài guì, qí chē zhèng héshì.",
+    "pt": "Naquele trecho entre a estação de metrô e o trabalho, que é longe demais para ir a pé e caro demais de táxi, a bicicleta é perfeita."
+   },
+   {
+    "zh": "而且，骑车既能锻炼身体，又能减少污染。",
+    "py": "Érqiě, qí chē jì néng duànliàn shēntǐ, yòu néng jiǎnshǎo wūrǎn.",
+    "pt": "Além disso, pedalar é bom para a saúde e reduz a poluição."
+   },
+   {
+    "zh": "不过，共享单车也带来了新的问题。",
+    "py": "Búguò, gòngxiǎng dānchē yě dàiláile xīn de wèntí.",
+    "pt": "No entanto, as bicicletas compartilhadas também criaram problemas novos.",
+    "p": true
+   },
+   {
+    "zh": "有的人用完车以后随便乱放，让路边变得又乱又挤，有的车甚至被人故意弄坏。",
+    "py": "Yǒu de rén yòngwán chē yǐhòu suíbiàn luàn fàng, ràng lù biān biàn de yòu luàn yòu jǐ, yǒu de chē shènzhì bèi rén gùyì nònghuài.",
+    "pt": "Há quem largue a bicicleta em qualquer lugar depois de usar, deixando as calçadas bagunçadas e apertadas, e algumas bicicletas são até danificadas de propósito."
+   },
+   {
+    "zh": "看来，一个好的东西能不能长久地存在下去，还要看每个使用者的习惯。",
+    "py": "Kànlái, yí ge hǎo de dōngxi néng bu néng chángjiǔ de cúnzài xiàqu, hái yào kàn měi ge shǐyòngzhě de xíguàn.",
+    "pt": "Pelo visto, se uma coisa boa vai durar ou não depende também dos hábitos de cada usuário."
+   }
+  ],
+  "keywords": [
+   "最近几年",
+   "到处",
+   "共享单车",
+   "扫一下",
+   "二维码",
+   "目的地",
+   "付钱",
+   "地铁站",
+   "正合适",
+   "锻炼身体",
+   "减少污染",
+   "新的问题",
+   "随便乱放",
+   "故意弄坏",
+   "习惯"
+  ],
+  "task": {
+   "zh": "介绍你们城市里的一种新服务或新现象：它是怎么用的？给人们带来了什么方便？又带来了什么问题？",
+   "pt": "Apresente um serviço ou fenômeno novo da sua cidade: como ele funciona? Que facilidades trouxe às pessoas? E que problemas trouxe?"
+  }
+ },
+ {
+  "id": "t4-07",
+  "level": 4,
+  "genre": "narrativo",
+  "title": "爷爷的自行车",
+  "titlePt": "A bicicleta do avô",
+  "sentences": [
+   {
+    "zh": "我家有一辆很旧的自行车，是爷爷年轻时买的。",
+    "py": "Wǒ jiā yǒu yí liàng hěn jiù de zìxíngchē, shì yéye niánqīng shí mǎi de.",
+    "pt": "Lá em casa há uma bicicleta muito velha, que o meu avô comprou quando era jovem."
+   },
+   {
+    "zh": "听奶奶说，那时候自行车很贵，爷爷存了差不多一年的钱才买到。",
+    "py": "Tīng nǎinai shuō, nà shíhou zìxíngchē hěn guì, yéye cúnle chàbuduō yì nián de qián cái mǎidào.",
+    "pt": "Segundo a minha avó, naquela época bicicleta era cara, e o avô juntou dinheiro por quase um ano para conseguir comprá-la."
+   },
+   {
+    "zh": "每天早上，爷爷骑着它去工厂上班，周末还带着奶奶去城外看风景。",
+    "py": "Měi tiān zǎoshang, yéye qízhe tā qù gōngchǎng shàngbān, zhōumò hái dàizhe nǎinai qù chéng wài kàn fēngjǐng.",
+    "pt": "Toda manhã o avô ia pedalando para o trabalho na fábrica, e nos fins de semana levava a avó para passear fora da cidade."
+   },
+   {
+    "zh": "后来爸爸出生了，自行车的后面又多了一个小座位。",
+    "py": "Hòulái bàba chūshēng le, zìxíngchē de hòumiàn yòu duōle yí ge xiǎo zuòwèi.",
+    "pt": "Depois o meu pai nasceu, e a bicicleta ganhou uma cadeirinha na parte de trás."
+   },
+   {
+    "zh": "我小的时候，爷爷也常常骑车送我去学校。",
+    "py": "Wǒ xiǎo de shíhou, yéye yě chángcháng qí chē sòng wǒ qù xuéxiào.",
+    "pt": "Quando eu era pequeno, o avô também me levava muitas vezes de bicicleta para a escola.",
+    "p": true
+   },
+   {
+    "zh": "坐在后面，我总是抱着他的腰，一路上听他讲以前的故事。",
+    "py": "Zuò zài hòumiàn, wǒ zǒngshì bàozhe tā de yāo, yílù shang tīng tā jiǎng yǐqián de gùshi.",
+    "pt": "Sentado atrás, eu sempre me agarrava à cintura dele e passava o caminho inteiro ouvindo histórias antigas."
+   },
+   {
+    "zh": "现在爷爷老了，骑不动了，可是他不愿意把车卖掉。",
+    "py": "Xiànzài yéye lǎo le, qí bu dòng le, kěshì tā bú yuànyì bǎ chē màidiào.",
+    "pt": "Hoje o avô está velho e já não consegue pedalar, mas não quer vender a bicicleta.",
+    "p": true
+   },
+   {
+    "zh": "他每个星期都要把车擦得干干净净。",
+    "py": "Tā měi ge xīngqī dōu yào bǎ chē cā de gāngānjìngjìng.",
+    "pt": "Toda semana ele a limpa até ela ficar brilhando."
+   },
+   {
+    "zh": "我明白，对爷爷来说，这辆自行车不只是一个交通工具，更是他一生的回忆。",
+    "py": "Wǒ míngbai, duì yéye lái shuō, zhè liàng zìxíngchē bù zhǐ shì yí ge jiāotōng gōngjù, gèng shì tā yìshēng de huíyì.",
+    "pt": "Eu entendo: para o avô, essa bicicleta não é só um meio de transporte, é a memória de uma vida inteira."
+   }
+  ],
+  "keywords": [
+   "很旧的自行车",
+   "年轻时",
+   "存了",
+   "差不多一年",
+   "工厂上班",
+   "看风景",
+   "小座位",
+   "骑车送我",
+   "抱着他的腰",
+   "讲以前的故事",
+   "骑不动了",
+   "卖掉",
+   "干干净净",
+   "交通工具",
+   "回忆"
+  ],
+  "task": {
+   "zh": "写一件对你或你的家人有特别意义的旧东西：它是怎么来的？有过什么故事？为什么大家舍不得扔掉它？",
+   "pt": "Escreva sobre um objeto antigo que tem um significado especial para você ou sua família: como ele chegou até vocês? Que histórias tem? Por que ninguém quer se desfazer dele?"
+  }
+ },
+ {
+  "id": "t5-01",
+  "level": 5,
+  "genre": "argumentativo",
+  "title": "手机让人更近还是更远？",
+  "titlePt": "O celular aproxima ou afasta as pessoas?",
+  "sentences": [
+   {
+    "zh": "如今，智能手机几乎成了每个人身体的一部分。",
+    "py": "Rújīn, zhìnéng shǒujī jīhū chéngle měi ge rén shēntǐ de yí bùfen.",
+    "pt": "Hoje em dia, o smartphone virou quase uma parte do corpo de cada pessoa."
+   },
+   {
+    "zh": "无论是在地铁上、餐厅里，还是在家里的饭桌旁，到处都能看到低着头看手机的人。",
+    "py": "Wúlùn shì zài dìtiě shang, cāntīng li, háishi zài jiā li de fànzhuō páng, dàochù dōu néng kàndào dīzhe tóu kàn shǒujī de rén.",
+    "pt": "Seja no metrô, nos restaurantes ou à mesa de jantar em casa, vemos por toda parte gente de cabeça baixa olhando o celular."
+   },
+   {
+    "zh": "于是有人提出了一个问题：手机到底让人与人之间的距离变近了，还是变远了？",
+    "py": "Yúshì yǒu rén tíchūle yí ge wèntí: shǒujī dàodǐ ràng rén yǔ rén zhījiān de jùlí biàn jìn le, háishi biàn yuǎn le?",
+    "pt": "Por isso, alguém levantou a questão: afinal, o celular diminuiu ou aumentou a distância entre as pessoas?"
+   },
+   {
+    "zh": "从一方面来看，手机确实缩短了距离。",
+    "py": "Cóng yì fāngmiàn lái kàn, shǒujī quèshí suōduǎnle jùlí.",
+    "pt": "Por um lado, o celular de fato encurtou distâncias.",
+    "p": true
+   },
+   {
+    "zh": "在过去，出国留学的人跟家里联系一次很不容易，打国际电话又贵又不方便。",
+    "py": "Zài guòqù, chūguó liúxué de rén gēn jiā li liánxì yí cì hěn bù róngyì, dǎ guójì diànhuà yòu guì yòu bù fāngbiàn.",
+    "pt": "Antigamente, para quem estudava no exterior não era nada fácil falar com a família, e as ligações internacionais eram caras e complicadas."
+   },
+   {
+    "zh": "现在，只要有网络，我们随时都能和远方的父母视频聊天，看到他们的笑脸。",
+    "py": "Xiànzài, zhǐyào yǒu wǎngluò, wǒmen suíshí dōu néng hé yuǎnfāng de fùmǔ shìpín liáotiān, kàndào tāmen de xiàoliǎn.",
+    "pt": "Hoje, basta ter internet para podermos fazer chamadas de vídeo a qualquer hora com nossos pais distantes e ver o sorriso deles."
+   },
+   {
+    "zh": "但是从另一方面来看，手机也让一些本来很近的人变远了。",
+    "py": "Dànshì cóng lìng yì fāngmiàn lái kàn, shǒujī yě ràng yìxiē běnlái hěn jìn de rén biàn yuǎn le.",
+    "pt": "Mas, por outro lado, o celular também afastou pessoas que antes eram próximas.",
+    "p": true
+   },
+   {
+    "zh": "一家人坐在一起吃饭，每个人却都在看自己的屏幕，很少交流。",
+    "py": "Yì jiā rén zuò zài yìqǐ chīfàn, měi ge rén què dōu zài kàn zìjǐ de píngmù, hěn shǎo jiāoliú.",
+    "pt": "A família se senta junta para comer, mas cada um fica olhando a própria tela, e quase ninguém conversa."
+   },
+   {
+    "zh": "朋友聚会的时候，大家忙着拍照、发朋友圈，反而忘了好好聊天。",
+    "py": "Péngyou jùhuì de shíhou, dàjiā mángzhe pāizhào, fā péngyouquān, fǎn'ér wàngle hǎohǎo liáotiān.",
+    "pt": "Nos encontros entre amigos, todos ficam ocupados tirando fotos e postando nas redes e acabam esquecendo de conversar de verdade."
+   },
+   {
+    "zh": "我认为，手机本身并没有好坏之分，关键在于我们怎么使用它。",
+    "py": "Wǒ rènwéi, shǒujī běnshēn bìng méiyǒu hǎo huài zhī fēn, guānjiàn zàiyú wǒmen zěnme shǐyòng tā.",
+    "pt": "Na minha opinião, o celular em si não é bom nem ruim; tudo depende de como o usamos.",
+    "p": true
+   },
+   {
+    "zh": "如果我们能在该放下手机的时候放下它，把注意力留给身边的人，那么手机就会成为连接感情的桥，而不是隔开我们的墙。",
+    "py": "Rúguǒ wǒmen néng zài gāi fàngxià shǒujī de shíhou fàngxià tā, bǎ zhùyìlì liú gěi shēnbiān de rén, nàme shǒujī jiù huì chéngwéi liánjiē gǎnqíng de qiáo, ér bú shì gékāi wǒmen de qiáng.",
+    "pt": "Se soubermos largar o celular quando for a hora e dar atenção a quem está ao nosso lado, ele será uma ponte que une afetos, e não um muro que nos separa."
+   }
+  ],
+  "keywords": [
+   "智能手机",
+   "低着头",
+   "距离",
+   "变近",
+   "变远",
+   "缩短",
+   "联系",
+   "视频聊天",
+   "屏幕",
+   "交流",
+   "发朋友圈",
+   "反而",
+   "关键在于",
+   "注意力",
+   "墙"
+  ],
+  "task": {
+   "zh": "写一篇议论文：科技（比如手机、社交网络）让人与人之间的关系变好了还是变坏了？先分析两个方面，再提出你的观点。",
+   "pt": "Escreva um texto argumentativo: a tecnologia (por exemplo, o celular ou as redes sociais) melhorou ou piorou as relações entre as pessoas? Analise os dois lados e depois apresente a sua posição."
+  }
+ },
+ {
+  "id": "t5-02",
+  "level": 5,
+  "genre": "argumentativo",
+  "title": "怎样看待失败",
+  "titlePt": "Como encarar o fracasso",
+  "sentences": [
+   {
+    "zh": "人们常说“失败是成功之母”，可是在现实生活中，很少有人真正欢迎失败。",
+    "py": "Rénmen cháng shuō \"shībài shì chénggōng zhī mǔ\", kěshì zài xiànshí shēnghuó zhōng, hěn shǎo yǒu rén zhēnzhèng huānyíng shībài.",
+    "pt": "Costuma-se dizer que “o fracasso é a mãe do sucesso”, mas, na vida real, pouca gente recebe o fracasso de braços abertos."
+   },
+   {
+    "zh": "考试没考好，面试没通过，计划没完成，这些经历往往会让我们感到失望，甚至怀疑自己的能力。",
+    "py": "Kǎoshì méi kǎohǎo, miànshì méi tōngguò, jìhuà méi wánchéng, zhèxiē jīnglì wǎngwǎng huì ràng wǒmen gǎndào shīwàng, shènzhì huáiyí zìjǐ de nénglì.",
+    "pt": "Ir mal numa prova, não passar numa entrevista, não cumprir um plano: essas experiências muitas vezes nos decepcionam e até nos fazem duvidar da nossa capacidade."
+   },
+   {
+    "zh": "然而，我认为失败本身并不可怕，可怕的是失败以后什么也不想。",
+    "py": "Rán'ér, wǒ rènwéi shībài běnshēn bìng bù kěpà, kěpà de shì shībài yǐhòu shénme yě bù xiǎng.",
+    "pt": "No entanto, acho que o fracasso em si não é terrível; terrível é não refletir sobre nada depois dele.",
+    "p": true
+   },
+   {
+    "zh": "失败其实是一种很有价值的信息，它告诉我们哪里做得不够好。",
+    "py": "Shībài qíshí shì yì zhǒng hěn yǒu jiàzhí de xìnxī, tā gàosu wǒmen nǎli zuò de bú gòu hǎo.",
+    "pt": "Na verdade, o fracasso é uma informação valiosa: mostra onde não fizemos o suficiente."
+   },
+   {
+    "zh": "比如学外语，一个人如果因为害怕说错而不敢开口，他就永远不会知道自己错在哪里，也就很难进步。",
+    "py": "Bǐrú xué wàiyǔ, yí ge rén rúguǒ yīnwèi hàipà shuōcuò ér bù gǎn kāikǒu, tā jiù yǒngyuǎn bú huì zhīdào zìjǐ cuò zài nǎli, yě jiù hěn nán jìnbù.",
+    "pt": "Veja o aprendizado de línguas: se alguém não tem coragem de abrir a boca por medo de errar, nunca vai saber onde erra e dificilmente vai progredir."
+   },
+   {
+    "zh": "相反，那些愿意犯错、愿意接受别人批评的人，往往学得更快。",
+    "py": "Xiāngfǎn, nàxiē yuànyì fàncuò, yuànyì jiēshòu biérén pīpíng de rén, wǎngwǎng xué de gèng kuài.",
+    "pt": "Pelo contrário, quem está disposto a errar e a aceitar as críticas dos outros costuma aprender mais rápido."
+   },
+   {
+    "zh": "当然，并不是每一次失败都会自动带来成功。",
+    "py": "Dāngrán, bìng bú shì měi yí cì shībài dōu huì zìdòng dàilái chénggōng.",
+    "pt": "É claro que nem todo fracasso traz sucesso automaticamente.",
+    "p": true
+   },
+   {
+    "zh": "关键在于总结：失败以后，我们应该冷静地分析原因，找出问题，然后调整方法，再试一次。",
+    "py": "Guānjiàn zàiyú zǒngjié: shībài yǐhòu, wǒmen yīnggāi lěngjìng de fēnxī yuányīn, zhǎochū wèntí, ránhòu tiáozhěng fāngfǎ, zài shì yí cì.",
+    "pt": "O essencial é fazer um balanço: depois de fracassar, devemos analisar as causas com calma, identificar o problema, ajustar o método e tentar de novo."
+   },
+   {
+    "zh": "只有这样，失败才能真正变成成功的“母亲”。",
+    "py": "Zhǐyǒu zhèyàng, shībài cái néng zhēnzhèng biànchéng chénggōng de \"mǔqīn\".",
+    "pt": "Só assim o fracasso pode realmente se tornar a “mãe” do sucesso."
+   },
+   {
+    "zh": "所以，下一次遇到失败的时候，不要急着否定自己，不妨问一问：这次失败教会了我什么？",
+    "py": "Suǒyǐ, xià yí cì yùdào shībài de shíhou, búyào jízhe fǒudìng zìjǐ, bùfáng wèn yi wèn: zhè cì shībài jiāohuìle wǒ shénme?",
+    "pt": "Por isso, na próxima vez que fracassar, não tenha pressa de se condenar; vale a pena perguntar: o que esse fracasso me ensinou?",
+    "p": true
+   }
+  ],
+  "keywords": [
+   "失败是成功之母",
+   "现实生活",
+   "失望",
+   "怀疑自己的能力",
+   "本身并不可怕",
+   "价值",
+   "害怕说错",
+   "不敢开口",
+   "进步",
+   "相反",
+   "批评",
+   "自动",
+   "分析原因",
+   "调整方法",
+   "不妨"
+  ],
+  "task": {
+   "zh": "以“失败”或“错误”为题写一篇议论文：你怎样看待失败？请举一个例子（学习、工作或生活中的）来支持你的观点。",
+   "pt": "Escreva um texto argumentativo sobre o tema “fracasso” ou “erro”: como você encara o fracasso? Dê um exemplo (dos estudos, do trabalho ou da vida) para sustentar a sua posição."
+  }
+ },
+ {
+  "id": "t5-03",
+  "level": 5,
+  "genre": "argumentativo",
+  "title": "纸质书还是电子书？",
+  "titlePt": "Livro de papel ou livro digital?",
+  "sentences": [
+   {
+    "zh": "随着科技的发展，越来越多的人开始用手机或电子阅读器看书。",
+    "py": "Suízhe kējì de fāzhǎn, yuè lái yuè duō de rén kāishǐ yòng shǒujī huò diànzǐ yuèdúqì kàn shū.",
+    "pt": "Com o avanço da tecnologia, cada vez mais pessoas leem no celular ou em leitores digitais."
+   },
+   {
+    "zh": "有人认为，纸质书迟早会被电子书代替。",
+    "py": "Yǒu rén rènwéi, zhǐzhì shū chízǎo huì bèi diànzǐ shū dàitì.",
+    "pt": "Há quem pense que, mais cedo ou mais tarde, o livro de papel será substituído pelo digital."
+   },
+   {
+    "zh": "对于这个看法，我不太同意。",
+    "py": "Duìyú zhège kànfǎ, wǒ bú tài tóngyì.",
+    "pt": "Eu não concordo muito com essa visão."
+   },
+   {
+    "zh": "不可否认，电子书有很多优点。",
+    "py": "Bù kě fǒurèn, diànzǐ shū yǒu hěn duō yōudiǎn.",
+    "pt": "Não se pode negar que o livro digital tem muitas vantagens.",
+    "p": true
+   },
+   {
+    "zh": "它价格便宜，携带方便，一个小小的设备里可以放下几千本书。",
+    "py": "Tā jiàgé piányi, xiédài fāngbiàn, yí ge xiǎoxiǎo de shèbèi li kěyǐ fàngxià jǐ qiān běn shū.",
+    "pt": "É barato, fácil de carregar, e um aparelhinho pequeno pode guardar milhares de livros."
+   },
+   {
+    "zh": "遇到不认识的词，点一下就能查词典，对学外语的人来说特别有用。",
+    "py": "Yùdào bú rènshi de cí, diǎn yíxià jiù néng chá cídiǎn, duì xué wàiyǔ de rén lái shuō tèbié yǒuyòng.",
+    "pt": "Quando aparece uma palavra desconhecida, basta um toque para consultar o dicionário, o que é especialmente útil para quem estuda línguas."
+   },
+   {
+    "zh": "不过，纸质书也有电子书无法代替的地方。",
+    "py": "Búguò, zhǐzhì shū yě yǒu diànzǐ shū wúfǎ dàitì de dìfang.",
+    "pt": "Porém, o livro de papel também tem aspectos que o digital não consegue substituir.",
+    "p": true
+   },
+   {
+    "zh": "首先，很多人发现，读纸质书的时候更容易集中注意力，读完以后也记得更清楚。",
+    "py": "Shǒuxiān, hěn duō rén fāxiàn, dú zhǐzhì shū de shíhou gèng róngyì jízhōng zhùyìlì, dúwán yǐhòu yě jì de gèng qīngchu.",
+    "pt": "Em primeiro lugar, muita gente percebe que se concentra melhor lendo no papel e, depois da leitura, se lembra com mais clareza."
+   },
+   {
+    "zh": "其次，在纸上做笔记、画线，能帮助我们更深入地思考。",
+    "py": "Qícì, zài zhǐ shang zuò bǐjì, huà xiàn, néng bāngzhù wǒmen gèng shēnrù de sīkǎo.",
+    "pt": "Em segundo lugar, fazer anotações e sublinhar no papel nos ajuda a pensar com mais profundidade."
+   },
+   {
+    "zh": "此外，一本书的纸张、气味和重量，也会给读者带来一种特别的感受，这是屏幕给不了的。",
+    "py": "Cǐwài, yì běn shū de zhǐzhāng, qìwèi hé zhòngliàng, yě huì gěi dúzhě dàilái yì zhǒng tèbié de gǎnshòu, zhè shì píngmù gěi bu liǎo de.",
+    "pt": "Além disso, o papel, o cheiro e o peso de um livro dão ao leitor uma sensação especial, que nenhuma tela é capaz de dar."
+   },
+   {
+    "zh": "在我看来，纸质书和电子书并不是你死我活的关系，而是可以互相补充的。",
+    "py": "Zài wǒ kànlái, zhǐzhì shū hé diànzǐ shū bìng bú shì nǐ sǐ wǒ huó de guānxi, ér shì kěyǐ hùxiāng bǔchōng de.",
+    "pt": "A meu ver, livro de papel e livro digital não estão numa luta de vida ou morte; eles podem se complementar.",
+    "p": true
+   },
+   {
+    "zh": "坐地铁的时候，用手机读几页小说；周末在家，再拿起一本真正的书，慢慢地读。",
+    "py": "Zuò dìtiě de shíhou, yòng shǒujī dú jǐ yè xiǎoshuō; zhōumò zài jiā, zài náqǐ yì běn zhēnzhèng de shū, mànmàn de dú.",
+    "pt": "No metrô, leio algumas páginas de um romance no celular; no fim de semana, em casa, pego um livro de verdade e leio sem pressa."
+   },
+   {
+    "zh": "重要的不是用什么读，而是有没有养成读书的习惯。",
+    "py": "Zhòngyào de bú shì yòng shénme dú, ér shì yǒu méiyǒu yǎngchéng dúshū de xíguàn.",
+    "pt": "O importante não é em que suporte se lê, mas se temos ou não o hábito da leitura."
+   }
+  ],
+  "keywords": [
+   "科技的发展",
+   "纸质书",
+   "电子书",
+   "代替",
+   "不可否认",
+   "优点",
+   "携带方便",
+   "查词典",
+   "无法代替",
+   "集中注意力",
+   "做笔记",
+   "深入地思考",
+   "你死我活",
+   "互相补充",
+   "读书的习惯"
+  ],
+  "task": {
+   "zh": "写一篇议论文，比较两种东西（比如网课和面授课、城市和农村生活），说明它们各自的优点，并说出你的结论。",
+   "pt": "Escreva um texto argumentativo comparando duas coisas (por exemplo, aulas on-line e presenciais, ou a vida na cidade e no campo), mostrando as vantagens de cada uma e apresentando a sua conclusão."
+  }
+ },
+ {
+  "id": "t5-04",
+  "level": 5,
+  "genre": "narrativo",
+  "title": "一封迟到的信",
+  "titlePt": "Uma carta atrasada",
+  "sentences": [
+   {
+    "zh": "去年冬天，我回老家帮父母整理旧房子。",
+    "py": "Qùnián dōngtiān, wǒ huí lǎojiā bāng fùmǔ zhěnglǐ jiù fángzi.",
+    "pt": "No inverno passado, voltei à minha cidade natal para ajudar meus pais a arrumar a casa antiga."
+   },
+   {
+    "zh": "在书房的一个抽屉里，我发现了一个信封，上面写着我的名字。",
+    "py": "Zài shūfáng de yí ge chōuti li, wǒ fāxiànle yí ge xìnfēng, shàngmiàn xiězhe wǒ de míngzi.",
+    "pt": "Numa gaveta do escritório, encontrei um envelope com o meu nome escrito."
+   },
+   {
+    "zh": "我一眼就认出来，那是奶奶的字。",
+    "py": "Wǒ yì yǎn jiù rèn chūlai, nà shì nǎinai de zì.",
+    "pt": "Reconheci de imediato a letra da minha avó."
+   },
+   {
+    "zh": "奶奶已经去世五年了。",
+    "py": "Nǎinai yǐjīng qùshì wǔ nián le.",
+    "pt": "Minha avó já tinha falecido havia cinco anos."
+   },
+   {
+    "zh": "我坐在地上，小心地打开了信。",
+    "py": "Wǒ zuò zài dì shang, xiǎoxīn de dǎkāile xìn.",
+    "pt": "Sentei no chão e abri a carta com cuidado.",
+    "p": true
+   },
+   {
+    "zh": "信是我刚出国留学那年写的。",
+    "py": "Xìn shì wǒ gāng chūguó liúxué nà nián xiě de.",
+    "pt": "Ela tinha sido escrita no ano em que fui estudar no exterior."
+   },
+   {
+    "zh": "奶奶在信里说，她不会用手机，也不会发电子邮件，只好用这种老办法跟我说说话。",
+    "py": "Nǎinai zài xìn li shuō, tā bú huì yòng shǒujī, yě bú huì fā diànzǐ yóujiàn, zhǐhǎo yòng zhè zhǒng lǎo bànfǎ gēn wǒ shuōshuo huà.",
+    "pt": "Na carta, a avó dizia que não sabia usar celular nem mandar e-mail, então só lhe restava esse jeito antigo de conversar comigo."
+   },
+   {
+    "zh": "她让我在国外好好吃饭，别太累，冬天记得多穿衣服。",
+    "py": "Tā ràng wǒ zài guówài hǎohǎo chīfàn, bié tài lèi, dōngtiān jìde duō chuān yīfu.",
+    "pt": "Ela me pedia que me alimentasse direito no exterior, que não me cansasse demais e que me agasalhasse bem no inverno."
+   },
+   {
+    "zh": "最后一句是：“不管你走多远，家里永远有人在等你。”",
+    "py": "Zuìhòu yí jù shì: \"Bùguǎn nǐ zǒu duō yuǎn, jiā li yǒngyuǎn yǒu rén zài děng nǐ.\"",
+    "pt": "A última frase era: “Não importa o quão longe você vá, em casa sempre haverá alguém esperando por você.”"
+   },
+   {
+    "zh": "妈妈告诉我，奶奶写完信以后，不知道外国的地址该怎么写，又怕寄丢了，就一直放在抽屉里，想等我回来的时候亲手交给我。",
+    "py": "Māma gàosu wǒ, nǎinai xiěwán xìn yǐhòu, bù zhīdào wàiguó de dìzhǐ gāi zěnme xiě, yòu pà jìdiū le, jiù yìzhí fàng zài chōuti li, xiǎng děng wǒ huílai de shíhou qīnshǒu jiāo gěi wǒ.",
+    "pt": "Minha mãe me contou que, depois de escrever a carta, a avó não sabia como escrever um endereço estrangeiro e tinha medo de que se perdesse no correio; por isso a guardou na gaveta, querendo entregá-la em mãos quando eu voltasse.",
+    "p": true
+   },
+   {
+    "zh": "可是那几年我学习忙，很少回家，后来奶奶病了，这件事也就被大家忘了。",
+    "py": "Kěshì nà jǐ nián wǒ xuéxí máng, hěn shǎo huíjiā, hòulái nǎinai bìng le, zhè jiàn shì yě jiù bèi dàjiā wàng le.",
+    "pt": "Mas naqueles anos eu estava ocupado com os estudos e quase não voltava para casa; depois a avó adoeceu, e todos acabaram esquecendo a carta."
+   },
+   {
+    "zh": "我拿着这封迟到了好几年的信，眼泪一下子流了下来。",
+    "py": "Wǒ názhe zhè fēng chídàole hǎo jǐ nián de xìn, yǎnlèi yíxiàzi liúle xiàlai.",
+    "pt": "Segurando aquela carta que chegou com anos de atraso, as lágrimas escorreram de repente.",
+    "p": true
+   },
+   {
+    "zh": "信虽然来晚了，但奶奶的爱一直都在。",
+    "py": "Xìn suīrán láiwǎn le, dàn nǎinai de ài yìzhí dōu zài.",
+    "pt": "A carta chegou tarde, mas o amor da avó sempre esteve lá."
+   },
+   {
+    "zh": "从那以后，我每个星期都会给父母打一次电话，因为我知道，有些话如果不早点儿说，可能就永远没有机会说了。",
+    "py": "Cóng nà yǐhòu, wǒ měi ge xīngqī dōu huì gěi fùmǔ dǎ yí cì diànhuà, yīnwèi wǒ zhīdào, yǒuxiē huà rúguǒ bù zǎo diǎnr shuō, kěnéng jiù yǒngyuǎn méiyǒu jīhuì shuō le.",
+    "pt": "Desde então, ligo para os meus pais toda semana, porque sei que há coisas que, se não forem ditas cedo, talvez nunca mais haja chance de dizer."
+   }
+  ],
+  "keywords": [
+   "老家",
+   "整理旧房子",
+   "抽屉",
+   "信封",
+   "奶奶的字",
+   "去世",
+   "出国留学",
+   "电子邮件",
+   "好好吃饭",
+   "不管你走多远",
+   "寄丢",
+   "亲手交给我",
+   "迟到",
+   "打一次电话",
+   "永远没有机会"
+  ],
+  "task": {
+   "zh": "写一个关于家人的故事，通过一件具体的东西（一封信、一张照片、一个礼物）表达你对家人的感情。",
+   "pt": "Escreva uma história sobre a sua família, expressando seus sentimentos por ela através de um objeto concreto (uma carta, uma foto, um presente)."
+  }
+ },
+ {
+  "id": "t5-05",
+  "level": 5,
+  "genre": "narrativo",
+  "title": "迷路的那个晚上",
+  "titlePt": "A noite em que me perdi",
+  "sentences": [
+   {
+    "zh": "刚到北京的第二个星期，我一个人出去逛胡同。",
+    "py": "Gāng dào Běijīng de dì-èr ge xīngqī, wǒ yí ge rén chūqu guàng hútòng.",
+    "pt": "Na minha segunda semana em Pequim, saí sozinha para passear pelos hutongs, as vielas antigas da cidade."
+   },
+   {
+    "zh": "那里的小路又窄又弯，两边的房子看起来都差不多。",
+    "py": "Nàli de xiǎo lù yòu zhǎi yòu wān, liǎngbiān de fángzi kàn qǐlai dōu chàbuduō.",
+    "pt": "Os becos ali eram estreitos e cheios de curvas, e as casas dos dois lados pareciam todas iguais."
+   },
+   {
+    "zh": "不知不觉，天已经黑了，而我的手机也偏偏在这个时候没电了。",
+    "py": "Bù zhī bù jué, tiān yǐjīng hēi le, ér wǒ de shǒujī yě piānpiān zài zhège shíhou méi diàn le.",
+    "pt": "Sem eu perceber, já tinha escurecido, e justo nessa hora a bateria do meu celular acabou."
+   },
+   {
+    "zh": "我站在路口，完全不知道应该往哪儿走，心里越来越着急。",
+    "py": "Wǒ zhàn zài lùkǒu, wánquán bù zhīdào yīnggāi wǎng nǎr zǒu, xīnli yuè lái yuè zháojí.",
+    "pt": "Parada num cruzamento, eu não fazia ideia de para onde ir e ficava cada vez mais aflita."
+   },
+   {
+    "zh": "这时候，一位坐在门口聊天的老大爷看出了我的问题。",
+    "py": "Zhè shíhou, yí wèi zuò zài ménkǒu liáotiān de lǎo dàye kànchūle wǒ de wèntí.",
+    "pt": "Nesse momento, um senhor idoso que conversava sentado à porta de casa percebeu o meu problema.",
+    "p": true
+   },
+   {
+    "zh": "他问我：“姑娘，是不是找不到路了？”",
+    "py": "Tā wèn wǒ: \"Gūniang, shì bu shì zhǎo bu dào lù le?\"",
+    "pt": "Ele me perguntou: “Moça, você se perdeu?”"
+   },
+   {
+    "zh": "我用不太流利的汉语告诉他我住的酒店的名字。",
+    "py": "Wǒ yòng bú tài liúlì de Hànyǔ gàosu tā wǒ zhù de jiǔdiàn de míngzi.",
+    "pt": "Com o meu chinês ainda pouco fluente, disse a ele o nome do hotel onde eu estava."
+   },
+   {
+    "zh": "老大爷想了想，说那家酒店离这儿不远，但是路有点儿复杂，说也说不清楚。",
+    "py": "Lǎo dàye xiǎng le xiǎng, shuō nà jiā jiǔdiàn lí zhèr bù yuǎn, dànshì lù yǒudiǎnr fùzá, shuō yě shuō bu qīngchu.",
+    "pt": "O senhor pensou um pouco e disse que o hotel não era longe, mas o caminho era meio complicado e difícil de explicar."
+   },
+   {
+    "zh": "于是，他站起来，拿起一把扇子，说：“走，我带你去。”",
+    "py": "Yúshì, tā zhàn qǐlai, náqǐ yì bǎ shànzi, shuō: \"Zǒu, wǒ dài nǐ qù.\"",
+    "pt": "Então ele se levantou, pegou um leque e disse: “Vamos, eu levo você.”"
+   },
+   {
+    "zh": "一路上，他一边走一边给我介绍这条胡同的历史，还教我说了几句北京话。",
+    "py": "Yílù shang, tā yìbiān zǒu yìbiān gěi wǒ jièshào zhè tiáo hútòng de lìshǐ, hái jiāo wǒ shuōle jǐ jù Běijīnghuà.",
+    "pt": "No caminho, enquanto andava, ele me contou a história daquele hutong e ainda me ensinou algumas expressões do dialeto de Pequim.",
+    "p": true
+   },
+   {
+    "zh": "十五分钟以后，我们终于走到了酒店门口。",
+    "py": "Shíwǔ fēnzhōng yǐhòu, wǒmen zhōngyú zǒudàole jiǔdiàn ménkǒu.",
+    "pt": "Quinze minutos depois, finalmente chegamos à porta do hotel."
+   },
+   {
+    "zh": "我想请他喝杯茶表示感谢，他却摆摆手说：“不用不用，你们外国朋友来北京，我们应该帮忙。”",
+    "py": "Wǒ xiǎng qǐng tā hē bēi chá biǎoshì gǎnxiè, tā què bǎibai shǒu shuō: \"Búyòng búyòng, nǐmen wàiguó péngyou lái Běijīng, wǒmen yīnggāi bāngmáng.\"",
+    "pt": "Quis pagar um chá para agradecer, mas ele abanou a mão e disse: “Não precisa, não precisa. Vocês, amigos estrangeiros, vêm a Pequim, e nós temos que ajudar.”"
+   },
+   {
+    "zh": "说完，他就转身走回了那条黑黑的小路。",
+    "py": "Shuōwán, tā jiù zhuǎnshēn zǒuhuíle nà tiáo hēihēi de xiǎo lù.",
+    "pt": "Dito isso, virou-se e voltou por aquele beco escuro."
+   },
+   {
+    "zh": "我已经忘了那天晚上看到的很多风景，却一直记得那位老大爷的笑容。",
+    "py": "Wǒ yǐjīng wàngle nà tiān wǎnshang kàndào de hěn duō fēngjǐng, què yìzhí jìde nà wèi lǎo dàye de xiàoróng.",
+    "pt": "Já esqueci muitas das paisagens que vi naquela noite, mas nunca esqueci o sorriso daquele senhor.",
+    "p": true
+   },
+   {
+    "zh": "是他让我觉得，这座陌生的城市其实很温暖。",
+    "py": "Shì tā ràng wǒ juéde, zhè zuò mòshēng de chéngshì qíshí hěn wēnnuǎn.",
+    "pt": "Foi ele quem me fez sentir que aquela cidade desconhecida, na verdade, é muito acolhedora."
+   }
+  ],
+  "keywords": [
+   "逛胡同",
+   "又窄又弯",
+   "不知不觉",
+   "天已经黑了",
+   "偏偏",
+   "没电了",
+   "着急",
+   "老大爷",
+   "找不到路",
+   "酒店",
+   "说不清楚",
+   "我带你去",
+   "一边走一边",
+   "摆摆手",
+   "温暖"
+  ],
+  "task": {
+   "zh": "写一次你在陌生的地方遇到困难的经历：发生了什么？谁帮助了你？这件事让你对那个地方有了什么新的看法？",
+   "pt": "Escreva sobre uma vez em que você passou por uma dificuldade num lugar desconhecido: o que aconteceu? Quem ajudou você? Como isso mudou a sua visão sobre aquele lugar?"
+  }
+ },
+ {
+  "id": "t5-06",
+  "level": 5,
+  "genre": "narrativo",
+  "title": "房东阿姨",
+  "titlePt": "A senhoria",
+  "sentences": [
+   {
+    "zh": "我在上海租的第一套房子，房东是一位六十多岁的阿姨。",
+    "py": "Wǒ zài Shànghǎi zū de dì-yī tào fángzi, fángdōng shì yí wèi liùshí duō suì de āyí.",
+    "pt": "O primeiro apartamento que aluguei em Xangai pertencia a uma senhora de sessenta e poucos anos."
+   },
+   {
+    "zh": "刚开始，我有点儿怕她。",
+    "py": "Gāng kāishǐ, wǒ yǒudiǎnr pà tā.",
+    "pt": "No começo, eu tinha um pouco de medo dela."
+   },
+   {
+    "zh": "她规矩特别多：垃圾必须分类，晚上十点以后不能大声说话，阳台上的花每天都要浇水。",
+    "py": "Tā guīju tèbié duō: lājī bìxū fēnlèi, wǎnshang shí diǎn yǐhòu bù néng dàshēng shuōhuà, yángtái shang de huā měi tiān dōu yào jiāo shuǐ.",
+    "pt": "Ela tinha regras para tudo: o lixo tinha de ser separado, depois das dez da noite não se podia falar alto, e as flores da varanda tinham de ser regadas todo dia."
+   },
+   {
+    "zh": "每次她来检查，我都紧张得像个等着老师批评的小学生。",
+    "py": "Měi cì tā lái jiǎnchá, wǒ dōu jǐnzhāng de xiàng ge děngzhe lǎoshī pīpíng de xiǎoxuéshēng.",
+    "pt": "Toda vez que ela vinha inspecionar, eu ficava nervoso como um aluno do primário esperando bronca da professora."
+   },
+   {
+    "zh": "有一年冬天，我得了重感冒，发烧到三十九度，一个人躺在床上起不来。",
+    "py": "Yǒu yì nián dōngtiān, wǒ déle zhòng gǎnmào, fāshāo dào sānshíjiǔ dù, yí ge rén tǎng zài chuáng shang qǐ bu lái.",
+    "pt": "Num inverno, peguei uma gripe forte, com febre de trinta e nove graus, e fiquei sozinho na cama sem conseguir levantar.",
+    "p": true
+   },
+   {
+    "zh": "那天正好是交房租的日子，阿姨敲了半天门，没人开，就用钥匙打开了门。",
+    "py": "Nà tiān zhènghǎo shì jiāo fángzū de rìzi, āyí qiāole bàntiān mén, méi rén kāi, jiù yòng yàoshi dǎkāile mén.",
+    "pt": "Por acaso era o dia de pagar o aluguel; a senhoria bateu na porta por um bom tempo e, como ninguém abria, entrou com a chave."
+   },
+   {
+    "zh": "看到我的样子，她吓了一跳，马上给我倒了热水，又下楼去药店给我买了药。",
+    "py": "Kàndào wǒ de yàngzi, tā xiàle yí tiào, mǎshàng gěi wǒ dàole rè shuǐ, yòu xià lóu qù yàodiàn gěi wǒ mǎile yào.",
+    "pt": "Quando viu o meu estado, levou um susto; logo me serviu água quente e ainda desceu até a farmácia para comprar remédio."
+   },
+   {
+    "zh": "晚上，她还端来一碗热乎乎的鸡汤，坐在床边看着我喝完。",
+    "py": "Wǎnshang, tā hái duānlai yì wǎn rèhūhū de jītāng, zuò zài chuáng biān kànzhe wǒ hēwán.",
+    "pt": "À noite, ela ainda me trouxe uma tigela de canja bem quentinha e ficou sentada ao lado da cama até eu tomar tudo."
+   },
+   {
+    "zh": "她说：“一个人在外面，生病了最难受，你就把我当成你在中国的妈妈吧。”",
+    "py": "Tā shuō: \"Yí ge rén zài wàimiàn, shēngbìng le zuì nánshòu, nǐ jiù bǎ wǒ dàngchéng nǐ zài Zhōngguó de māma ba.\"",
+    "pt": "Ela disse: “Quando a gente está sozinho longe de casa, ficar doente é o pior que há. Pode me considerar a sua mãe aqui na China.”"
+   },
+   {
+    "zh": "病好了以后，我才慢慢明白，阿姨的那些规矩，其实都是为了让大家住得更舒服。",
+    "py": "Bìng hǎole yǐhòu, wǒ cái mànmàn míngbai, āyí de nàxiē guīju, qíshí dōu shì wèile ràng dàjiā zhù de gèng shūfu.",
+    "pt": "Depois que sarei, fui entendendo aos poucos que todas aquelas regras serviam, na verdade, para que todos morassem melhor.",
+    "p": true
+   },
+   {
+    "zh": "从那以后，我常常在周末陪她聊天，她教我做上海菜，我教她用手机拍照。",
+    "py": "Cóng nà yǐhòu, wǒ chángcháng zài zhōumò péi tā liáotiān, tā jiāo wǒ zuò Shànghǎicài, wǒ jiāo tā yòng shǒujī pāizhào.",
+    "pt": "Desde então, muitas vezes passo os fins de semana conversando com ela: ela me ensina a fazer pratos de Xangai, e eu a ensino a tirar fotos com o celular."
+   },
+   {
+    "zh": "后来我搬了家，可是每到过年过节，我还是会回去看看她。",
+    "py": "Hòulái wǒ bānle jiā, kěshì měi dào guònián guòjié, wǒ háishi huì huíqu kànkan tā.",
+    "pt": "Depois eu me mudei, mas, a cada Ano-Novo e feriado, ainda volto para visitá-la."
+   }
+  ],
+  "keywords": [
+   "租",
+   "房东",
+   "阿姨",
+   "规矩",
+   "垃圾必须分类",
+   "紧张得像",
+   "重感冒",
+   "发烧",
+   "交房租",
+   "钥匙",
+   "吓了一跳",
+   "慢慢明白",
+   "住得更舒服",
+   "上海菜",
+   "过年过节"
+  ],
+  "task": {
+   "zh": "写一个人：你对他（她）的第一印象和后来的印象有什么不同？是什么事情让你改变了看法？",
+   "pt": "Escreva sobre uma pessoa: em que a sua primeira impressão dela foi diferente da impressão que você teve depois? Que fato fez você mudar de opinião?"
+  }
+ },
+ {
+  "id": "t5-07",
+  "level": 5,
+  "genre": "cultural",
+  "title": "筷子里的学问",
+  "titlePt": "A sabedoria dos pauzinhos",
+  "sentences": [
+   {
+    "zh": "筷子是中国人最常用的餐具，已经有三千多年的历史了。",
+    "py": "Kuàizi shì Zhōngguórén zuì chángyòng de cānjù, yǐjīng yǒu sānqiān duō nián de lìshǐ le.",
+    "pt": "Os pauzinhos são o talher mais usado pelos chineses e já têm mais de três mil anos de história."
+   },
+   {
+    "zh": "看起来，它只是两根简单的小棍子，但是用起来却需要不少技巧。",
+    "py": "Kàn qǐlai, tā zhǐ shì liǎng gēn jiǎndān de xiǎo gùnzi, dànshì yòng qǐlai què xūyào bù shǎo jìqiǎo.",
+    "pt": "À primeira vista, são apenas duas varetinhas simples, mas usá-las exige bastante técnica."
+   },
+   {
+    "zh": "很多外国人第一次用筷子的时候，常常让菜掉在桌子上，场面十分尴尬。",
+    "py": "Hěn duō wàiguórén dì-yī cì yòng kuàizi de shíhou, chángcháng ràng cài diào zài zhuōzi shang, chǎngmiàn shífēn gāngà.",
+    "pt": "Muitos estrangeiros, na primeira vez que usam pauzinhos, deixam a comida cair na mesa, numa situação bem constrangedora."
+   },
+   {
+    "zh": "在中国，用筷子有很多讲究。",
+    "py": "Zài Zhōngguó, yòng kuàizi yǒu hěn duō jiǎngjiu.",
+    "pt": "Na China, há muitas regras para usar os pauzinhos.",
+    "p": true
+   },
+   {
+    "zh": "比如，吃饭的时候不能用筷子敲碗，因为过去只有要饭的人才会这样做。",
+    "py": "Bǐrú, chīfàn de shíhou bù néng yòng kuàizi qiāo wǎn, yīnwèi guòqù zhǐyǒu yàofàn de rén cái huì zhèyàng zuò.",
+    "pt": "Por exemplo, não se deve bater na tigela com os pauzinhos durante a refeição, porque antigamente só os mendigos faziam isso."
+   },
+   {
+    "zh": "也不能把筷子竖着插在米饭里，因为这样很像给去世的人上香，会让人觉得很不吉利。",
+    "py": "Yě bù néng bǎ kuàizi shùzhe chā zài mǐfàn li, yīnwèi zhèyàng hěn xiàng gěi qùshì de rén shàngxiāng, huì ràng rén juéde hěn bù jílì.",
+    "pt": "Também não se pode espetá-los em pé no arroz, porque isso lembra o incenso oferecido aos mortos e é considerado de muito mau agouro."
+   },
+   {
+    "zh": "另外，用筷子在盘子里翻来翻去地挑菜，也会被认为是没有礼貌的表现。",
+    "py": "Lìngwài, yòng kuàizi zài pánzi li fān lái fān qù de tiāo cài, yě huì bèi rènwéi shì méiyǒu lǐmào de biǎoxiàn.",
+    "pt": "Além disso, ficar revirando o prato com os pauzinhos para escolher a comida também é visto como falta de educação."
+   },
+   {
+    "zh": "筷子不仅是一种工具，还包含着中国人的思想。",
+    "py": "Kuàizi bùjǐn shì yì zhǒng gōngjù, hái bāohánzhe Zhōngguórén de sīxiǎng.",
+    "pt": "Os pauzinhos não são apenas uma ferramenta; eles também carregam o modo de pensar dos chineses.",
+    "p": true
+   },
+   {
+    "zh": "两根筷子必须互相配合，才能把食物夹起来，少了哪一根都不行，这就像人与人之间的合作。",
+    "py": "Liǎng gēn kuàizi bìxū hùxiāng pèihé, cái néng bǎ shíwù jiā qǐlai, shǎole nǎ yì gēn dōu bù xíng, zhè jiù xiàng rén yǔ rén zhījiān de hézuò.",
+    "pt": "Os dois pauzinhos precisam trabalhar juntos para pegar a comida, e sem qualquer um deles nada funciona, assim como na cooperação entre as pessoas."
+   },
+   {
+    "zh": "此外，在中国人的饭桌上，菜一般放在中间，大家用筷子从同一个盘子里夹菜，一起分享，这也体现了重视家庭和集体的传统。",
+    "py": "Cǐwài, zài Zhōngguórén de fànzhuō shang, cài yìbān fàng zài zhōngjiān, dàjiā yòng kuàizi cóng tóng yí ge pánzi li jiā cài, yìqǐ fēnxiǎng, zhè yě tǐxiànle zhòngshì jiātíng hé jítǐ de chuántǒng.",
+    "pt": "Além disso, na mesa chinesa os pratos costumam ficar no centro, e todos se servem com os pauzinhos das mesmas travessas, compartilhando; isso também reflete a tradição de valorizar a família e o coletivo."
+   },
+   {
+    "zh": "所以，学会用筷子，不只是学会一种吃饭的方法，也是走近中国文化的一步。",
+    "py": "Suǒyǐ, xuéhuì yòng kuàizi, bù zhǐ shì xuéhuì yì zhǒng chīfàn de fāngfǎ, yě shì zǒujìn Zhōngguó wénhuà de yí bù.",
+    "pt": "Por isso, aprender a usar pauzinhos não é só aprender um jeito de comer, é também um passo para se aproximar da cultura chinesa.",
+    "p": true
+   }
+  ],
+  "keywords": [
+   "筷子",
+   "餐具",
+   "三千多年",
+   "技巧",
+   "尴尬",
+   "讲究",
+   "敲碗",
+   "要饭",
+   "插在米饭里",
+   "上香",
+   "不吉利",
+   "翻来翻去",
+   "没有礼貌",
+   "互相配合",
+   "走近中国文化"
+  ],
+  "task": {
+   "zh": "介绍一种你们国家的餐桌礼仪或生活习惯：有哪些讲究？背后有什么文化意义？外国人应该注意什么？",
+   "pt": "Apresente uma regra de etiqueta à mesa ou um costume do seu país: quais são as regras? Que significado cultural existe por trás delas? A que um estrangeiro deve prestar atenção?"
+  }
+ },
+ {
+  "id": "t5-08",
+  "level": 5,
+  "genre": "cultural",
+  "title": "中秋节和月亮",
+  "titlePt": "A Festa do Meio do Outono e a lua",
+  "sentences": [
+   {
+    "zh": "每年农历八月十五是中国的中秋节。",
+    "py": "Měi nián nónglì bāyuè shíwǔ shì Zhōngguó de Zhōngqiūjié.",
+    "pt": "Todo ano, o dia 15 do oitavo mês do calendário lunar é a Festa do Meio do Outono na China."
+   },
+   {
+    "zh": "这一天晚上，月亮又大又圆，所以人们也把它叫做“团圆节”。",
+    "py": "Zhè yì tiān wǎnshang, yuèliang yòu dà yòu yuán, suǒyǐ rénmen yě bǎ tā jiàozuò \"tuányuánjié\".",
+    "pt": "Nessa noite a lua fica grande e redonda, por isso as pessoas também a chamam de “festa da reunião familiar”."
+   },
+   {
+    "zh": "关于中秋节，有一个很有名的传说。",
+    "py": "Guānyú Zhōngqiūjié, yǒu yí ge hěn yǒumíng de chuánshuō.",
+    "pt": "Sobre essa festa existe uma lenda muito conhecida.",
+    "p": true
+   },
+   {
+    "zh": "很久以前，天上有十个太阳，热得庄稼都死了，人们的生活非常困难。",
+    "py": "Hěn jiǔ yǐqián, tiān shang yǒu shí ge tàiyáng, rè de zhuāngjia dōu sǐ le, rénmen de shēnghuó fēicháng kùnnan.",
+    "pt": "Há muito tempo, havia dez sóis no céu; fazia tanto calor que as plantações morreram e a vida do povo ficou muito difícil."
+   },
+   {
+    "zh": "一位叫后羿的英雄射下了九个太阳，救了大家。",
+    "py": "Yí wèi jiào Hòuyì de yīngxióng shèxiàle jiǔ ge tàiyáng, jiùle dàjiā.",
+    "pt": "Um herói chamado Houyi derrubou nove sóis com suas flechas e salvou todos."
+   },
+   {
+    "zh": "后来，他得到了一种神奇的药，吃了以后就能飞上天成为神仙。",
+    "py": "Hòulái, tā dédàole yì zhǒng shénqí de yào, chīle yǐhòu jiù néng fēi shàng tiān chéngwéi shénxiān.",
+    "pt": "Depois, ele recebeu um remédio mágico: quem o tomasse subiria ao céu e se tornaria imortal."
+   },
+   {
+    "zh": "他的妻子嫦娥为了不让坏人抢走这种药，只好自己把药吃了下去，结果慢慢地飞到了月亮上，再也回不来了。",
+    "py": "Tā de qīzi Cháng'é wèile bú ràng huàirén qiǎngzǒu zhè zhǒng yào, zhǐhǎo zìjǐ bǎ yào chīle xiàqu, jiéguǒ mànmàn de fēidàole yuèliang shang, zài yě huí bu lái le.",
+    "pt": "Para impedir que um homem mau roubasse o remédio, sua esposa Chang'e não teve escolha senão tomá-lo ela mesma; acabou flutuando devagar até a lua e nunca mais pôde voltar."
+   },
+   {
+    "zh": "后羿非常想念妻子，每到月圆的晚上，就在院子里摆上她爱吃的水果和点心，望着月亮想念她。",
+    "py": "Hòuyì fēicháng xiǎngniàn qīzi, měi dào yuè yuán de wǎnshang, jiù zài yuànzi li bǎishang tā ài chī de shuǐguǒ hé diǎnxin, wàngzhe yuèliang xiǎngniàn tā.",
+    "pt": "Houyi sentia muita falta da esposa; a cada noite de lua cheia, ele arrumava no pátio as frutas e os doces de que ela gostava e ficava olhando a lua, com saudade."
+   },
+   {
+    "zh": "后来，老百姓也学他的样子，在这一天赏月，慢慢地就有了中秋节。",
+    "py": "Hòulái, lǎobǎixìng yě xué tā de yàngzi, zài zhè yì tiān shǎng yuè, mànmàn de jiù yǒule Zhōngqiūjié.",
+    "pt": "Mais tarde, o povo passou a imitá-lo, contemplando a lua nesse dia, e assim, aos poucos, surgiu a Festa do Meio do Outono."
+   },
+   {
+    "zh": "今天，人们在中秋节最重要的活动是一家人一起吃月饼、赏月。",
+    "py": "Jīntiān, rénmen zài Zhōngqiūjié zuì zhòngyào de huódòng shì yì jiā rén yìqǐ chī yuèbing, shǎng yuè.",
+    "pt": "Hoje, a atividade mais importante da festa é a família comer junta os bolos da lua e contemplar a lua.",
+    "p": true
+   },
+   {
+    "zh": "月饼是圆的，象征着家人团圆。",
+    "py": "Yuèbing shì yuán de, xiàngzhēngzhe jiārén tuányuán.",
+    "pt": "O bolo da lua é redondo e simboliza a família reunida."
+   },
+   {
+    "zh": "对那些不能回家的人来说，看着同一个月亮，就好像和远方的亲人在一起了。",
+    "py": "Duì nàxiē bù néng huíjiā de rén lái shuō, kànzhe tóng yí ge yuèliang, jiù hǎoxiàng hé yuǎnfāng de qīnrén zài yìqǐ le.",
+    "pt": "Para quem não pode voltar para casa, olhar para a mesma lua é como estar junto dos parentes distantes."
+   },
+   {
+    "zh": "正如古诗里写的那样：“但愿人长久，千里共婵娟。”",
+    "py": "Zhèngrú gǔshī li xiě de nàyàng: \"Dàn yuàn rén chángjiǔ, qiān lǐ gòng chánjuān.\"",
+    "pt": "Como diz um poema antigo: “Que vivamos todos por muito tempo e, mesmo a mil léguas, partilhemos a mesma lua.”"
+   }
+  ],
+  "keywords": [
+   "农历八月十五",
+   "中秋节",
+   "又大又圆",
+   "团圆节",
+   "传说",
+   "十个太阳",
+   "庄稼",
+   "后羿",
+   "射下",
+   "神奇的药",
+   "嫦娥",
+   "飞到了月亮上",
+   "想念",
+   "同一个月亮",
+   "但愿人长久"
+  ],
+  "task": {
+   "zh": "介绍一个和传说或故事有关的节日：讲一讲这个传说，再说明人们今天怎样过这个节日，它表达了什么感情。",
+   "pt": "Apresente uma festa ligada a uma lenda ou história: conte a lenda e depois explique como as pessoas celebram essa festa hoje e que sentimentos ela expressa."
+  }
+ },
+ {
+  "id": "t5-09",
+  "level": 5,
+  "genre": "social",
+  "title": "老年人与智能手机",
+  "titlePt": "Os idosos e o smartphone",
+  "sentences": [
+   {
+    "zh": "在今天的中国，买菜、打车、预约看病、交水电费，几乎都离不开手机。",
+    "py": "Zài jīntiān de Zhōngguó, mǎi cài, dǎchē, yùyuē kànbìng, jiāo shuǐdiànfèi, jīhū dōu lí bu kāi shǒujī.",
+    "pt": "Na China de hoje, fazer compras no mercado, chamar um carro, marcar consulta médica e pagar as contas de água e luz: quase tudo depende do celular."
+   },
+   {
+    "zh": "对年轻人来说，这样的生活又快又方便。",
+    "py": "Duì niánqīngrén lái shuō, zhèyàng de shēnghuó yòu kuài yòu fāngbiàn.",
+    "pt": "Para os jovens, essa vida é rápida e prática."
+   },
+   {
+    "zh": "可是对很多老年人来说，这却成了一种新的困难。",
+    "py": "Kěshì duì hěn duō lǎoniánrén lái shuō, zhè què chéngle yì zhǒng xīn de kùnnan.",
+    "pt": "Mas, para muitos idosos, isso se tornou uma nova dificuldade."
+   },
+   {
+    "zh": "我的邻居王奶奶今年七十五岁。",
+    "py": "Wǒ de línjū Wáng nǎinai jīnnián qīshíwǔ suì.",
+    "pt": "A minha vizinha, dona Wang, tem setenta e cinco anos.",
+    "p": true
+   },
+   {
+    "zh": "有一次，她去医院看病，到了以后才知道必须先在手机上挂号。",
+    "py": "Yǒu yí cì, tā qù yīyuàn kànbìng, dàole yǐhòu cái zhīdào bìxū xiān zài shǒujī shang guàhào.",
+    "pt": "Uma vez ela foi ao hospital e só lá descobriu que era preciso primeiro fazer a ficha pelo celular."
+   },
+   {
+    "zh": "她不会操作，在大厅里站了半个多小时，最后还是一位护士帮了她。",
+    "py": "Tā bú huì cāozuò, zài dàtīng li zhànle bàn ge duō xiǎoshí, zuìhòu háishi yí wèi hùshi bāngle tā.",
+    "pt": "Ela não sabia mexer no aplicativo, ficou mais de meia hora em pé no saguão, e no fim foi uma enfermeira que a ajudou."
+   },
+   {
+    "zh": "回家以后，她难过地对我说：“我觉得自己好像被这个时代扔下了。”",
+    "py": "Huíjiā yǐhòu, tā nánguò de duì wǒ shuō: \"Wǒ juéde zìjǐ hǎoxiàng bèi zhège shídài rēngxià le.\"",
+    "pt": "De volta em casa, ela me disse triste: “Sinto que fui deixada para trás por esta época.”"
+   },
+   {
+    "zh": "像王奶奶这样的老人并不少。",
+    "py": "Xiàng Wáng nǎinai zhèyàng de lǎorén bìng bù shǎo.",
+    "pt": "Idosos como a dona Wang não são poucos.",
+    "p": true
+   },
+   {
+    "zh": "他们不是不想学，而是字太小看不清，步骤太多记不住，又怕按错了会丢钱，所以干脆不用。",
+    "py": "Tāmen bú shì bù xiǎng xué, ér shì zì tài xiǎo kàn bu qīng, bùzhòu tài duō jì bu zhù, yòu pà àncuòle huì diū qián, suǒyǐ gāncuì bú yòng.",
+    "pt": "Não é que não queiram aprender: as letras são pequenas demais para enxergar, os passos são muitos para memorizar, e eles têm medo de apertar errado e perder dinheiro; então simplesmente desistem de usar."
+   },
+   {
+    "zh": "子女们工作忙，不在身边，也没有耐心一遍一遍地教。",
+    "py": "Zǐnǚmen gōngzuò máng, bú zài shēnbiān, yě méiyǒu nàixīn yí biàn yí biàn de jiāo.",
+    "pt": "Os filhos trabalham muito, não moram perto e também não têm paciência para ensinar várias vezes."
+   },
+   {
+    "zh": "令人高兴的是，这个问题已经引起了社会的关注。",
+    "py": "Lìng rén gāoxìng de shì, zhège wèntí yǐjīng yǐnqǐle shèhuì de guānzhù.",
+    "pt": "A boa notícia é que esse problema já chamou a atenção da sociedade.",
+    "p": true
+   },
+   {
+    "zh": "不少手机应用推出了“老年模式”，字更大，功能更简单；一些社区也开设了免费课程，请大学生志愿者手把手地教老人使用手机。",
+    "py": "Bù shǎo shǒujī yìngyòng tuīchūle \"lǎonián móshì\", zì gèng dà, gōngnéng gèng jiǎndān; yìxiē shèqū yě kāishèle miǎnfèi kèchéng, qǐng dàxuéshēng zhìyuànzhě shǒu bǎ shǒu de jiāo lǎorén shǐyòng shǒujī.",
+    "pt": "Muitos aplicativos lançaram um “modo para idosos”, com letras maiores e funções mais simples; alguns bairros também abriram cursos gratuitos em que estudantes universitários voluntários ensinam os idosos, passo a passo, a usar o celular."
+   },
+   {
+    "zh": "同时，医院、银行等地方也保留了人工服务。",
+    "py": "Tóngshí, yīyuàn, yínháng děng dìfang yě bǎoliúle réngōng fúwù.",
+    "pt": "Ao mesmo tempo, hospitais, bancos e outros lugares mantiveram o atendimento presencial."
+   },
+   {
+    "zh": "我认为，科技进步的目的是让所有人的生活变得更好，而不是把一部分人留在后面。",
+    "py": "Wǒ rènwéi, kējì jìnbù de mùdì shì ràng suǒyǒu rén de shēnghuó biàn de gèng hǎo, ér bú shì bǎ yí bùfen rén liú zài hòumiàn.",
+    "pt": "Na minha opinião, o objetivo do progresso tecnológico é melhorar a vida de todos, e não deixar uma parte das pessoas para trás.",
+    "p": true
+   },
+   {
+    "zh": "一个社会是否文明，往往就体现在它怎样对待老人和弱者。",
+    "py": "Yí ge shèhuì shìfǒu wénmíng, wǎngwǎng jiù tǐxiàn zài tā zěnyàng duìdài lǎorén hé ruòzhě.",
+    "pt": "O grau de civilização de uma sociedade muitas vezes se revela na maneira como ela trata os idosos e os mais vulneráveis."
+   }
+  ],
+  "keywords": [
+   "离不开手机",
+   "方便",
+   "老年人",
+   "困难",
+   "邻居",
+   "挂号",
+   "被这个时代扔下",
+   "看不清",
+   "记不住",
+   "干脆不用",
+   "老年模式",
+   "志愿者",
+   "人工服务",
+   "科技进步",
+   "对待老人"
+  ],
+  "task": {
+   "zh": "选择一个社会群体（老人、农民工、残疾人等），写一写他们在今天的社会中遇到的困难，以及社会可以怎样帮助他们。",
+   "pt": "Escolha um grupo social (idosos, trabalhadores migrantes, pessoas com deficiência etc.), escreva sobre as dificuldades que eles enfrentam na sociedade atual e como a sociedade pode ajudá-los."
+  }
+ },
+ {
+  "id": "t5-10",
+  "level": 5,
+  "genre": "social",
+  "title": "外卖骑手的一天",
+  "titlePt": "Um dia de entregador",
+  "sentences": [
+   {
+    "zh": "早上九点，大多数上班族刚刚走进办公室，三十二岁的李师傅已经骑着电动车在街上跑了一个小时了。",
+    "py": "Zǎoshang jiǔ diǎn, dàduōshù shàngbānzú gānggāng zǒujìn bàngōngshì, sānshí'èr suì de Lǐ shīfu yǐjīng qízhe diàndòngchē zài jiē shang pǎole yí ge xiǎoshí le.",
+    "pt": "Às nove da manhã, quando a maioria dos trabalhadores de escritório mal acabou de entrar no trabalho, o senhor Li, de trinta e dois anos, já está há uma hora rodando pelas ruas na sua moto elétrica."
+   },
+   {
+    "zh": "他是一名外卖骑手，每天要送五十多份外卖。",
+    "py": "Tā shì yì míng wàimài qíshǒu, měi tiān yào sòng wǔshí duō fèn wàimài.",
+    "pt": "Ele é entregador de comida e faz mais de cinquenta entregas por dia."
+   },
+   {
+    "zh": "中午是他最忙的时候。",
+    "py": "Zhōngwǔ shì tā zuì máng de shíhou.",
+    "pt": "O meio-dia é a hora mais corrida para ele.",
+    "p": true
+   },
+   {
+    "zh": "手机上的订单一个接一个，每一单都有严格的时间要求，如果送晚了，不但会被扣钱，还可能收到差评。",
+    "py": "Shǒujī shang de dìngdān yí ge jiē yí ge, měi yì dān dōu yǒu yángé de shíjiān yāoqiú, rúguǒ sòngwǎn le, búdàn huì bèi kòu qián, hái kěnéng shōudào chàpíng.",
+    "pt": "Os pedidos chegam no celular um atrás do outro, cada um com prazo rigoroso; se ele atrasa, não só tem o pagamento descontado como pode receber uma avaliação negativa."
+   },
+   {
+    "zh": "为了节省时间，他常常顾不上吃午饭，等到下午两点多，才在路边吃一碗面。",
+    "py": "Wèile jiéshěng shíjiān, tā chángcháng gù bu shàng chī wǔfàn, děngdào xiàwǔ liǎng diǎn duō, cái zài lù biān chī yì wǎn miàn.",
+    "pt": "Para ganhar tempo, muitas vezes ele nem consegue almoçar e só depois das duas da tarde come uma tigela de macarrão na beira da rua."
+   },
+   {
+    "zh": "最难的是下雨天，订单特别多，路又滑，可他还是得在规定的时间内把饭送到。",
+    "py": "Zuì nán de shì xiàyǔ tiān, dìngdān tèbié duō, lù yòu huá, kě tā háishi děi zài guīdìng de shíjiān nèi bǎ fàn sòngdào.",
+    "pt": "O pior são os dias de chuva: há muito mais pedidos, as ruas ficam escorregadias, e mesmo assim ele precisa entregar a comida dentro do prazo."
+   },
+   {
+    "zh": "李师傅的老家在农村，妻子和孩子都在老家。",
+    "py": "Lǐ shīfu de lǎojiā zài nóngcūn, qīzi hé háizi dōu zài lǎojiā.",
+    "pt": "O senhor Li é do interior, e a esposa e o filho continuam lá.",
+    "p": true
+   },
+   {
+    "zh": "他说，送外卖虽然辛苦，但收入比在工厂高一些，时间也比较自由。",
+    "py": "Tā shuō, sòng wàimài suīrán xīnkǔ, dàn shōurù bǐ zài gōngchǎng gāo yìxiē, shíjiān yě bǐjiào zìyóu.",
+    "pt": "Ele diz que fazer entregas é cansativo, mas ganha um pouco mais do que na fábrica e tem horários mais flexíveis."
+   },
+   {
+    "zh": "他最大的愿望是再干几年，存够钱回老家开一家小饭馆，每天都能陪在家人身边。",
+    "py": "Tā zuì dà de yuànwàng shì zài gàn jǐ nián, cúngòu qián huí lǎojiā kāi yì jiā xiǎo fànguǎn, měi tiān dōu néng péi zài jiārén shēnbiān.",
+    "pt": "O maior sonho dele é trabalhar mais alguns anos, juntar dinheiro suficiente, voltar para a terra natal e abrir um pequeno restaurante, para poder ficar com a família todos os dias."
+   },
+   {
+    "zh": "在中国，像李师傅这样的外卖骑手有一千多万人。",
+    "py": "Zài Zhōngguó, xiàng Lǐ shīfu zhèyàng de wàimài qíshǒu yǒu yìqiān duō wàn rén.",
+    "pt": "Na China, há mais de dez milhões de entregadores como o senhor Li.",
+    "p": true
+   },
+   {
+    "zh": "正是因为有了他们，城市里的人才能在家里或办公室里吃到热饭热菜。",
+    "py": "Zhèng shì yīnwèi yǒule tāmen, chéngshì li de rén cái néng zài jiā li huò bàngōngshì li chīdào rè fàn rè cài.",
+    "pt": "É graças a eles que as pessoas da cidade podem comer comida quentinha em casa ou no escritório."
+   },
+   {
+    "zh": "可是，他们的辛苦往往被人忽视。",
+    "py": "Kěshì, tāmen de xīnkǔ wǎngwǎng bèi rén hūshì.",
+    "pt": "Mas o esforço deles muitas vezes passa despercebido."
+   },
+   {
+    "zh": "下次你点外卖的时候，如果骑手晚到了几分钟，也许可以多一点儿理解，对他说一声“谢谢，辛苦了”。",
+    "py": "Xià cì nǐ diǎn wàimài de shíhou, rúguǒ qíshǒu wǎn dàole jǐ fēnzhōng, yěxǔ kěyǐ duō yìdiǎnr lǐjiě, duì tā shuō yì shēng \"xièxie, xīnkǔ le\".",
+    "pt": "Na próxima vez que você pedir comida e o entregador chegar alguns minutos atrasado, talvez você possa ser um pouco mais compreensivo e dizer a ele: “Obrigado, bom trabalho”."
+   }
+  ],
+  "keywords": [
+   "上班族",
+   "电动车",
+   "外卖骑手",
+   "订单",
+   "严格",
+   "扣钱",
+   "差评",
+   "节省时间",
+   "顾不上",
+   "下雨天",
+   "规定的时间",
+   "农村",
+   "小饭馆",
+   "一千多万",
+   "辛苦了"
+  ],
+  "task": {
+   "zh": "写一写一种普通职业的一天（比如清洁工、司机、快递员），描写他们的工作和生活，并谈谈我们应该怎样看待他们。",
+   "pt": "Escreva sobre um dia de trabalho numa profissão comum (por exemplo, gari, motorista, entregador), descrevendo o trabalho e a vida dessas pessoas e comentando como devemos vê-las."
+  }
+ },
+ {
+  "id": "t5-11",
+  "level": 5,
+  "genre": "academico",
+  "title": "汉字是怎样造出来的",
+  "titlePt": "Como os caracteres chineses foram criados",
+  "sentences": [
+   {
+    "zh": "汉字是世界上最古老的文字之一，也是今天仍在使用的、历史最长的文字。",
+    "py": "Hànzì shì shìjiè shang zuì gǔlǎo de wénzì zhī yī, yě shì jīntiān réng zài shǐyòng de, lìshǐ zuì cháng de wénzì.",
+    "pt": "Os caracteres chineses são uma das escritas mais antigas do mundo e também a escrita ainda em uso com a história mais longa."
+   },
+   {
+    "zh": "那么，古人是怎样创造汉字的呢？",
+    "py": "Nàme, gǔrén shì zěnyàng chuàngzào Hànzì de ne?",
+    "pt": "Então, como os antigos criaram os caracteres?"
+   },
+   {
+    "zh": "传统上，学者们把汉字的造字方法总结为几种，其中最重要的有四种。",
+    "py": "Chuántǒng shang, xuézhěmen bǎ Hànzì de zào zì fāngfǎ zǒngjié wéi jǐ zhǒng, qízhōng zuì zhòngyào de yǒu sì zhǒng.",
+    "pt": "Tradicionalmente, os estudiosos resumem os métodos de formação dos caracteres em alguns tipos, dos quais quatro são os mais importantes."
+   },
+   {
+    "zh": "第一种叫“象形”，就是按照事物的样子把它画出来。",
+    "py": "Dì-yī zhǒng jiào \"xiàngxíng\", jiù shì ànzhào shìwù de yàngzi bǎ tā huà chūlai.",
+    "pt": "O primeiro se chama “pictograma”: desenhar a coisa de acordo com a sua aparência.",
+    "p": true
+   },
+   {
+    "zh": "比如“日”像太阳，“月”像弯弯的月亮，“山”像连在一起的几座山峰。",
+    "py": "Bǐrú \"rì\" xiàng tàiyáng, \"yuè\" xiàng wānwān de yuèliang, \"shān\" xiàng lián zài yìqǐ de jǐ zuò shānfēng.",
+    "pt": "Por exemplo, “日” parece o sol, “月” parece a lua crescente, e “山” parece vários picos de montanha unidos."
+   },
+   {
+    "zh": "第二种叫“指事”，是在图画上加一个符号来表示意思，比如在“木”的下面加一横，就是“本”，表示树的根。",
+    "py": "Dì-èr zhǒng jiào \"zhǐshì\", shì zài túhuà shang jiā yí ge fúhào lái biǎoshì yìsi, bǐrú zài \"mù\" de xiàmiàn jiā yì héng, jiù shì \"běn\", biǎoshì shù de gēn.",
+    "pt": "O segundo se chama “indicativo”: acrescenta-se um sinal ao desenho para expressar o sentido; por exemplo, um traço horizontal embaixo de “木” (árvore) forma “本”, que indica a raiz da árvore."
+   },
+   {
+    "zh": "第三种叫“会意”，就是把两个或几个字合在一起，表示一个新的意思：一个人靠在树旁边是“休”，意思是休息。",
+    "py": "Dì-sān zhǒng jiào \"huìyì\", jiù shì bǎ liǎng ge huò jǐ ge zì hé zài yìqǐ, biǎoshì yí ge xīn de yìsi: yí ge rén kào zài shù pángbiān shì \"xiū\", yìsi shì xiūxi.",
+    "pt": "O terceiro se chama “ideograma composto”: juntam-se dois ou mais caracteres para expressar um sentido novo; uma pessoa encostada numa árvore forma “休”, que significa descansar."
+   },
+   {
+    "zh": "不过，用这三种方法能造的字毕竟有限。",
+    "py": "Búguò, yòng zhè sān zhǒng fāngfǎ néng zào de zì bìjìng yǒuxiàn.",
+    "pt": "No entanto, os caracteres que se podem criar com esses três métodos são, afinal, limitados.",
+    "p": true
+   },
+   {
+    "zh": "于是，第四种方法“形声”出现了。",
+    "py": "Yúshì, dì-sì zhǒng fāngfǎ \"xíngshēng\" chūxiàn le.",
+    "pt": "Assim surgiu o quarto método, o “pictofonético”."
+   },
+   {
+    "zh": "形声字由两部分组成：一部分表示意思，叫形旁；另一部分表示读音，叫声旁。",
+    "py": "Xíngshēngzì yóu liǎng bùfen zǔchéng: yí bùfen biǎoshì yìsi, jiào xíngpáng; lìng yí bùfen biǎoshì dúyīn, jiào shēngpáng.",
+    "pt": "Os caracteres pictofonéticos têm duas partes: uma indica o sentido e se chama componente semântico; a outra indica a pronúncia e se chama componente fonético."
+   },
+   {
+    "zh": "例如“妈”字，左边的“女”说明它和女性有关，右边的“马”提示它的发音。",
+    "py": "Lìrú \"mā\" zì, zuǒbian de \"nǚ\" shuōmíng tā hé nǚxìng yǒuguān, yòubian de \"mǎ\" tíshì tā de fāyīn.",
+    "pt": "Por exemplo, no caractere “妈” (mãe), o “女” à esquerda mostra que tem relação com o feminino, e o “马” à direita dá uma pista da pronúncia."
+   },
+   {
+    "zh": "据统计，现代汉字中百分之八十以上都是形声字。",
+    "py": "Jù tǒngjì, xiàndài Hànzì zhōng bǎi fēn zhī bāshí yǐshàng dōu shì xíngshēngzì.",
+    "pt": "Segundo as estatísticas, mais de oitenta por cento dos caracteres modernos são pictofonéticos."
+   },
+   {
+    "zh": "了解这些造字方法，对外国学生很有帮助。",
+    "py": "Liǎojiě zhèxiē zào zì fāngfǎ, duì wàiguó xuésheng hěn yǒu bāngzhù.",
+    "pt": "Conhecer esses métodos de formação ajuda muito os estudantes estrangeiros.",
+    "p": true
+   },
+   {
+    "zh": "记汉字的时候，如果能先分析它的结构，想一想哪部分表示意思、哪部分表示读音，就不会觉得汉字只是一堆难记的笔画了。",
+    "py": "Jì Hànzì de shíhou, rúguǒ néng xiān fēnxī tā de jiégòu, xiǎng yi xiǎng nǎ bùfen biǎoshì yìsi, nǎ bùfen biǎoshì dúyīn, jiù bú huì juéde Hànzì zhǐ shì yì duī nán jì de bǐhuà le.",
+    "pt": "Ao memorizar um caractere, se primeiro analisarmos a sua estrutura e pensarmos qual parte indica o sentido e qual indica a pronúncia, ele deixará de parecer só um monte de traços difíceis de lembrar."
+   }
+  ],
+  "keywords": [
+   "最古老的文字",
+   "创造汉字",
+   "造字方法",
+   "象形",
+   "事物的样子",
+   "指事",
+   "符号",
+   "会意",
+   "合在一起",
+   "有限",
+   "形声",
+   "形旁",
+   "据统计",
+   "百分之八十",
+   "笔画"
+  ],
+  "task": {
+   "zh": "用说明文的方式介绍一种语言或文字现象（比如汉字的偏旁、葡萄牙语的词根），要有分类、例子和对学习者的建议。",
+   "pt": "Escreva um texto expositivo sobre um fenômeno linguístico ou da escrita (por exemplo, os radicais dos caracteres ou as raízes das palavras em português), com classificação, exemplos e conselhos para quem está aprendendo."
+  }
+ },
+ {
+  "id": "t5-12",
+  "level": 5,
+  "genre": "academico",
+  "title": "手写与记忆",
+  "titlePt": "Escrita à mão e memória",
+  "sentences": [
+   {
+    "zh": "在电脑和手机普及的今天，很多人已经很少用笔写字了。",
+    "py": "Zài diànnǎo hé shǒujī pǔjí de jīntiān, hěn duō rén yǐjīng hěn shǎo yòng bǐ xiě zì le.",
+    "pt": "Hoje, com computadores e celulares por toda parte, muita gente quase não escreve mais à mão."
+   },
+   {
+    "zh": "有些人甚至发现，自己能认出一个汉字，却怎么也写不出来，这种现象被称为“提笔忘字”。",
+    "py": "Yǒuxiē rén shènzhì fāxiàn, zìjǐ néng rènchū yí ge Hànzì, què zěnme yě xiě bu chūlai, zhè zhǒng xiànxiàng bèi chēngwéi \"tí bǐ wàng zì\".",
+    "pt": "Algumas pessoas até percebem que conseguem reconhecer um caractere, mas não conseguem escrevê-lo de jeito nenhum; esse fenômeno é chamado de “pegar a caneta e esquecer o caractere”."
+   },
+   {
+    "zh": "为什么会这样呢？",
+    "py": "Wèi shénme huì zhèyàng ne?",
+    "pt": "Por que isso acontece?",
+    "p": true
+   },
+   {
+    "zh": "心理学研究认为，“认出来”和“写出来”是两种不同的记忆过程。",
+    "py": "Xīnlǐxué yánjiū rènwéi, \"rèn chūlai\" hé \"xiě chūlai\" shì liǎng zhǒng bùtóng de jìyì guòchéng.",
+    "pt": "Segundo pesquisas de psicologia, “reconhecer” e “escrever” são dois processos de memória diferentes."
+   },
+   {
+    "zh": "认字的时候，我们只需要把看到的字和大脑中的印象进行比较；而写字的时候，我们必须在没有任何提示的情况下，把每一个笔画都从记忆中找出来。",
+    "py": "Rèn zì de shíhou, wǒmen zhǐ xūyào bǎ kàndào de zì hé dànǎo zhōng de yìnxiàng jìnxíng bǐjiào; ér xiě zì de shíhou, wǒmen bìxū zài méiyǒu rènhé tíshì de qíngkuàng xià, bǎ měi yí ge bǐhuà dōu cóng jìyì zhōng zhǎo chūlai.",
+    "pt": "Para reconhecer, basta comparar o caractere que vemos com a imagem guardada no cérebro; já para escrever, precisamos, sem nenhuma pista, buscar na memória cada um dos traços."
+   },
+   {
+    "zh": "所以，写比认要难得多。",
+    "py": "Suǒyǐ, xiě bǐ rèn yào nán de duō.",
+    "pt": "Por isso, escrever é bem mais difícil do que reconhecer."
+   },
+   {
+    "zh": "有意思的是，正是这种“难”，让手写成为一种很好的学习方法。",
+    "py": "Yǒu yìsi de shì, zhèng shì zhè zhǒng \"nán\", ràng shǒuxiě chéngwéi yì zhǒng hěn hǎo de xuéxí fāngfǎ.",
+    "pt": "O interessante é que é justamente essa “dificuldade” que faz da escrita à mão um ótimo método de estudo.",
+    "p": true
+   },
+   {
+    "zh": "研究发现，主动回忆比反复阅读更能加深记忆。",
+    "py": "Yánjiū fāxiàn, zhǔdòng huíyì bǐ fǎnfù yuèdú gèng néng jiāshēn jìyì.",
+    "pt": "As pesquisas mostram que a recordação ativa fixa a memória melhor do que a leitura repetida."
+   },
+   {
+    "zh": "每次我们努力把一个字写出来，大脑里关于这个字的联系就会变得更牢固。",
+    "py": "Měi cì wǒmen nǔlì bǎ yí ge zì xiě chūlai, dànǎo li guānyú zhège zì de liánxì jiù huì biàn de gèng láogù.",
+    "pt": "Cada vez que nos esforçamos para escrever um caractere, as conexões do cérebro relacionadas a ele ficam mais firmes."
+   },
+   {
+    "zh": "此外，手写时手的动作也参与了记忆，这就是为什么很多人觉得“手比脑子记得还清楚”。",
+    "py": "Cǐwài, shǒuxiě shí shǒu de dòngzuò yě cānyùle jìyì, zhè jiù shì wèi shénme hěn duō rén juéde \"shǒu bǐ nǎozi jì de hái qīngchu\".",
+    "pt": "Além disso, ao escrever, o movimento da mão também participa da memorização; é por isso que muita gente sente que “a mão lembra melhor do que a cabeça”."
+   },
+   {
+    "zh": "那么，怎样才能更有效地练习写字呢？",
+    "py": "Nàme, zěnyàng cái néng gèng yǒuxiào de liànxí xiě zì ne?",
+    "pt": "Então, como praticar a escrita de forma mais eficaz?",
+    "p": true
+   },
+   {
+    "zh": "专家建议，不要只是一遍一遍地抄写，而应该先看、再盖上、然后凭记忆写出来，最后再和原文对比，找出错误。",
+    "py": "Zhuānjiā jiànyì, búyào zhǐ shì yí biàn yí biàn de chāoxiě, ér yīnggāi xiān kàn, zài gàishang, ránhòu píng jìyì xiě chūlai, zuìhòu zài hé yuánwén duìbǐ, zhǎochū cuòwù.",
+    "pt": "Os especialistas recomendam não ficar apenas copiando várias vezes, mas primeiro olhar, depois cobrir, em seguida escrever de memória e, por fim, comparar com o original para achar os erros."
+   },
+   {
+    "zh": "另外，复习的时间也很重要：今天学的字，最好明天、三天后和一周后再各写一次。",
+    "py": "Lìngwài, fùxí de shíjiān yě hěn zhòngyào: jīntiān xué de zì, zuìhǎo míngtiān, sān tiān hòu hé yì zhōu hòu zài gè xiě yí cì.",
+    "pt": "Além disso, o momento da revisão também importa: o ideal é escrever os caracteres aprendidos hoje mais uma vez amanhã, daqui a três dias e daqui a uma semana."
+   },
+   {
+    "zh": "这样，记忆才能保持得更久。",
+    "py": "Zhèyàng, jìyì cái néng bǎochí de gèng jiǔ.",
+    "pt": "Assim, a memória dura muito mais."
+   }
+  ],
+  "keywords": [
+   "普及",
+   "很少用笔写字",
+   "认出",
+   "写不出来",
+   "提笔忘字",
+   "心理学研究",
+   "记忆过程",
+   "主动回忆",
+   "反复阅读",
+   "加深记忆",
+   "手的动作",
+   "有效地",
+   "凭记忆",
+   "复习的时间",
+   "保持"
+  ],
+  "task": {
+   "zh": "用说明文介绍一种你认为有效的学习方法：它的原理是什么？有什么研究或经验支持它？具体应该怎么做？",
+   "pt": "Escreva um texto expositivo apresentando um método de estudo que você considera eficaz: qual é o princípio dele? Que pesquisas ou experiências o sustentam? Como aplicá-lo na prática?"
+  }
+ },
+ {
+  "id": "t5-13",
+  "level": 5,
+  "genre": "cotidiano",
+  "title": "逛菜市场",
+  "titlePt": "Passeando pela feira",
+  "sentences": [
+   {
+    "zh": "来中国以前，我习惯每周去一次大超市，把一个星期要吃的东西都买好。",
+    "py": "Lái Zhōngguó yǐqián, wǒ xíguàn měi zhōu qù yí cì dà chāoshì, bǎ yí ge xīngqī yào chī de dōngxi dōu mǎihǎo.",
+    "pt": "Antes de vir para a China, eu costumava ir uma vez por semana a um supermercado grande e comprar tudo o que ia comer na semana."
+   },
+   {
+    "zh": "可是在中国住了一段时间以后，我爱上了逛菜市场。",
+    "py": "Kěshì zài Zhōngguó zhùle yí duàn shíjiān yǐhòu, wǒ àishangle guàng càishìchǎng.",
+    "pt": "Mas, depois de morar um tempo na China, me apaixonei por passear na feira."
+   },
+   {
+    "zh": "我家附近有一个早市，每天早上六点就开门了。",
+    "py": "Wǒ jiā fùjìn yǒu yí ge zǎoshì, měi tiān zǎoshang liù diǎn jiù kāimén le.",
+    "pt": "Perto da minha casa há uma feira matinal que abre todo dia às seis da manhã.",
+    "p": true
+   },
+   {
+    "zh": "一走进去，就能听到各种各样的声音：卖菜的人大声地招呼客人，买菜的阿姨们跟老板讨价还价，还有人推着自行车慢慢地从人群中挤过去。",
+    "py": "Yì zǒu jìnqu, jiù néng tīngdào gè zhǒng gè yàng de shēngyīn: mài cài de rén dàshēng de zhāohu kèrén, mǎi cài de āyímen gēn lǎobǎn tǎojià-huánjià, hái yǒu rén tuīzhe zìxíngchē mànmàn de cóng rénqún zhōng jǐ guòqu.",
+    "pt": "Assim que se entra, ouvem-se sons de todo tipo: os vendedores chamando os fregueses em voz alta, as senhoras pechinchando com os donos das barracas, e ainda gente empurrando a bicicleta devagar, abrindo caminho no meio da multidão."
+   },
+   {
+    "zh": "这里的蔬菜和水果都很新鲜，很多是附近的农民早上刚从地里摘的，价格也比超市便宜不少。",
+    "py": "Zhèli de shūcài hé shuǐguǒ dōu hěn xīnxiān, hěn duō shì fùjìn de nóngmín zǎoshang gāng cóng dì li zhāi de, jiàgé yě bǐ chāoshì piányi bù shǎo.",
+    "pt": "As verduras e frutas daqui são muito frescas; muitas foram colhidas de manhã mesmo pelos agricultores da região, e os preços são bem mais baixos que no supermercado."
+   },
+   {
+    "zh": "刚开始，我只会用手指着东西问“多少钱”。",
+    "py": "Gāng kāishǐ, wǒ zhǐ huì yòng shǒu zhǐzhe dōngxi wèn \"duōshao qián\".",
+    "pt": "No começo, eu só sabia apontar para as coisas e perguntar “quanto custa”.",
+    "p": true
+   },
+   {
+    "zh": "后来，我慢慢学会了很多菜的名字，也学会了说“便宜点儿吧”。",
+    "py": "Hòulái, wǒ mànmàn xuéhuìle hěn duō cài de míngzi, yě xuéhuìle shuō \"piányi diǎnr ba\".",
+    "pt": "Depois, fui aprendendo o nome de muitos legumes e verduras, e também aprendi a dizer “faz mais barato, vai”."
+   },
+   {
+    "zh": "卖豆腐的张大姐知道我是巴西人以后，每次都会多给我一点儿，还教我怎么做麻婆豆腐。",
+    "py": "Mài dòufu de Zhāng dàjiě zhīdào wǒ shì Bāxīrén yǐhòu, měi cì dōu huì duō gěi wǒ yìdiǎnr, hái jiāo wǒ zěnme zuò mápó dòufu.",
+    "pt": "Quando a dona Zhang, que vende tofu, soube que eu sou brasileira, passou a me dar sempre um pouquinho a mais e ainda me ensinou a fazer tofu mapo."
+   },
+   {
+    "zh": "卖水果的大爷记性特别好，总记得我喜欢吃哪种苹果。",
+    "py": "Mài shuǐguǒ de dàye jìxing tèbié hǎo, zǒng jìde wǒ xǐhuan chī nǎ zhǒng píngguǒ.",
+    "pt": "O senhor que vende frutas tem uma memória ótima e sempre lembra qual tipo de maçã eu gosto."
+   },
+   {
+    "zh": "对我来说，菜市场不只是一个买东西的地方，更是一个了解中国人日常生活的窗口。",
+    "py": "Duì wǒ lái shuō, càishìchǎng bù zhǐ shì yí ge mǎi dōngxi de dìfang, gèng shì yí ge liǎojiě Zhōngguórén rìcháng shēnghuó de chuāngkǒu.",
+    "pt": "Para mim, a feira não é só um lugar de compras; é, sobretudo, uma janela para conhecer o dia a dia dos chineses.",
+    "p": true
+   },
+   {
+    "zh": "在这里，我学到的汉语比在课本上学到的更生动，交到的朋友也比在网上认识的更真实。",
+    "py": "Zài zhèli, wǒ xuédào de Hànyǔ bǐ zài kèběn shang xuédào de gèng shēngdòng, jiāodào de péngyou yě bǐ zài wǎngshàng rènshi de gèng zhēnshí.",
+    "pt": "Aqui, o chinês que aprendo é mais vivo do que o dos livros, e os amigos que faço são mais verdadeiros do que os da internet."
+   },
+   {
+    "zh": "现在，每个周末早上去逛早市，已经成了我生活中最快乐的时间。",
+    "py": "Xiànzài, měi ge zhōumò zǎoshang qù guàng zǎoshì, yǐjīng chéngle wǒ shēnghuó zhōng zuì kuàilè de shíjiān.",
+    "pt": "Hoje, ir à feira nas manhãs de fim de semana já se tornou o momento mais feliz da minha vida."
+   }
+  ],
+  "keywords": [
+   "大超市",
+   "爱上了",
+   "菜市场",
+   "早市",
+   "各种各样",
+   "讨价还价",
+   "挤过去",
+   "新鲜",
+   "农民",
+   "多少钱",
+   "便宜点儿吧",
+   "豆腐",
+   "巴西人",
+   "麻婆豆腐",
+   "最快乐的时间"
+  ],
+  "task": {
+   "zh": "描写一个你常去的地方（市场、咖啡馆、公园等）：那里有什么人、什么声音、什么故事？这个地方对你有什么意义？",
+   "pt": "Descreva um lugar que você frequenta (mercado, café, parque etc.): que pessoas, sons e histórias há ali? Que significado esse lugar tem para você?"
+  }
+ }
+]

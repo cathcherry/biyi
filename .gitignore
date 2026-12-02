@@ -1,0 +1,17 @@
+node_modules
+dist
+*.log
+.env
+.env.*
+!.env.example
+
+# private / restricted material — never commit
+restricted/
+backups/
+*.backup.json
+zijian-backup-*.json
+photos/
+screenshots-private/
+
+# raw text dumps of third-party PDFs (contain the publishers' own translations)
+data-src/curricula/mb-*.txt
