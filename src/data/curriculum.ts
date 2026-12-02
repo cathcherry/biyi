@@ -8,8 +8,8 @@ export const EXTRA = 10; // "unrestricted" mode: outside every HSK list
 
 export const MODES: { id: CurriculumMode; zh: string; pt: string; en: string }[] = [
   { id: 'hsk2', zh: 'HSK 2.0', pt: 'HSK 2.0 (2012, níveis 1–6)', en: 'HSK 2.0 (2012, levels 1–6)' },
-  { id: 'hsk3', zh: 'HSK 3.0', pt: 'HSK 3.0 — padrão oficial 2021 (1–6, 7–9)', en: 'HSK 3.0 — 2021 official standard (1–6, 7–9)' },
-  { id: 'hsk3x', zh: '新HSK (MB)', pt: 'Novo HSK — listas MandarinBean (edição não informada)', en: 'New HSK — MandarinBean lists (edition not stated)' },
+  { id: 'hsk3', zh: 'HSK 3.0 标准', pt: 'HSK 3.0 — padrão oficial 2021 (GF0025), com listas de caracteres e de escrita', en: 'HSK 3.0 — 2021 official standard (GF0025), with character and handwriting lists' },
+  { id: 'hsk3x', zh: 'HSK 3.0 考试', pt: 'HSK 3.0 — listas de vocabulário do exame (MandarinBean, 11 000 palavras)', en: 'HSK 3.0 — exam vocabulary lists (MandarinBean, 11 000 words)' },
   { id: 'combined', zh: '2.0 ∪ 3.0', pt: 'Combinado: união HSK 2.0 + HSK 3.0 (menor nível)', en: 'Combined: union of HSK 2.0 + 3.0 (lowest level)' },
   { id: 'all', zh: '不限', pt: 'Sem restrição: tudo, inclusive fora do HSK', en: 'Unrestricted: everything, incl. non-HSK' },
 ];
@@ -52,7 +52,7 @@ export function levelsOf(m: CurriculumMode): number[] {
 export function levelLabel(lv: number, m: CurriculumMode = mode): string {
   if (lv >= OUTSIDE) return '—';
   if (lv === EXTRA) return '非HSK';
-  const prefix = m === 'hsk2' ? 'HSK' : m === 'hsk3' ? 'HSK3·' : m === 'hsk3x' ? '新' : 'HSK';
+  const prefix = m === 'hsk2' ? 'HSK' : m === 'hsk3' ? '3.0标·' : m === 'hsk3x' ? '3.0考·' : 'HSK';
   if (lv === 7 && m !== 'hsk2') return prefix + '7–9';
   return prefix + lv;
 }
@@ -68,3 +68,8 @@ export const HANDWRITING_BANDS: Record<number, { zh: string; pt: string; en: str
 };
 
 export type { CurriculumInfo };
+
+/** Short labels for the three curricula (badges). */
+export const CUR_SHORT: Record<CurriculumId, string> = { hsk2: '2.0', hsk3: '3.0标', hsk3x: '3.0考' };
+export const CUR_LONG: Record<CurriculumId, string> = { hsk2: 'HSK 2.0 (2012)', hsk3: 'HSK 3.0 标准 2021', hsk3x: 'HSK 3.0 考试词表' };
+export const bandName = (cur: CurriculumId, l: number) => (cur !== 'hsk2' && l === 7 ? '7–9' : String(l));

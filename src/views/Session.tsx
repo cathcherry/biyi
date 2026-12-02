@@ -11,6 +11,7 @@ import { speak, ttsAvailable, chineseVoices } from '../audio/tts';
 import { gloss, homophoneCount, isHan, STRUCTURES, type Lexicon } from '../data/store';
 import type { WordEntry } from '../data/types';
 import { makeItem } from '../pedagogy/session';
+import { PhotoCapture } from './Photos';
 
 export const MODE_LABEL: Record<string, { zh: string; pt: string; en: string }> = {
   meaning: { zh: '看意思写', pt: 'Recuperação por significado', en: 'Recall from meaning' },
@@ -56,6 +57,7 @@ function Runner({ s }: { s: SessionState }) {
   const [note, setNote] = useState('');
   const [others, setOthers] = useState<string[]>([]);
   const [showStrokes, setShowStrokes] = useState(false);
+  const [photo, setPhoto] = useState<string | undefined>();
   const started = useRef(Date.now());
   const w = wordEntry(lx, item.word);
   const sentence = item.sentenceId ? lx.sentences.find((x) => x.id === item.sentenceId) : undefined;
@@ -75,7 +77,7 @@ function Runner({ s }: { s: SessionState }) {
     const g = gradeFromErrors(errors);
     if (g < 0) return;
     const ms = Date.now() - started.current;
-    record(item.c, item, errors, { wrote: wrote || undefined, conf: conf || undefined, note: note || undefined, cued: hints.length > 0 }, ms);
+    record(item.c, item, errors, { wrote: wrote || undefined, conf: conf || undefined, note: note || undefined, cued: hints.length > 0, hints: hints.length ? hints : undefined, media: photo ? { id: photo } : undefined }, ms);
     for (const o of others) record(o, { mode: item.mode, word: item.word, sentenceId: item.sentenceId }, ['forgot'], { note: L('na mesma resposta de ', 'in the same answer as ') + item.c });
     const retry = g <= 1 && !item.retry ? makeItem(lx, item.c, progress, Math.random() < 0.5 ? 'visual' : 'word', { retry: true }) : undefined;
     advance(retry);
@@ -171,8 +173,8 @@ function Runner({ s }: { s: SessionState }) {
             </div>
             {errors.length > 0 && errors.some((x) => !['easy', 'hard'].includes(x)) && (
               <div className="err-details">
-                <label>{L('Escrevi no lugar (caractere ou componente)', 'I wrote instead (character or component)')}
-                  <input value={wrote} onChange={(ev) => setWrote(ev.target.value)} placeholder="己" maxLength={8} />
+                <label>{L('O que escrevi no lugar (caractere, componente ou descrição — não precisa existir no Unicode)', 'What I wrote instead (character, component or description — need not exist in Unicode)')}
+                  <input value={wrote} onChange={(ev) => setWrote(ev.target.value)} placeholder={L('己 / “页 sem o último traço”', '己 / “页 missing last stroke”')} maxLength={80} />
                 </label>
                 {(errors.includes('confused') || errors.includes('swapRadical')) && (
                   <label>{L('Confundi com o caractere', 'Confused with character')}
@@ -194,6 +196,7 @@ function Runner({ s }: { s: SessionState }) {
                 </div>
               </div>
             )}
+            <PhotoCapture label={L('拍照记录 · fotografar o que escrevi', '拍照记录 · photograph what I wrote')} chars={[item.c]} onSaved={setPhoto} />
             <div className="row end">
               <button className="btn primary big" disabled={!errors.length} onClick={submit}>{L('Registrar e continuar', 'Save and continue')}</button>
             </div>

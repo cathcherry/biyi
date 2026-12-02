@@ -22,13 +22,13 @@ export const CURRICULA = [
     hasCharList: false, hasHandwriting: false,
   },
   {
-    id: 'hsk3', name: 'HSK 3.0', edition: 'GF0025-2021 国际中文教育中文水平等级标准', levels: [1, 2, 3, 4, 5, 6, 7],
+    id: 'hsk3', name: 'HSK 3.0 · 标准 2021', edition: 'GF0025-2021 国际中文教育中文水平等级标准 (padrão oficial)', levels: [1, 2, 3, 4, 5, 6, 7],
     levelNames: { 1: '1', 2: '2', 3: '3', 4: '4', 5: '5', 6: '6', 7: '7–9' },
     source: 'Official 2021 standard, OCR by Pleco (github.com/elkmovie/hsk30, MIT; "not extensively proofread")',
     hasCharList: true, hasHandwriting: true,
   },
   {
-    id: 'hsk3x', name: 'New HSK (MandarinBean)', edition: 'edition not stated; 11 000 words in 300/200/500/1000/1600/1800/5600', levels: [1, 2, 3, 4, 5, 6, 7],
+    id: 'hsk3x', name: 'HSK 3.0 · 考试词表', edition: 'New HSK exam word lists as distributed by MandarinBean: 11 000 words in 300/200/500/1000/1600/1800/5600 (differs from the 2021 standard)', levels: [1, 2, 3, 4, 5, 6, 7],
     levelNames: { 1: '1', 2: '2', 3: '3', 4: '4', 5: '5', 6: '6', 7: '7–9' },
     source: 'MandarinBean "New HSK Vocabulary" PDFs supplied by the user (words, pinyin, part of speech)',
     hasCharList: false, hasHandwriting: false,

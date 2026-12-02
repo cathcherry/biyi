@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T02:37:34.784Z",
+ "built": "2026-12-02T03:07:31.158Z",
  "sourceRows": {
   "hsk2": 5001,
   "hsk3x": 11000,
@@ -45,8 +45,8 @@
   },
   {
    "id": "hsk3",
-   "name": "HSK 3.0",
-   "edition": "GF0025-2021 国际中文教育中文水平等级标准",
+   "name": "HSK 3.0 · 标准 2021",
+   "edition": "GF0025-2021 国际中文教育中文水平等级标准 (padrão oficial)",
    "sourceRows": 11092,
    "lexicalEntries": 10964,
    "writtenForms": 10954,
@@ -71,8 +71,8 @@
   },
   {
    "id": "hsk3x",
-   "name": "New HSK (MandarinBean)",
-   "edition": "edition not stated; 11 000 words in 300/200/500/1000/1600/1800/5600",
+   "name": "HSK 3.0 · 考试词表",
+   "edition": "New HSK exam word lists as distributed by MandarinBean: 11 000 words in 300/200/500/1000/1600/1800/5600 (differs from the 2021 standard)",
    "sourceRows": 11000,
    "lexicalEntries": 10950,
    "writtenForms": 10896,

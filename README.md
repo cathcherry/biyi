@@ -1,8 +1,8 @@
 # 字间 Zìjiān
 
-Plataforma de treino de **escrita manual de memória** e de vocabulário chinês. Inclui três currículos lado a lado (HSK 2.0 de 2012, HSK 3.0 oficial de 2021 com a lista de escrita obrigatória, e as listas “New HSK” da MandarinBean) e um modo sem restrição.
+Plataforma de treino de **escrita manual de memória** e de vocabulário chinês. Inclui currículos lado a lado (HSK 2.0 de 2012; HSK 3.0 em duas versões: o padrão oficial de 2021 com a lista de escrita obrigatória, e as listas de vocabulário do exame), um modo sem restrição, uma camada de conhecimento pessoal (我的词库, 快速添加, 疑问本, 词语辨析, 语法, 例句库) e um arquivo fotográfico da sua escrita.
 
-Documentação: [auditoria](docs/AUDIT.md) · [plano e status](docs/ROADMAP.md) · [fontes e licenças](DATA_SOURCES.md) · [privacidade](docs/PRIVACY.md) · [relatório de dados](reports/data-validation.json)
+Documentação: [auditoria](docs/AUDIT.md) · [plano e status](docs/ROADMAP.md) · [fontes e licenças](DATA_SOURCES.md) · [pedagogia](docs/PEDAGOGY.md) · [privacidade](docs/PRIVACY.md) · [relatório de dados](reports/data-validation.json)
 
 O site não é um aplicativo de caligrafia digital: ele apresenta o estímulo (significado, pinyin, áudio, palavra ou frase com lacuna), você escreve **no papel**, revela a resposta, compara, classifica o próprio erro e o sistema agenda a próxima revisão.
 
@@ -57,6 +57,8 @@ pip install pdfplumber
 ```bash
 python3 -I scripts/ingest/extract_ptdict.py caminho/do/dicionario.pdf restricted/
 ```
+
+Para o Oxford (cópia pessoal): `python3 -I scripts/ingest/extract_oxford.py oxford.pdf public/data/words.json restricted/`.
 
 Depois, em **词典 → Português → chinês → Importar pacote**, escolha `restricted/ptdict-whitlam-davies.json`. O pacote fica só no IndexedDB daquele navegador. A extração é retomável (checkpoints por página em `restricted/work/`) e correções pontuais vão em `restricted/ptdict-corrections.json`.
 

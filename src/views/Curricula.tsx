@@ -3,14 +3,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useApp } from '../progress/AppContext';
 import { CharLink, Empty, PageHead, Tabs, useStartSession } from '../components/ui';
-import { HANDWRITING_BANDS, MODES } from '../data/curriculum';
+import { CUR_LONG, HANDWRITING_BANDS, MODES } from '../data/curriculum';
 import { loadReport } from '../data/store';
 import type { CharEntry, CurriculumId, WordEntry } from '../data/types';
 import { recognised, stageOf } from '../pedagogy/srs';
 import { buildCustomSession } from '../pedagogy/session';
 
 type Tab = 'overview' | 'words' | 'chars' | 'transition' | 'report';
-const CUR_LABEL: Record<CurriculumId, string> = { hsk2: 'HSK 2.0', hsk3: 'HSK 3.0 (2021)', hsk3x: '新HSK (MB)' };
+const CUR_LABEL = CUR_LONG;
 const lvName = (cur: CurriculumId, l?: number) => (l === undefined ? '—' : cur !== 'hsk2' && l === 7 ? '7–9' : String(l));
 
 export default function Curricula() {
@@ -68,7 +68,7 @@ function Overview() {
         </table>
         {u && <p className="small">{L(`União de todas as listas: ${u.lexicalEntries} entradas lexicais (${u.writtenForms} formas escritas) e ${u.characters} caracteres. HSK 2.0 ∩ 3.0: ${u.hsk2_and_hsk3} entradas · só 2.0: ${u.hsk2_only} · só 3.0: ${u.hsk3_only}.`, `Union of all lists: ${u.lexicalEntries} lexical entries (${u.writtenForms} written forms) and ${u.characters} characters. HSK 2.0 ∩ 3.0: ${u.hsk2_and_hsk3} entries · 2.0 only: ${u.hsk2_only} · 3.0 only: ${u.hsk3_only}.`)}</p>}
         <div className="note small">
-          <p>{L('As listas “New HSK” da MandarinBean (300/200/500/1000/1600/1800/5600) não coincidem com o padrão oficial GF0025-2021 (500/772/973/1000/1071/1140/5636 linhas). Elas ficam como currículo separado até que a edição seja confirmada; nenhuma das duas é tratada como equivalente à outra.', 'The MandarinBean “New HSK” lists (300/200/500/1000/1600/1800/5600) do not match the official GF0025-2021 standard (500/772/973/1000/1071/1140/5636 rows). They are kept as a separate curriculum until their edition is confirmed; neither is treated as equivalent to the other.')}</p>
+          <p>{L('As duas listas são HSK 3.0, mas com distribuições diferentes: o padrão oficial GF0025-2021 (500/772/973/1000/1071/1140/5636 linhas, com 汉字表 e 手写字表) e as listas de vocabulário do exame distribuídas pela MandarinBean (300/200/500/1000/1600/1800/5600). Ficam separadas para não misturar níveis que não são equivalentes.', 'Both lists are HSK 3.0 but distributed differently: the official GF0025-2021 standard (500/772/973/1000/1071/1140/5636 rows, with 汉字表 and 手写字表) and the exam vocabulary lists distributed by MandarinBean (300/200/500/1000/1600/1800/5600). They are kept apart so non-equivalent levels are not mixed.')}</p>
           <p>{L('Entradas lexicais = forma escrita + leitura. Linhas da fonte com a mesma forma e leitura (ex.: 白（形）/白（副）) viram uma entrada, com a anotação preservada.', 'Lexical entry = written form + reading. Source rows with the same form and reading (e.g. 白（形）/白（副）) become one entry, keeping the annotation.')}</p>
         </div>
       </section>

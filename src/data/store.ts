@@ -215,3 +215,10 @@ export async function loadReport() {
   if (!report) report = await getJSON<any>('report.json');
   return report;
 }
+
+let productivity: Record<string, [string, string, string, number][]> | null = null;
+/** Frequent attested words (outside the curricula) per character — lazy. */
+export async function loadProductivity() {
+  if (!productivity) productivity = await getJSON<Record<string, [string, string, string, number][]>>('productivity.json');
+  return productivity;
+}

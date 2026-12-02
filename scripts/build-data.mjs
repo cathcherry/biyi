@@ -161,6 +161,25 @@ for (const line of fs.readFileSync(path.join(SRC, 'cedict_ts.u8'), 'utf8').split
 // (see scripts/lib/curricula.mjs)
 const { words, curricula, charMemberships, charWords, charOrder, lexReport } = buildLexicon({ SRC, cedictWord, isHan });
 
+// ---------- 1b. frequency (jieba dict.txt.big, MIT) ----------
+// Counts from jieba's segmentation dictionary (news/web corpora). Used only for ranking and
+// "useful words" suggestions, always labelled as approximate.
+const jiebaFreq = new Map();
+const charFreq = new Map();
+{
+  const p = path.join(SRC, 'jieba-dict.txt.big');
+  if (fs.existsSync(p)) {
+    for (const line of fs.readFileSync(p, 'utf8').split('\n')) {
+      const [w, f] = line.split(' ');
+      const n = Number(f);
+      if (!w || !n || !cedictWord.has(w) || cedictWord.get(w).every((e) => e.proper)) continue; // simplified, non-proper-noun forms attested in CC-CEDICT only
+      if (!jiebaFreq.has(w) || jiebaFreq.get(w) < n) jiebaFreq.set(w, n);
+    }
+    for (const [w, n] of jiebaFreq) for (const ch of new Set(w)) if (isHan(ch)) charFreq.set(ch, (charFreq.get(ch) || 0) + n);
+  }
+}
+for (const w of words) { const f = jiebaFreq.get(w.s); if (f) w.fq = f; }
+
 // ---------- 4. authored content ----------
 const ptGloss = {};
 const ptDir = path.join(CONTENT, 'pt');
@@ -244,6 +263,7 @@ for (const c of hskChars) {
     smap: strokeComp || undefined,
     w: wordIdx,
     uw: useful,
+    fq: charFreq.get(c) || undefined,
   };
   chars.push(entry);
 }
@@ -411,6 +431,24 @@ write('sentences.json', sentOut);
 write('texts.json', texts);
 write('cedict-lite.json', cedictLite);
 write('curricula.json', curricula);
+// productivity: frequent attested words (outside the curricula) per character, for the character-to-word network
+{
+  const inLex = new Set(words.map((w) => w.s));
+  const byChar = {};
+  const sorted = [...jiebaFreq.entries()].filter(([w]) => [...w].length >= 2 && [...w].length <= 4 && !inLex.has(w)).sort((a, b) => b[1] - a[1]);
+  const want = new Set(chars.map((e) => e.c));
+  for (const [w, f] of sorted) {
+    for (const ch of new Set(w)) {
+      if (!want.has(ch)) continue;
+      const list = (byChar[ch] ||= []);
+      if (list.length < 12) {
+        const ced = cedictWord.get(w).find((e) => !e.proper);
+        list.push([w, ced.py, ced.d[0].slice(0, 50), f]);
+      }
+    }
+  }
+  write('productivity.json', byChar);
+}
 const byLevel = {};
 for (const e of chars) byLevel[e.lv] = (byLevel[e.lv] || 0) + 1;
 const cumulative = {};

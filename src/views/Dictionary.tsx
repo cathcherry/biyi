@@ -5,10 +5,11 @@ import { useApp } from '../progress/AppContext';
 import { CharLink, Empty, href, PageHead, SpeakButton, Tabs } from '../components/ui';
 import { compactPy, queryToMarked, stripTones } from '../data/pinyin';
 import { isHan } from '../data/store';
+import { CUR_LONG, CUR_SHORT } from '../data/curriculum';
 import type { CurriculumId, WordEntry } from '../data/types';
 import { loadRestricted, saveRestricted, deleteRestricted, type RestrictedPackage } from '../progress/db';
 
-const CUR: Record<CurriculumId, string> = { hsk2: '2.0', hsk3: '3.0', hsk3x: '新MB' };
+const CUR = CUR_SHORT;
 const lvl = (c: CurriculumId, l: number) => (c !== 'hsk2' && l === 7 ? '7–9' : String(l));
 
 type Match = 'contains' | 'prefix' | 'suffix' | 'exact';
@@ -43,14 +44,14 @@ export default function Dictionary({ q: initial }: { q?: string }) {
       const p = JSON.parse(await f.text()) as RestrictedPackage;
       if (p.package !== 'zijian-restricted-dictionary' || !Array.isArray(p.entries)) throw new Error(L('arquivo não é um pacote de dicionário do Zìjiān', 'not a Zìjiān dictionary package'));
       await saveRestricted(p);
-      restrictedCache = p; setPkg(p);
+      restrictedCache = (await loadRestricted()) || null; setPkg(restrictedCache);
       setMsg(L(`Pacote importado: ${p.entries.length} verbetes (${p.source.title}). Fica só neste navegador.`, `Package imported: ${p.entries.length} entries (${p.source.title}). Stored only in this browser.`));
     } catch (e: any) { setMsg(L('Erro: ', 'Error: ') + (e?.message || e)); }
   };
 
   return (
     <>
-      <PageHead zh="词典" sub={L(`Dicionário unificado · ${lx.words.length} entradas lexicais (HSK 2.0 ∪ 3.0 ∪ listas MB), definições CC-CEDICT${pkg ? ' + dicionário PT⇄ZH privado' : ''}`, `Unified dictionary · ${lx.words.length} lexical entries (HSK 2.0 ∪ 3.0 ∪ MB lists), CC-CEDICT definitions${pkg ? ' + private PT⇄ZH dictionary' : ''}`)} />
+      <PageHead zh="词典" sub={L(`Dicionário unificado · ${lx.words.length} entradas lexicais (HSK 2.0 ∪ HSK 3.0 标准 ∪ 考试), definições CC-CEDICT${pkg ? ' + dicionários privados' : ''}`, `Unified dictionary · ${lx.words.length} lexical entries (HSK 2.0 ∪ HSK 3.0 standard ∪ exam), CC-CEDICT definitions${pkg ? ' + private dictionaries' : ''}`)} />
       <div className="search">
         <input className="search-input" value={q} onChange={(e) => { setQ(e.target.value); setSel(null); }} placeholder={dir === 'zh' ? L('环境 · huanjing · huán jìng · environment', '环境 · huanjing · huán jìng · environment') : L('desenvolvimento, banco, baixar…', 'desenvolvimento, banco, baixar…')} aria-label={L('Buscar', 'Search')} />
         <div className="toolbar">
@@ -66,14 +67,15 @@ export default function Dictionary({ q: initial }: { q?: string }) {
         </div>
       </div>
 
+      <input ref={file} type="file" accept=".json,application/json" hidden onChange={(e) => { if (e.target.files?.[0]) importPkg(e.target.files[0]); e.target.value = ''; }} />
+      {msg && dir === 'zh' && <p role="status" className="small">{msg}</p>}
       {dir === 'pt' ? (
-        !pkg ? (
+        !pkg || !pkg.entries.some((e) => e.dir === 'pt-zh') ? (
           <div className="panel">
             <h3>{L('Dicionário português–chinês privado', 'Private Portuguese–Chinese dictionary')}</h3>
             <p>{L('O dicionário Whitlam & Davies tem direitos reservados, por isso não faz parte do app nem do repositório. Gere o pacote no seu computador com o script de extração e importe-o aqui; ele fica guardado só neste navegador.', 'The Whitlam & Davies dictionary is copyrighted, so it is not part of the app or the repository. Generate the package locally with the extraction script and import it here; it stays in this browser only.')}</p>
             <pre className="small">python3 -I scripts/ingest/extract_ptdict.py dicionario.pdf restricted/</pre>
-            <button className="btn primary" onClick={() => file.current?.click()}>{L('Importar pacote (restricted/ptdict-whitlam-davies.json)', 'Import package (restricted/ptdict-whitlam-davies.json)')}</button>
-            <input ref={file} type="file" accept=".json,application/json" hidden onChange={(e) => e.target.files?.[0] && importPkg(e.target.files[0])} />
+            <button className="btn primary" onClick={() => file.current?.click()}>{L('Importar pacote privado (.json de restricted/)', 'Import private package (.json from restricted/)')}</button>
             {msg && <p role="status">{msg}</p>}
           </div>
         ) : (
@@ -101,7 +103,8 @@ export default function Dictionary({ q: initial }: { q?: string }) {
             </div>
             <details className="small"><summary>{L('Gerenciar pacote', 'Manage package')}</summary>
               <p>{pkg.entries.length} {L('verbetes', 'entries')} · {pkg.source.rights}</p>
-              <button className="btn danger small" onClick={async () => { if (confirm(L('Remover o pacote deste navegador?', 'Remove the package from this browser?'))) { await deleteRestricted(); restrictedCache = null; setPkg(null); } }}>{L('Remover pacote', 'Remove package')}</button>
+              <button className="btn small" onClick={() => file.current?.click()}>{L('Importar outro pacote (ex.: Oxford)', 'Import another package (e.g. Oxford)')}</button>
+              <button className="btn danger small" onClick={async () => { if (confirm(L('Remover todos os pacotes privados deste navegador?', 'Remove all private packages from this browser?'))) { await deleteRestricted(); restrictedCache = null; setPkg(null); } }}>{L('Remover pacotes', 'Remove packages')}</button>
             </details>
           </>
         )
@@ -156,6 +159,7 @@ export function searchWords(words: WordEntry[], q: string, match: Match): WordEn
 function WordPanel({ w, pkg }: { w: WordEntry; pkg: RestrictedPackage | null | undefined }) {
   const { lx, L, lang } = useApp();
   const pt = pkg ? pkg.entries.filter((e) => e.dir === 'zh-pt' && e.zh === w.s) : [];
+  const ox = pkg ? pkg.entries.filter((e) => e.dir === 'zh-en' && e.zh === w.s) : [];
   const ptRev = pkg ? pkg.entries.filter((e) => e.dir === 'pt-zh' && e.senses.some((s: any) => s.zh === w.s)).slice(0, 8) : [];
   const sentences = lx.sentences.filter((s) => s.zh.includes(w.s)).slice(0, 4);
   const homographs = (lx.wordsByForm.get(w.s) || []).filter((x) => x.id !== w.id);
@@ -168,7 +172,7 @@ function WordPanel({ w, pkg }: { w: WordEntry; pkg: RestrictedPackage | null | u
       </header>
       <dl className="facts">
         <dt>{L('Currículos', 'Curricula')}</dt>
-        <dd>{Object.keys(w.m).length ? Object.entries(w.m).map(([c, l]) => <span key={c} className="lv">{({ hsk2: 'HSK 2.0', hsk3: 'HSK 3.0 (2021)', hsk3x: '新HSK MB' } as any)[c]} · {lvl(c as CurriculumId, l!)}</span>) : L('fora das listas HSK', 'not in HSK lists')}</dd>
+        <dd>{Object.keys(w.m).length ? Object.entries(w.m).map(([c, l]) => <span key={c} className="lv">{CUR_LONG[c as CurriculumId]} · {lvl(c as CurriculumId, l!)}</span>) : L('fora das listas HSK', 'not in HSK lists')}</dd>
         {w.pos && <><dt>{L('Classe (lista MB)', 'Part of speech (MB list)')}</dt><dd className="han">{w.pos}</dd></>}
         {w.note && <><dt>{L('Anotação da fonte', 'Source annotation')}</dt><dd className="han">{w.note}</dd></>}
         <dt>{L('Inglês', 'English')}</dt><dd>{w.en || '—'} {w.flags?.includes('en:cedict') && <small className="muted">(CC-CEDICT)</small>}{w.flags?.includes('en:cedict-approx') && <small className="warn"> ({L('leitura não confirmada', 'reading not confirmed')})</small>}</dd>
@@ -183,6 +187,12 @@ function WordPanel({ w, pkg }: { w: WordEntry; pkg: RestrictedPackage | null | u
         <>
           <h3>{L('Português (Whitlam & Davies)', 'Portuguese (Whitlam & Davies)')}</h3>
           <ul className="small">{pt.map((e) => <li key={e.id}><span className="py">{e.py}</span> {e.pt} <span className="muted">· p. {e.page}</span></li>)}</ul>
+        </>
+      )}
+      {ox.length > 0 && (
+        <>
+          <h3>Oxford Chinese Dictionary</h3>
+          {ox.map((e) => <p key={e.id} className="small ocr-text">{e.pos && <span className="lv han">{e.pos}</span>} <span className="han">{e.en}</span> <span className="muted">· p. {e.page} · {L('OCR não verificado', 'unverified OCR')}</span></p>)}
         </>
       )}
       {ptRev.length > 0 && <p className="small muted">{L('Aparece como tradução de: ', 'Given as translation of: ')}{ptRev.map((e) => e.pt).join(', ')}</p>}

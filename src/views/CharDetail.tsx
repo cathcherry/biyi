@@ -1,4 +1,8 @@
+import { useEffect, useState } from 'react';
 import { useApp } from '../progress/AppContext';
+import { loadProductivity } from '../data/store';
+import { bandName, CUR_SHORT } from '../data/curriculum';
+import type { CurriculumId } from '../data/types';
 import { CharLink, Empty, HandwritingTag, href, LevelTag, SpeakButton, StageTag, useStartSession } from '../components/ui';
 import { Glyph, RoleLegend } from '../components/Glyph';
 import { StrokeAnimation, StrokeFrames } from '../components/StrokeOrder';
@@ -8,8 +12,9 @@ import { ERROR_BY_ID } from '../pedagogy/errors';
 import { buildCustomSession } from '../pedagogy/session';
 import { DIAG_LEVELS } from './Diagnostic';
 import { recognised, STAGES, stageOf } from '../pedagogy/srs';
+import { CharWriting } from './Photos';
 
-export default function CharDetail({ c }: { c: string }) {
+export default function CharDetail({ c, tab }: { c: string; tab?: string }) {
   const { lx, progress, L, lang, setDiagnosis } = useApp();
   const start = useStartSession();
   const e = lx.byChar.get(c);
@@ -37,7 +42,7 @@ export default function CharDetail({ c }: { c: string }) {
           {e.pt && <p className="gloss">{e.pt}</p>}
           <p className={lang === 'pt' ? 'muted' : 'gloss'}>{e.en}</p>
           <dl className="facts">
-            <dt>{L('Currículos', 'Curricula')}</dt><dd className="small">{e.cm?.hsk2 && <span className="lv">HSK 2.0 · {e.cm.hsk2.w}</span>} {e.cm?.hsk3 && <span className="lv">HSK 3.0 · {e.cm.hsk3.c !== undefined ? `${L('汉字表', '汉字表')} ${e.cm.hsk3.c === 7 ? '7–9' : e.cm.hsk3.c}` : `${L('via vocabulário', 'via vocabulary')} ${e.cm.hsk3.w === 7 ? '7–9' : e.cm.hsk3.w}`}</span>} {e.cm?.hsk3x && <span className="lv">新HSK MB · {e.cm.hsk3x.w === 7 ? '7–9' : e.cm.hsk3x.w}</span>} {!e.cm?.hsk3?.h && e.cm?.hsk3 && <span className="muted">{L('fora da lista de escrita obrigatória', 'not on the required-handwriting list')}</span>}</dd>
+            <dt>{L('Currículos', 'Curricula')}</dt><dd className="small">{e.cm?.hsk2 && <span className="lv">HSK 2.0 · {e.cm.hsk2.w}</span>} {e.cm?.hsk3 && <span className="lv">HSK 3.0 标准 · {e.cm.hsk3.c !== undefined ? `${L('汉字表', '汉字表')} ${e.cm.hsk3.c === 7 ? '7–9' : e.cm.hsk3.c}` : `${L('via vocabulário', 'via vocabulary')} ${e.cm.hsk3.w === 7 ? '7–9' : e.cm.hsk3.w}`}</span>} {e.cm?.hsk3x && <span className="lv">HSK 3.0 考试 · {e.cm.hsk3x.w === 7 ? '7–9' : e.cm.hsk3x.w}</span>} {!e.cm?.hsk3?.h && e.cm?.hsk3 && <span className="muted">{L('fora da lista de escrita obrigatória', 'not on the required-handwriting list')}</span>}</dd>
             <dt>部首</dt><dd>{e.rad ? <CharLink c={e.rad} /> : '—'}</dd>
             <dt>{L('Traços', 'Strokes')}</dt><dd>{e.sc ?? '—'}</dd>
             <dt>{L('Estrutura', 'Structure')}</dt><dd><span className="han">{st.zh}</span> · {st[lang]}</dd>
@@ -53,6 +58,11 @@ export default function CharDetail({ c }: { c: string }) {
         </div>
       </header>
 
+      <nav className="tabs" aria-label={L('Seções', 'Sections')}>
+        <a className={tab !== 'writing' ? 'on' : ''} href={href('char/' + c)}>{L('Caractere', 'Character')}</a>
+        <a className={tab === 'writing' ? 'on' : ''} href={href('char/' + c + '/writing')}>书写记录 · {L('Histórico de escrita', 'Writing history')} ({(progress.chars[c]?.log || []).length})</a>
+      </nav>
+      {tab === 'writing' ? <CharWriting c={c} /> : <>
       {e.ced.length > 0 && (
         <section>
           <h2>{L('Leituras e sentidos (CC-CEDICT)', 'Readings and senses (CC-CEDICT)')}</h2>
@@ -79,6 +89,8 @@ export default function CharDetail({ c }: { c: string }) {
           <ul className="wordlist compact">{words.map((w) => <li key={w.s + w.py}><span className="han">{w.s}</span> <span className="py">{w.py}</span> <span className="muted">{w.en}</span> <LevelTag lv={w.lv} /></li>)}</ul>
         </details>
       </section>
+
+      <Productivity c={c} />
 
       {(sents.length > 0 || textHits.length > 0) && (
         <section>
@@ -140,6 +152,40 @@ export default function CharDetail({ c }: { c: string }) {
           </table>
         ) : <p className="muted">{L('Sem tentativas registradas.', 'No attempts yet.')}</p>}
       </section>
+      </>}
     </article>
+  );
+}
+
+/** Character-to-word network: what learning this character lets you write, ordered by approximate frequency. */
+function Productivity({ c }: { c: string }) {
+  const { lx, progress, L } = useApp();
+  const [extra, setExtra] = useState<[string, string, string, number][] | null>(null);
+  useEffect(() => { loadProductivity().then((p) => setExtra(p[c] || [])).catch(() => setExtra([])); }, [c]);
+  const e = lx.byChar.get(c)!;
+  const writable = (ch: string) => stageOf(progress.chars[ch]) >= 2;
+  const words = e.w.map((i) => lx.words[i]).filter((w) => [...w.s].length > 1).sort((a, b) => (b.fq || 0) - (a.fq || 0)).slice(0, 16);
+  const missing = (form: string) => [...form].filter((ch) => ch !== c && lx.byChar.has(ch) && !writable(ch));
+  return (
+    <section>
+      <h2>{L('Rede de palavras', 'Word network')}</h2>
+      <p className="muted small">{L('Ordenadas pela frequência aproximada (dicionário do jieba). Em cinza: outros caracteres que você ainda não escreve.', 'Ordered by approximate frequency (jieba dictionary). Grey: other characters you cannot write yet.')}</p>
+      <ul className="net-list">
+        {words.map((w) => (
+          <li key={w.id}>
+            <span className="han">{[...w.s].map((ch, i) => <CharLink key={i} c={ch} className={ch === c ? 'accent' : missing(w.s).includes(ch) ? 'muted' : ''} />)}</span>
+            <span className="py small">{w.py}</span>
+            <span className="small">{Object.entries(w.m).map(([k, l]) => <span key={k} className="lv">{CUR_SHORT[k as CurriculumId]}·{bandName(k as CurriculumId, l!)}</span>)}</span>
+            {progress.items['w:' + w.id] && <span className="lv">词库</span>}
+          </li>
+        ))}
+      </ul>
+      {extra && extra.length > 0 && (
+        <details>
+          <summary>{L(`Fora das listas HSK (${extra.length})`, `Outside the HSK lists (${extra.length})`)}</summary>
+          <ul className="net-list">{extra.map(([w, py, en]) => <li key={w}><span className="han">{[...w].map((ch, i) => <CharLink key={i} c={ch} className={ch === c ? 'accent' : ''} />)}</span> <span className="py small">{py}</span> <span className="small muted">{en}</span></li>)}</ul>
+        </details>
+      )}
+    </section>
   );
 }

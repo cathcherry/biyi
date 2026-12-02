@@ -67,7 +67,7 @@ describe('progress migration', () => {
   it('migrates v1 backups without touching character records', () => {
     const v1 = { v: 1, chars: { 清: { n: 3, fails: 1, correctDays: ['2026-01-01'] } }, settings: { lang: 'pt', levels: [1, 2] } };
     const p = normalise(v1);
-    expect(p.v).toBe(2);
+    expect(p.v).toBe(3);
     expect(p.settings.curriculum).toBe('hsk2');
     expect(p.chars['清']).toEqual(v1.chars['清']);
     expect(p.settings.levels).toEqual([1, 2]);

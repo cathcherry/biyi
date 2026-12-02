@@ -4,6 +4,7 @@ import { CharLink, download, href, LevelPicker, PageHead, useStartSession } from
 import { buildCustomSession } from '../pedagogy/session';
 import { MODES } from '../data/curriculum';
 import { exportBackup, parseBackup } from '../progress/db';
+import { exportZip, importZip, toCSV } from '../progress/backup';
 import { chineseVoices, onVoices, speak } from '../audio/tts';
 import { emptyProgress, type Settings as S } from '../progress/model';
 import { isHan } from '../data/store';
@@ -17,6 +18,7 @@ export default function Settings() {
   useEffect(() => { const off = onVoices(() => setVoices(chineseVoices())); return () => { off(); }; }, []);
   const file = useRef<HTMLInputElement>(null);
   const listFile = useRef<HTMLInputElement>(null);
+  const zipFile = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState('');
 
   const importBackup = async (f: File) => {
@@ -85,7 +87,17 @@ export default function Settings() {
           <input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => e.target.files?.[0] && importBackup(e.target.files[0])} />
           <button className="btn" onClick={() => listFile.current?.click()}>{L('Importar lista de vocabulário (HSK / TSV / TXT)', 'Import vocabulary list (HSK / TSV / TXT)')}</button>
           <input ref={listFile} type="file" accept=".txt,.tsv,.csv" hidden onChange={(e) => e.target.files?.[0] && importList(e.target.files[0])} />
-          <button className="btn danger" onClick={() => confirm(L('Apagar TODO o progresso? Exporte um backup antes.', 'Erase ALL progress? Export a backup first.')) && update((p) => ({ ...emptyProgress(), settings: p.settings }))}>{L('Apagar progresso', 'Erase progress')}</button>
+          <button className="btn" onClick={async () => { setMsg(L('Gerando ZIP…', 'Building ZIP…')); download(`zijian-completo-${new Date().toISOString().slice(0, 10)}.zip`, await exportZip(progress)); setMsg(L('Backup completo (com fotos) gerado.', 'Full backup (with photos) created.')); }}>{L('Backup completo (ZIP com fotos)', 'Full backup (ZIP with photos)')}</button>
+          <button className="btn" onClick={() => zipFile.current?.click()}>{L('Restaurar ZIP', 'Restore ZIP')}</button>
+          <input ref={zipFile} type="file" accept=".zip,application/zip" hidden onChange={async (e) => {
+            const f = e.target.files?.[0]; if (!f) return;
+            try { const r = await importZip(f); if (!confirm(L(`Restaurar backup com ${Object.keys(r.progress.chars).length} caracteres, ${Object.keys(r.progress.items).length} itens e ${r.media} fotos? Isso substitui o progresso atual.`, `Restore backup with ${Object.keys(r.progress.chars).length} characters, ${Object.keys(r.progress.items).length} items and ${r.media} photos? This replaces current progress.`))) return; update(() => r.progress); setMsg(L('Backup restaurado.', 'Backup restored.')); }
+            catch (err: any) { setMsg(L('Erro ao restaurar: ', 'Restore error: ') + (err?.message || err)); }
+            e.target.value = '';
+          }} />
+          <button className="btn ghost" onClick={() => download('zijian-vocabulario.csv', toCSV(Object.values(progress.items).map((i) => ({ form: i.form, pinyin: i.py, gloss: i.gloss, kind: i.kind, provisional: i.provisional ? 'yes' : '', collections: (i.collections || []).join(' '), ...Object.fromEntries(Object.entries(i.k).map(([c, v]) => ['k_' + c, v])), added: new Date(i.added).toISOString() }))))}>CSV {L('vocabulário', 'vocabulary')}</button>
+          <button className="btn ghost" onClick={() => download('zijian-caracteres.csv', toCSV(Object.entries(progress.chars).map(([c, p]) => ({ char: c, diag: p.diag, attempts: p.n, fails: p.fails, correct_days: p.correctDays?.length || 0, interval_days: p.srs?.ivl, next_due: p.srs ? new Date(p.srs.due).toISOString() : '' }))))}>CSV {L('caracteres', 'characters')}</button>
+          <button className="btn danger" onClick={() => confirm(L('Apagar TODO o progresso? Exporte um backup antes.', 'Erase ALL progress? Export a backup first.')) && update((p) => ({ ...emptyProgress(), settings: p.settings, collections: p.collections }))}>{L('Apagar progresso', 'Erase progress')}</button>
         </div>
         {msg && <p>{msg}</p>}
         {progress.lists.length > 0 && (

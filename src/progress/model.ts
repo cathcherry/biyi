@@ -1,6 +1,7 @@
 // Learner progress model (everything persisted per user). Kept separate from linguistic data.
 
 import type { ErrorId } from '../pedagogy/errors';
+import type { Comparison, Encounter, GrammarPoint, MediaMeta, PersonalItem, Question, UserSentence } from './knowledge';
 
 export type Mode =
   | 'meaning' | 'pinyin' | 'dictation' | 'word' | 'sentence' | 'components' | 'visual' | 'phrase'
@@ -16,6 +17,8 @@ export interface Attempt {
   conf?: string; // character it was confused with
   word?: string; // context word / sentence id
   cued?: boolean;
+  hints?: string[]; // hints used before revealing
+  media?: { id: string; region?: string }; // photo of the attempt (blob in the media store)
 }
 
 export interface SrsState {
@@ -90,11 +93,11 @@ export interface CustomList { id: string; name: string; chars: string[]; missing
 
 export interface DiagState { level: number; pos: number } // resume point per level
 
-export const SCHEMA_VERSION = 2;
+export const SCHEMA_VERSION = 3;
 
 export interface Progress {
-  /** schema version: 1 = original release; 2 = curriculum modes (settings.curriculum) */
-  v: 2;
+  /** schema version: 1 = original release; 2 = curriculum modes; 3 = personal knowledge layer + media */
+  v: 3;
   chars: Record<string, CharProgress>;
   settings: Settings;
   daily: Record<string, DayStat>;
@@ -104,10 +107,31 @@ export interface Progress {
   session?: SessionState;
   diag: Record<number, DiagState>;
   lists: CustomList[];
+  // ---- v3: personal knowledge layer ----
+  items: Record<string, PersonalItem>;
+  encounters: Record<string, Encounter>;
+  questions: Record<string, Question>;
+  comparisons: Record<string, Comparison>;
+  grammar: Record<string, GrammarPoint>;
+  sentences: Record<string, UserSentence>;
+  media: Record<string, MediaMeta>;
+  collections: string[];
+  vocabSession?: VocabSessionState;
+}
+
+export interface VocabSessionState {
+  id: string;
+  title: string;
+  tasks: import('../pedagogy/vocab').VocabTask[];
+  idx: number;
+  started: number;
+  results: number[];
 }
 
 export const emptyProgress = (): Progress => ({
-  v: 2, chars: {}, settings: { ...DEFAULT_SETTINGS }, daily: {}, texts: {}, userTexts: [], confusions: {}, diag: {}, lists: [],
+  v: 3, chars: {}, settings: { ...DEFAULT_SETTINGS }, daily: {}, texts: {}, userTexts: [], confusions: {}, diag: {}, lists: [],
+  items: {}, encounters: {}, questions: {}, comparisons: {}, grammar: {}, sentences: {}, media: {},
+  collections: ['已经理解', '还不会写', '很少用', '原生内容', '高级表达', '学术词汇', '网络用语', '易混淆'],
 });
 
 export const dayKey = (t = Date.now()) => {

@@ -5,6 +5,7 @@ import { buildCustomSession, buildTodaySession, dueChars, newCandidates, problem
 import { dayKey } from '../progress/model';
 import { stageOf } from '../pedagogy/srs';
 import { levelLabel, MODES } from '../data/curriculum';
+import { dueVocab } from '../pedagogy/vocab';
 
 export default function Today() {
   const { lx, progress, L, lang } = useApp();
@@ -18,6 +19,10 @@ export default function Today() {
   const resumable = s && s.idx < s.items.length;
   const confusedPairs = Object.entries(progress.confusions).sort((a, b) => b[1] - a[1]);
   const diagDone = Object.values(progress.chars).filter((p) => p.diag !== undefined).length;
+  const vocabDue = useMemo(() => dueVocab(progress), [progress]);
+  const openQuestions = Object.values(progress.questions).filter((q) => q.status === 'open' || q.status === 'partial' || q.status === 'review').sort((a, b) => b.updated - a.updated);
+  const recentPhotos = Object.values(progress.media).sort((a, b) => b.created - a.created).slice(0, 6);
+  const recentItems = Object.values(progress.items).filter((i) => i.kind !== 'char').sort((a, b) => b.added - a.added).slice(0, 8);
   const totalLib = lx.chars.filter((c) => progress.settings.levels.includes(c.lv)).length;
 
   // streak of consecutive study days
@@ -55,6 +60,24 @@ export default function Today() {
             {L(`Meta: ${progress.settings.dailyGoal} itens · até ${progress.settings.newPerDay} novos · níveis `, `Goal: ${progress.settings.dailyGoal} items · up to ${progress.settings.newPerDay} new · levels `)}
             {progress.settings.levels.map((l) => levelLabel(l, progress.settings.curriculum)).join(', ')} ({MODES.find((m) => m.id === progress.settings.curriculum)?.zh}) · <a href={href('settings')}>{L('ajustar', 'adjust')}</a>
           </p>
+        </div>
+      </section>
+
+      <section className="today-grid">
+        <div className="panel">
+          <h3 className="han">词汇 · {L('Vocabulário', 'Vocabulary')}</h3>
+          <p>{L(`${vocabDue.length} revisões de vocabulário pendentes · ${Object.values(progress.items).filter((i) => i.kind !== 'char').length} itens no 词库`, `${vocabDue.length} vocabulary reviews due · ${Object.values(progress.items).filter((i) => i.kind !== 'char').length} items in 词库`)}</p>
+          {recentItems.length > 0 && <p className="han small">{L('Recentes: ', 'Recent: ')}{recentItems.map((i) => i.form).join('、')}</p>}
+          <a className="btn" href={href('vocab')}>{L('Praticar vocabulário', 'Practise vocabulary')}</a>
+        </div>
+        <div className="panel">
+          <h3 className="han">疑问 · {L('Dúvidas em aberto', 'Open questions')}</h3>
+          {openQuestions.length ? <ul className="plain-list">{openQuestions.slice(0, 4).map((q) => <li key={q.id}><a className="han" href={href('questions/' + q.id)}>{q.title || '…'}</a></li>)}</ul> : <p className="muted small">{L('Nenhuma dúvida em aberto.', 'No open questions.')}</p>}
+          <a className="btn ghost small" href={href('questions')}>疑问本 →</a>
+        </div>
+        <div className="panel">
+          <h3 className="han">书写 · {L('Últimas fotos de escrita', 'Latest handwriting photos')}</h3>
+          {recentPhotos.length ? <div className="mini-photos">{recentPhotos.map((m) => <a key={m.id} href={href('portfolio')}><img src={m.thumb} alt={m.caption || ''} /></a>)}</div> : <p className="muted small">{L('Use 拍照记录 nas sessões para guardar fotos.', 'Use 拍照记录 in sessions to keep photos.')}</p>}
         </div>
       </section>
 

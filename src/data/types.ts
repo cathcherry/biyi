@@ -41,6 +41,7 @@ export interface CharEntry {
   uw: number[]; // useful two-character words
   fam?: string[]; // phonetic families
   sim?: string[]; // visually similar characters
+  fq?: number; // approximate frequency: sum of jieba counts of attested words containing the character
 }
 
 export type Structure = 'single' | 'lr' | 'lmr' | 'tb' | 'tmb' | 'enc' | 'semi' | 'overlay';
@@ -50,6 +51,7 @@ export interface WordEntry {
   s: string; t?: string; py: string; en: string; pos?: string; note?: string;
   m: Partial<Record<CurriculumId, number>>; // level per curriculum
   flags?: string[]; // provenance flags: py:cedict, py:composed, py:missing, en:cedict, en:cedict-approx
+  fq?: number; // approximate frequency (jieba dictionary count)
   src?: string[];
   /** level in the ACTIVE curriculum mode (runtime) */
   lv: number;
