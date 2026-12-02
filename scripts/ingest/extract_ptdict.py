@@ -244,7 +244,7 @@ def main(pdf_path, outdir):
             rec.update(fixes[rec['id']])
             rec['status'] = 'corrected'
     package = {
-        'package': 'zijian-restricted-dictionary', 'version': 1,
+        'package': 'biyi-restricted-dictionary', 'version': 1,
         'source': {
             'id': 'whitlam-davies-2012', 'title': meta.get('Title', ''), 'authors': 'John Whitlam; Vitoria Davies',
             'publisher': 'Elsevier Editora (Rio de Janeiro)', 'isbn': '978-85-352-4315-4', 'year': '2008 (©), e-book 2012',

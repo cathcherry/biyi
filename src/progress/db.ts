@@ -2,6 +2,7 @@
 
 import { emptyProgress, DEFAULT_SETTINGS, type Progress } from './model';
 
+// storage keys keep the project's original name so existing data stays readable after the rename
 const DB_NAME = 'zijian';
 const STORE = 'kv';
 const KEY = 'progress';
@@ -82,7 +83,7 @@ export async function saveProgress(p: Progress): Promise<void> {
 }
 
 export function exportBackup(p: Progress): Blob {
-  return new Blob([JSON.stringify({ app: 'zijian', exported: new Date().toISOString(), progress: p }, null, 1)], { type: 'application/json' });
+  return new Blob([JSON.stringify({ app: 'biyi', exported: new Date().toISOString(), progress: p }, null, 1)], { type: 'application/json' });
 }
 
 export function parseBackup(text: string): Progress {

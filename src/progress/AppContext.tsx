@@ -127,12 +127,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   if (error) return (
     <div className="boot boot-error">
-      <div className="boot-mark">字间</div>
+      <div className="boot-mark">笔忆</div>
       <p>Não foi possível carregar os dados da biblioteca.</p>
       <pre>{error}</pre>
       <p className="muted">Execute <code>npm run build:data</code> e recarregue a página.</p>
     </div>
   );
-  if (!value) return <div className="boot"><div className="boot-mark">字间</div><p className="muted">加载中…</p></div>;
+  if (!value) return <div className="boot"><div className="boot-mark">笔忆</div><p className="muted">加载中…</p></div>;
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

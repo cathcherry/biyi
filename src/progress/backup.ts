@@ -16,7 +16,7 @@ export async function exportZip(p: Progress): Promise<Blob> {
   }
   zip.file('progress.json', JSON.stringify(p));
   zip.file('manifest.json', JSON.stringify({
-    app: 'zijian', kind: 'full-backup', schema: SCHEMA_VERSION, exported: new Date().toISOString(),
+    app: 'biyi', kind: 'full-backup', schema: SCHEMA_VERSION, exported: new Date().toISOString(),
     counts: { characters: Object.keys(p.chars).length, items: Object.keys(p.items).length, questions: Object.keys(p.questions).length, media: mediaCount },
     note: 'Personal data. Restricted dictionary packages are not included.',
   }, null, 1));
@@ -29,7 +29,7 @@ export async function importZip(file: Blob): Promise<{ progress: Progress; media
   const prog = zip.file('progress.json');
   if (!manifest || !prog) throw new Error('ZIP sem manifest.json/progress.json');
   const m = JSON.parse(await manifest.async('string'));
-  if (m.app !== 'zijian') throw new Error('não é um backup do Zìjiān');
+  if (m.app !== 'biyi' && m.app !== 'zijian') throw new Error('não é um backup do Bǐyì'); // 'zijian' = backups made before the rename
   const progress = normalise(JSON.parse(await prog.async('string')));
   let media = 0;
   for (const f of Object.values(zip.files)) {

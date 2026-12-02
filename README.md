@@ -1,4 +1,4 @@
-# 字间 Zìjiān
+# 笔忆 Bǐyì
 
 Plataforma de treino de **escrita manual de memória** e de vocabulário chinês. Inclui currículos lado a lado (HSK 2.0 de 2012; HSK 3.0 em duas versões: o padrão oficial de 2021 com a lista de escrita obrigatória, e as listas de vocabulário do exame), um modo sem restrição, uma camada de conhecimento pessoal (我的词库, 快速添加, 疑问本, 词语辨析, 语法, 例句库) e um arquivo fotográfico da sua escrita.
 

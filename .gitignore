@@ -10,6 +10,8 @@ restricted/
 backups/
 *.backup.json
 zijian-backup-*.json
+biyi-backup-*.json
+biyi-completo-*.zip
 photos/
 screenshots-private/
 

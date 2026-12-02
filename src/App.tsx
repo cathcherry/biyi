@@ -113,13 +113,13 @@ export default function App() {
     <div className={`shell ${inSession ? 'focus-mode' : ''}`}>
       <aside className={`sidebar ${open ? 'open' : ''}`}>
         <a className="brand" href="#/" onClick={() => setOpen(false)}>
-          <span className="brand-mark han">字间</span>
-          <span className="brand-sub">Zìjiān</span>
+          <span className="brand-mark han">笔忆</span>
+          <span className="brand-sub">Bǐyì</span>
         </a>
         <button className="quick-add-btn" onClick={() => { setOpen(false); setQuick({ open: true }); }} title="⌘⇧A / Ctrl+Shift+A">
           <span aria-hidden="true">＋</span><span className="han">快速添加</span><span className="small">{lang === 'pt' ? 'adicionar' : 'quick add'}</span>
         </button>
-        <nav aria-label="Zìjiān">
+        <nav aria-label="Bǐyì">
           {NAV.map((g) => (
             <div key={g.zh} className="nav-group">
               <div className="nav-group-title"><span className="han">{g.zh}</span> <span>{g[lang]}</span></div>
@@ -159,7 +159,7 @@ function MeMenu() {
   const openQ = Object.values(progress.questions).filter((q) => q.status !== 'resolved').length;
   return (
     <div className="me-menu">
-      <h1 className="han">我的 · Zìjiān</h1>
+      <h1 className="han">我的 · Bǐyì</h1>
       {NAV.map((g) => (
         <section key={g.zh}>
           <h2><span className="han">{g.zh}</span> <small className="muted">{g[lang]}</small></h2>

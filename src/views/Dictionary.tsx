@@ -42,7 +42,7 @@ export default function Dictionary({ q: initial }: { q?: string }) {
   const importPkg = async (f: File) => {
     try {
       const p = JSON.parse(await f.text()) as RestrictedPackage;
-      if (p.package !== 'zijian-restricted-dictionary' || !Array.isArray(p.entries)) throw new Error(L('arquivo não é um pacote de dicionário do Zìjiān', 'not a Zìjiān dictionary package'));
+      if (!['biyi-restricted-dictionary', 'zijian-restricted-dictionary'].includes(p.package) || !Array.isArray(p.entries)) throw new Error(L('arquivo não é um pacote de dicionário do Bǐyì', 'not a Bǐyì dictionary package'));
       await saveRestricted(p);
       restrictedCache = (await loadRestricted()) || null; setPkg(restrictedCache);
       setMsg(L(`Pacote importado: ${p.entries.length} verbetes (${p.source.title}). Fica só neste navegador.`, `Package imported: ${p.entries.length} entries (${p.source.title}). Stored only in this browser.`));

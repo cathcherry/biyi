@@ -82,12 +82,12 @@ export default function Settings() {
 
         <h2>{L('Dados', 'Data')}</h2>
         <div className="row gap-s wrap">
-          <button className="btn primary" onClick={() => download(`zijian-backup-${new Date().toISOString().slice(0, 10)}.json`, exportBackup(progress))}>{L('Exportar backup', 'Export backup')}</button>
+          <button className="btn primary" onClick={() => download(`biyi-backup-${new Date().toISOString().slice(0, 10)}.json`, exportBackup(progress))}>{L('Exportar backup', 'Export backup')}</button>
           <button className="btn" onClick={() => file.current?.click()}>{L('Importar backup', 'Import backup')}</button>
           <input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => e.target.files?.[0] && importBackup(e.target.files[0])} />
           <button className="btn" onClick={() => listFile.current?.click()}>{L('Importar lista de vocabulário (HSK / TSV / TXT)', 'Import vocabulary list (HSK / TSV / TXT)')}</button>
           <input ref={listFile} type="file" accept=".txt,.tsv,.csv" hidden onChange={(e) => e.target.files?.[0] && importList(e.target.files[0])} />
-          <button className="btn" onClick={async () => { setMsg(L('Gerando ZIP…', 'Building ZIP…')); download(`zijian-completo-${new Date().toISOString().slice(0, 10)}.zip`, await exportZip(progress)); setMsg(L('Backup completo (com fotos) gerado.', 'Full backup (with photos) created.')); }}>{L('Backup completo (ZIP com fotos)', 'Full backup (ZIP with photos)')}</button>
+          <button className="btn" onClick={async () => { setMsg(L('Gerando ZIP…', 'Building ZIP…')); download(`biyi-completo-${new Date().toISOString().slice(0, 10)}.zip`, await exportZip(progress)); setMsg(L('Backup completo (com fotos) gerado.', 'Full backup (with photos) created.')); }}>{L('Backup completo (ZIP com fotos)', 'Full backup (ZIP with photos)')}</button>
           <button className="btn" onClick={() => zipFile.current?.click()}>{L('Restaurar ZIP', 'Restore ZIP')}</button>
           <input ref={zipFile} type="file" accept=".zip,application/zip" hidden onChange={async (e) => {
             const f = e.target.files?.[0]; if (!f) return;
@@ -95,8 +95,8 @@ export default function Settings() {
             catch (err: any) { setMsg(L('Erro ao restaurar: ', 'Restore error: ') + (err?.message || err)); }
             e.target.value = '';
           }} />
-          <button className="btn ghost" onClick={() => download('zijian-vocabulario.csv', toCSV(Object.values(progress.items).map((i) => ({ form: i.form, pinyin: i.py, gloss: i.gloss, kind: i.kind, provisional: i.provisional ? 'yes' : '', collections: (i.collections || []).join(' '), ...Object.fromEntries(Object.entries(i.k).map(([c, v]) => ['k_' + c, v])), added: new Date(i.added).toISOString() }))))}>CSV {L('vocabulário', 'vocabulary')}</button>
-          <button className="btn ghost" onClick={() => download('zijian-caracteres.csv', toCSV(Object.entries(progress.chars).map(([c, p]) => ({ char: c, diag: p.diag, attempts: p.n, fails: p.fails, correct_days: p.correctDays?.length || 0, interval_days: p.srs?.ivl, next_due: p.srs ? new Date(p.srs.due).toISOString() : '' }))))}>CSV {L('caracteres', 'characters')}</button>
+          <button className="btn ghost" onClick={() => download('biyi-vocabulario.csv', toCSV(Object.values(progress.items).map((i) => ({ form: i.form, pinyin: i.py, gloss: i.gloss, kind: i.kind, provisional: i.provisional ? 'yes' : '', collections: (i.collections || []).join(' '), ...Object.fromEntries(Object.entries(i.k).map(([c, v]) => ['k_' + c, v])), added: new Date(i.added).toISOString() }))))}>CSV {L('vocabulário', 'vocabulary')}</button>
+          <button className="btn ghost" onClick={() => download('biyi-caracteres.csv', toCSV(Object.entries(progress.chars).map(([c, p]) => ({ char: c, diag: p.diag, attempts: p.n, fails: p.fails, correct_days: p.correctDays?.length || 0, interval_days: p.srs?.ivl, next_due: p.srs ? new Date(p.srs.due).toISOString() : '' }))))}>CSV {L('caracteres', 'characters')}</button>
           <button className="btn danger" onClick={() => confirm(L('Apagar TODO o progresso? Exporte um backup antes.', 'Erase ALL progress? Export a backup first.')) && update((p) => ({ ...emptyProgress(), settings: p.settings, collections: p.collections }))}>{L('Apagar progresso', 'Erase progress')}</button>
         </div>
         {msg && <p>{msg}</p>}

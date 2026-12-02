@@ -26,7 +26,7 @@ export const SUGGESTED_GROUPS = [
 export interface Ctx { zh: string; tr?: string; src: string }
 export function attestedContexts(lx: ReturnType<typeof useApp>['lx'], p: Progress, w: string): Ctx[] {
   const out: Ctx[] = [];
-  for (const s of lx.sentences) if (s.zh.includes(w)) out.push({ zh: s.zh, tr: s.pt, src: 'Zìjiān 例句' });
+  for (const s of lx.sentences) if (s.zh.includes(w)) out.push({ zh: s.zh, tr: s.pt, src: 'Bǐyì 例句' });
   for (const t of [...lx.texts, ...p.userTexts]) for (const s of t.sentences) if (s.zh.includes(w)) out.push({ zh: s.zh, tr: s.pt, src: t.title });
   for (const e of Object.values(p.encounters)) if (e.sentence?.includes(w)) out.push({ zh: e.sentence, src: [e.sourceType, e.title].filter(Boolean).join(' · ') || 'encontro' });
   for (const s of Object.values(p.sentences)) if (s.zh.includes(w)) out.push({ zh: s.zh, tr: s.tr, src: s.source || 'meu 例句' });
@@ -413,7 +413,7 @@ function Grammar() {
             </div>
           ) : (
             <>
-              <h3 className="han">{g.pattern || L('(sem estrutura)', '(no pattern)')} {g.origin === 'zijian' && <span className="lv" title={L('Texto redigido pelo Zìjiān, não verificado em fonte — revise.', 'Written by Zìjiān, not source-verified — review it.')}>{L('redigido pelo app', 'app-authored')}</span>}</h3>
+              <h3 className="han">{g.pattern || L('(sem estrutura)', '(no pattern)')} {g.origin === 'zijian' && <span className="lv" title={L('Texto redigido pelo Bǐyì, não verificado em fonte — revise.', 'Written by Bǐyì, not source-verified — review it.')}>{L('redigido pelo app', 'app-authored')}</span>}</h3>
               {g.meaning && <p>{g.meaning}</p>}
               {g.register && <p className="small muted">{L('Registro: ', 'Register: ')}{g.register}</p>}
               {g.restrictions && <p className="small">{g.restrictions}</p>}
@@ -439,7 +439,7 @@ function SentenceBank() {
     const out: { id: string; zh: string; tr?: string; py?: string; src: string; own?: boolean }[] = [];
     for (const s of Object.values(progress.sentences)) out.push({ id: s.id, zh: s.zh, tr: s.tr, py: s.py, src: s.source || L('meu', 'mine'), own: true });
     for (const e of Object.values(progress.encounters)) if (e.sentence) out.push({ id: 'e' + e.id, zh: e.sentence, src: [e.sourceType, e.title].filter(Boolean).join(' · ') || L('encontro', 'encounter') });
-    for (const s of lx.sentences) out.push({ id: s.id, zh: s.zh, tr: s.pt, py: s.py, src: 'Zìjiān' });
+    for (const s of lx.sentences) out.push({ id: s.id, zh: s.zh, tr: s.pt, py: s.py, src: 'Bǐyì' });
     for (const t of lx.texts) t.sentences.forEach((s, i) => out.push({ id: t.id + i, zh: s.zh, tr: s.pt, py: s.py, src: t.title }));
     return out;
   }, [lx, progress.sentences, progress.encounters]);

@@ -2,7 +2,7 @@
 
 Personal-use copy supplied by the user; output stays in restricted/ (git-ignored) and is imported into the
 browser manually. The OCR is noisy (spaced Latin letters, wrong characters), so:
-  * only 【headword】 entries whose headword exactly matches a form in the Zìjiān lexicon are kept
+  * only 【headword】 entries whose headword exactly matches a form in the Bǐyì lexicon are kept
     (this validates the OCR of the headword); pinyin is taken from the lexicon, not from the OCR;
   * the sense text is kept as OCR text, lightly cleaned, and marked status "ocr-unverified".
 
@@ -73,12 +73,12 @@ def main(pdf, words_json, outdir):
                 seen[head] = rec
                 entries.append(rec)
     package = {
-        'package': 'zijian-restricted-dictionary', 'version': 1,
+        'package': 'biyi-restricted-dictionary', 'version': 1,
         'source': {
             'id': 'oxford-chinese-dictionary', 'title': 'The Oxford Chinese Dictionary (Chinese–English part)',
             'authors': 'Oxford University Press / FLTRP', 'publisher': 'Oxford University Press',
             'rights': '© Oxford University Press. Personal copy; private local use only — do not redistribute.',
-            'extraction': 'pdftotext over the scanned book’s OCR layer (ABBYY FineReader 12); headwords validated against the Zìjiān lexicon; sense text is raw OCR',
+            'extraction': 'pdftotext over the scanned book’s OCR layer (ABBYY FineReader 12); headwords validated against the Bǐyì lexicon; sense text is raw OCR',
         },
         'entries': entries,
     }

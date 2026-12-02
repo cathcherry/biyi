@@ -1,9 +1,9 @@
 {
-  "name": "zijian",
+  "name": "biyi",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "字间 Zìjiān — treino de escrita manual de caracteres chineses (HSK 1–5, expansível ao HSK 6)",
+  "description": "笔忆 Bǐyì — treino de escrita manual de caracteres chineses (HSK 1–5, expansível ao HSK 6)",
   "scripts": {
     "build:data": "node scripts/build-data.mjs",
     "dev": "vite",

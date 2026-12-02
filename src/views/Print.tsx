@@ -113,7 +113,7 @@ export default function Print({ preset }: { preset?: string[] }) {
 
       <div className="print-area">
         <div className="sheet">
-          <header className="sheet-head"><span className="han">字间 · {title.zh}</span><span>{L('Nome', 'Name')} ______ {L('Data', 'Date')} ______</span></header>
+          <header className="sheet-head"><span className="han">笔忆 · {title.zh}</span><span>{L('Nome', 'Name')} ______ {L('Data', 'Date')} ______</span></header>
 
           {sheet === 'practice' && items.map((it, i) => (
             <div key={i} className="prow">

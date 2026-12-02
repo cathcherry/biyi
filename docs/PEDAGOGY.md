@@ -1,6 +1,6 @@
-# Pedagogia: o que o Zìjiān faz e por quê
+# Pedagogia: o que o Bǐyì faz e por quê
 
-Zìjiān **não foi avaliado empiricamente**. Este documento liga cada mecanismo à pesquisa que o motiva e diz o que é suposição.
+Bǐyì **não foi avaliado empiricamente**. Este documento liga cada mecanismo à pesquisa que o motiva e diz o que é suposição.
 
 ## Referências e como cada uma foi traduzida em mecanismo
 
