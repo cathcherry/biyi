@@ -46,6 +46,10 @@ Testes da lógica pedagógica (repetição espaçada, estágios de domínio):
 npm test
 ```
 
+## Publicação (GitHub Pages)
+
+O workflow `.github/workflows/pages.yml` testa, gera e publica o site a cada push em `main`. Configuração única: **Settings → Pages → Source: GitHub Actions**. O site é estático: o progresso fica no navegador de cada aparelho (use backup/ZIP para levar de um para outro) e os dicionários restritos nunca entram no build — importe-os no navegador.
+
 ## Dicionário português–chinês privado (opcional)
 
 O dicionário Whitlam & Davies tem direitos reservados e **não** faz parte do repositório nem do site. Para usá-lo no seu computador:
