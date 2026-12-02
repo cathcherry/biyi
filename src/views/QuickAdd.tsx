@@ -44,7 +44,8 @@ export function mergeItem(p: Progress, it: PersonalItem): PersonalItem {
 
 export default function QuickAdd({ open, onClose, initial }: { open: boolean; onClose: () => void; initial?: string }) {
   const { L } = useApp();
-  const [tab, setTab] = useState<Tab>('one');
+  // a shared sentence/post opens the text tab; a single word opens the single-item form
+  const [tab, setTab] = useState<Tab>(initial && ([...initial].length > 8 || /[，。！？,.!?\s]/.test(initial.trim())) ? 'text' : 'one');
   return (
     <Modal open={open} onClose={onClose} title={L('快速添加 · Adicionar rápido', '快速添加 · Quick add')} wide>
       <div className="tabs" role="tablist">
@@ -54,7 +55,7 @@ export default function QuickAdd({ open, onClose, initial }: { open: boolean; on
       </div>
       {tab === 'one' && <One initial={initial} onDone={onClose} />}
       {tab === 'batch' && <Batch onDone={onClose} />}
-      {tab === 'text' && <TextCapture onDone={onClose} />}
+      {tab === 'text' && <TextCapture onDone={onClose} initial={initial} />}
     </Modal>
   );
 }
@@ -265,9 +266,9 @@ function Batch({ onDone }: { onDone: () => void }) {
   );
 }
 
-function TextCapture({ onDone }: { onDone: () => void }) {
+function TextCapture({ onDone, initial }: { onDone: () => void; initial?: string }) {
   const { lx, progress, update, L, lang } = useApp();
-  const [raw, setRaw] = useState('');
+  const [raw, setRaw] = useState(initial || '');
   const [tokens, setTokens] = useState<string[] | null>(null);
   const [sel, setSel] = useState<Set<string>>(new Set());
   const [src, setSrc] = useState<Partial<Encounter>>({});

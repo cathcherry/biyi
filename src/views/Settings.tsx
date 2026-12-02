@@ -76,6 +76,9 @@ export default function Settings() {
         <label className="inline"><input type="checkbox" checked={s.showPinyinInDictation} onChange={(e) => set('showPinyinInDictation', e.target.checked)} /> {L('Mostrar pinyin nos ditados', 'Show pinyin in dictation')}</label>
         <button className="btn" onClick={() => speak('保护环境是每个人的责任。', { rate: s.ttsRate, voice: s.ttsVoice })}>{L('Testar voz', 'Test voice')}</button>
 
+        <h2>{L('Uso offline e instalação', 'Offline use and installation')}</h2>
+        <OfflinePanel />
+
         <h2>{L('Interface', 'Interface')}</h2>
         <label>{L('Idioma de apoio', 'Support language')}<select value={s.lang} onChange={(e) => set('lang', e.target.value as S['lang'])}><option value="pt">Português</option><option value="en">English</option></select></label>
         <label>{L('Tema', 'Theme')}<select value={s.theme} onChange={(e) => set('theme', e.target.value as S['theme'])}><option value="auto">{L('Automático (sistema)', 'Automatic (system)')}</option><option value="light">{L('Claro (papel)', 'Light (paper)')}</option><option value="dark">{L('Escuro', 'Dark')}</option></select></label>
@@ -126,5 +129,37 @@ export default function Settings() {
         </ul>
       </section>
     </>
+  );
+}
+
+function OfflinePanel() {
+  const { lx, L } = useApp();
+  const [state, setState] = useState<{ done: number; failed: number; total: number; finished?: boolean } | null>(null);
+  const [usage, setUsage] = useState<string>('');
+  const sw = typeof navigator !== 'undefined' && 'serviceWorker' in navigator;
+  useEffect(() => { navigator.storage?.estimate?.().then((e) => setUsage(`${((e.usage || 0) / 1e6).toFixed(1)} MB / ${((e.quota || 0) / 1e9).toFixed(1)} GB`)).catch(() => {}); }, [state?.finished]);
+  const run = async () => {
+    const reg = await navigator.serviceWorker?.ready;
+    if (!reg?.active) { setState({ done: 0, failed: 1, total: 0, finished: true }); return; }
+    const files = ['chars', 'words', 'families', 'components', 'similar', 'sentences', 'texts', 'meta', 'curricula', 'productivity', 'cedict-lite', 'report'].map((f) => `./data/${f}.json`);
+    const strokes = [...new Set([...lx.chars.map((e) => e.c), ...Object.keys(lx.components)])].map((c) => `./strokes/${encodeURIComponent(c)}.json`);
+    const urls = [...files, ...strokes].map((u) => new URL(u, location.href).href);
+    const ch = new MessageChannel();
+    ch.port1.onmessage = (ev) => setState(ev.data);
+    reg.active.postMessage({ type: 'precache', urls }, [ch.port2]);
+    setState({ done: 0, failed: 0, total: urls.length });
+  };
+  return (
+    <div>
+      <p className="small">{L('Depois da primeira visita, o app abre sem internet. Para estudar offline qualquer caractere (ordem dos traços incluída), baixe os dados uma vez (~25 MB).', 'After the first visit the app opens offline. To study any character offline (stroke order included), download the data once (~25 MB).')}</p>
+      <p className="small">{L('Instalar no celular: Android/Chrome → menu ⋮ → “Instalar app” (depois ele aparece em “Compartilhar” para mandar textos direto ao 快速添加); iPhone/Safari → Compartilhar → “Adicionar à Tela de Início”.', 'Install on phone: Android/Chrome → ⋮ menu → “Install app” (it then appears in “Share” to send text straight to 快速添加); iPhone/Safari → Share → “Add to Home Screen”.')}</p>
+      {!sw ? <p className="warn small">{L('Este navegador não suporta uso offline.', 'This browser does not support offline use.')}</p> : (
+        <div className="row gap-s wrap">
+          <button className="btn" onClick={run} disabled={!!state && !state.finished}>{L('Baixar dados para uso offline', 'Download data for offline use')}</button>
+          {state && <span className="small" role="status">{state.total ? `${state.done}/${state.total}` : ''}{state.failed ? ` · ${state.failed} ${L('falhas', 'failed')}` : ''}{state.finished ? (state.total ? ' ✓' : L(' — o modo offline só funciona no site publicado (não no servidor de desenvolvimento).', ' — offline mode only works on the published site (not the dev server).')) : ''}</span>}
+          {usage && <span className="small muted">{L('Armazenamento usado: ', 'Storage used: ')}{usage}</span>}
+        </div>
+      )}
+    </div>
   );
 }

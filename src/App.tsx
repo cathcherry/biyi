@@ -65,7 +65,9 @@ export default function App() {
   const [open, setOpen] = useState(false);
   const [quick, setQuick] = useState<{ open: boolean; text?: string }>(() => {
     // shared text (e.g. ?text=… from a share action or bookmarklet) opens Quick Add directly
-    const t = new URLSearchParams(location.search).get('text');
+    // shared content (Android share sheet → installed app, or ?text=… links) opens Quick Add directly
+    const q = new URLSearchParams(location.search);
+    const t = [q.get('text'), q.get('title')].filter(Boolean).join(' ').trim();
     return { open: !!t, text: t || undefined };
   });
   useEffect(() => {
