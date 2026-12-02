@@ -11,6 +11,7 @@ import { COMPETENCIES, KSTATES, type VocabAttempt } from '../progress/knowledge'
 import { isHan } from '../data/store';
 import { speak } from '../audio/tts';
 import { PhotoCapture } from './Photos';
+import { Kbd, useHotkeys, useScrollTop } from '../components/hotkeys';
 
 export default function VocabSession() {
   const { progress, update, L } = useApp();
@@ -100,17 +101,26 @@ function TaskInner() {
   };
 
   const hint = (h: string) => !hints.includes(h) && setHints([...hints, h]);
+  const top = useScrollTop<HTMLDivElement>(s.idx);
+  useHotkeys({
+    space: () => !shown && setShown(true),
+    enter: () => (!shown ? setShown(true) : outcome && !(outcome === 'chars' && !badChars.length) ? submit() : undefined),
+    ...Object.fromEntries(OUTCOMES.map((o, k) => [String(k + 1), () => shown && setOutcome(o.id)])),
+    h: () => !shown && hint('py'),
+    p: () => shown && paper && (document.querySelector('.photo-capture button') as HTMLButtonElement | null)?.click(),
+    escape: () => go('vocab'),
+  });
   const comp = COMPETENCIES.find((c) => c.id === t.comp)!;
 
   return (
-    <div className="session">
+    <div className="session" ref={top}>
       <div className="session-bar">
         <button className="btn ghost" onClick={() => go('vocab')}>← {L('Pausar', 'Pause')}</button>
         <div className="progressline"><span style={{ width: `${(s.idx / s.tasks.length) * 100}%` }} /></div>
         <span className="muted small">{s.idx + 1} / {s.tasks.length}</span>
       </div>
       <div className="mode-label"><span className="han">{ex.zh}</span> · {ex[lang]} · <span className="muted">{L('competência', 'competency')}: {comp[lang]} ({KSTATES[it.k[t.comp] ?? 0][lang]})</span>{t.why === 'due' && <em> · {L('revisão agendada', 'scheduled review')}</em>}</div>
-      <section className="prompt-card">
+      {!shown && <section className="prompt-card">
         <div className="prompt">
           {ex.prompt === 'form' && <p className="visual-show han">{it.form}</p>}
           {ex.prompt === 'audio' && <div className="row gap-s"><SpeakButton text={it.form} label={L('Ouvir', 'Listen')} /><SpeakButton text={it.form} label={L('Devagar', 'Slow')} rate={progress.settings.ttsRate * 0.65} /></div>}
@@ -129,15 +139,17 @@ function TaskInner() {
             </div>
           )}
         </div>
-      </section>
+      </section>}
       {!shown ? (
         <div className="reveal-row">
           <p className="muted">{paper ? L('Escreva no papel e revele.', 'Write on paper, then reveal.') : L('Responda mentalmente (ou em voz alta) e revele.', 'Answer mentally (or aloud), then reveal.')}</p>
-          <button className="btn primary big" onClick={() => setShown(true)}>{L('Revelar', 'Reveal')}</button>
+          <button className="btn primary big" onClick={() => setShown(true)}>{L('Revelar', 'Reveal')} <Kbd k={L('espaço', 'space')} /></button>
         </div>
       ) : (
-        <section className="answer">
+        <section className="answer two-col">
           <div className="answer-main">
+            {cloze && ex.prompt === 'cloze' && <p className="han small">{cloze.zh}</p>}
+            {(ex.prompt === 'meaning' || ex.prompt === 'pinyin') && <p className="small muted">{L('Pergunta', 'Prompt')}: {safeGloss(gloss)}</p>}
             <div className="answer-word han">{[...it.form].map((c, i) => <CharLink key={i} c={c} />)}</div>
             <p className="py">{py} <SpeakButton text={it.form} /></p>
             <p className="tr">{gloss}</p>
@@ -145,8 +157,8 @@ function TaskInner() {
           </div>
           <div className="grade">
             <h3>{L('Resultado', 'Result')}</h3>
-            <div className="err-grid">{OUTCOMES.map((o) => (
-              <button key={o.id} className={`err ${outcome === o.id ? 'on' : ''} ${o.g >= 3 ? 'ok' : ''}`} aria-pressed={outcome === o.id} onClick={() => setOutcome(o.id)}><span className="han">{o.zh}</span><span>{o[lang]}</span></button>
+            <div className="err-grid compact">{OUTCOMES.map((o, k) => (
+              <button key={o.id} className={`err ${outcome === o.id ? 'on' : ''} ${o.g >= 3 ? 'ok' : ''}`} aria-pressed={outcome === o.id} onClick={() => setOutcome(o.id)}><Kbd k={String(k + 1)} /><span className="err-txt"><span className="han">{o.zh}</span><span>{o[lang]}</span></span></button>
             ))}</div>
             {outcome === 'lexical' && <label>{L('Qual palavra você usou?', 'Which word did you use?')}<input className="han" value={chose} onChange={(e) => setChose(e.target.value)} /></label>}
             {outcome === 'chars' && (
@@ -156,7 +168,7 @@ function TaskInner() {
               </div>
             )}
             {paper && <PhotoCapture onSaved={setPhoto} label={L('拍照记录 · fotografar a resposta', '拍照记录 · photograph the answer')} chars={chars} />}
-            <div className="row end"><button className="btn primary big" disabled={!outcome || (outcome === 'chars' && !badChars.length)} onClick={submit}>{L('Registrar e continuar', 'Save and continue')}</button></div>
+            <div className="submit-bar"><span className="small muted hk-help">1–{OUTCOMES.length} {L('resultado', 'result')} · P {L('foto', 'photo')} · ↵ {L('registrar', 'save')}</span><button className="btn primary big" disabled={!outcome || (outcome === 'chars' && !badChars.length)} onClick={submit}>{L('Registrar e continuar', 'Save and continue')} <Kbd k="↵" /></button></div>
           </div>
         </section>
       )}

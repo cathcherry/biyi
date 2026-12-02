@@ -597,3 +597,56 @@ mark { background: var(--accent-soft); color: inherit; }
 .tabs a.on { color: var(--ink); border-bottom-color: var(--accent); }
 .ocr-text { font-size: .88rem; line-height: 1.6; color: var(--ink-2); }
 .facts dd .lv { display: inline-block; margin: 0 .25rem .25rem 0; }
+
+/* ---------- no-scroll study layout + shortcuts ---------- */
+kbd.hk { display: inline-block; min-width: 1.35em; text-align: center; font: 600 .68rem/1.35 ui-monospace, SFMono-Regular, Menlo, monospace; border: 1px solid currentColor; border-bottom-width: 2px; border-radius: 3px; padding: 0 .25em; opacity: .65; margin: 0 .15em; vertical-align: .08em; }
+.hk-help { opacity: .85; }
+@media (hover: none) { .hk-help, kbd.hk { display: none; } }
+.session { scroll-margin-top: 0; }
+.session-bar { position: sticky; top: 0; z-index: 5; background: var(--paper); padding: .35rem 0; margin-bottom: .4rem; }
+.mode-label { margin-bottom: .35rem; }
+.prompt-card { min-height: 0; padding: 1.4rem 1.2rem; }
+.reveal-row { margin: .9rem 0; }
+.answer.two-col { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1.25rem; align-items: start; margin-top: .3rem; }
+.answer.two-col .answer-main { padding: .3rem 0 .6rem; }
+.answer.two-col .answer-word { font-size: clamp(2.2rem, 5vw, 3rem); }
+.answer.two-col .answer-glyph { grid-template-columns: auto minmax(0, 1fr); gap: 1rem; padding: .5rem 0; }
+.answer.two-col .answer-glyph p { margin: .2rem 0; }
+.answer.two-col .grade { border-top: 0; border-left: 2px solid var(--ink); padding: 0 0 0 1rem; margin: 0; }
+.answer.two-col .grade h3 { margin-top: 0; }
+.err-grid.compact { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem; }
+.err-grid.compact .err { flex-direction: row; align-items: center; gap: .35rem; padding: .3rem .45rem; font-size: .8rem; }
+.err-grid.compact .err .han { font-size: .85rem; margin-right: .3rem; }
+.err-txt { display: flex; flex-wrap: wrap; align-items: baseline; min-width: 0; }
+.err-grid.compact .err kbd.hk { opacity: .8; }
+.submit-bar { position: sticky; bottom: 0; display: flex; justify-content: space-between; align-items: center; gap: .6rem; background: var(--paper); padding: .5rem 0; border-top: 1px solid var(--line); margin-top: .5rem; }
+.answer.two-col .photo-capture { margin: .5rem 0; }
+.answer.two-col .err-details { grid-template-columns: 1fr; }
+.answer.two-col .err-details label { margin: .25rem 0; font-size: .85rem; }
+@media (max-width: 900px) {
+  .answer.two-col { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+  .answer.two-col .grade { border-left: 0; border-top: 2px solid var(--ink); padding: .5rem 0 0; }
+  .answer.two-col .answer-glyph { grid-template-columns: auto minmax(0, 1fr); justify-items: start; }
+  .answer.two-col .answer-glyph .glyph { width: 96px; height: 96px; }
+  .submit-bar { bottom: calc(52px + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 860px) { .session-bar { top: 3.2rem; } }
+
+.diag-card.compact { max-width: 980px; padding: 1rem 1.25rem; gap: .6rem; align-items: stretch; text-align: left; }
+.diag-top { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.diag-main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; align-items: center; }
+.diag-card.shown .diag-main { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+.diag-prompt { display: flex; flex-direction: column; align-items: center; gap: .3rem; text-align: center; }
+.diag-prompt p { margin: .1rem 0; }
+.diag-answer { display: flex; flex-direction: column; gap: .5rem; }
+.diag-card.compact .diag-reveal { justify-content: center; }
+.diag-card.compact .diag-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem; }
+.diag-card.compact .btn.diag { padding: .35rem .55rem; font-size: .82rem; }
+@media (max-width: 700px) { .diag-card.shown .diag-main { grid-template-columns: minmax(0, 1fr); } .diag-card.compact .diag-reveal .glyph { width: 80px; height: 80px; } }
+
+.diag-answer, .submit-bar { scroll-margin-bottom: 72px; }
+@media (max-width: 700px) {
+  .diag-card.compact { padding: .7rem .8rem; }
+  .diag-card.compact .box { width: 2.8rem; height: 2.8rem; font-size: 2rem; }
+  .diag-card.compact .btn.diag { font-size: .78rem; padding: .3rem .45rem; }
+}

@@ -8,6 +8,7 @@ import { Glyph } from '../components/Glyph';
 import { safeGloss } from './Session';
 import { candidateWords } from '../pedagogy/session';
 import { gloss } from '../data/store';
+import { Kbd, useHotkeys, useScrollTop } from '../components/hotkeys';
 import { levelLabel, levelsOf } from '../data/curriculum';
 
 export const DIAG_LEVELS = [
@@ -62,41 +63,63 @@ function RecallDiag({ level, batch }: { level: number; batch: number }) {
   const queue = useMemo(() => lx.chars.filter((e) => e.lv === level && progress.chars[e.c]?.diag === undefined).slice(0, batch).map((e) => e.c), [level, batch, round]);
   const [i, setI] = useState(0);
   const [shown, setShown] = useState(false);
+  const [last, setLast] = useState<string | null>(null);
   useEffect(() => setShown(false), [i]);
+  const card = useScrollTop<HTMLDivElement>(`${round}`);
+  // on small screens the rating buttons sit below the prompt: bring them into view on reveal
+  useEffect(() => { if (shown) document.querySelector('.diag-answer')?.scrollIntoView({ block: 'nearest' }); }, [shown]);
+  const done = !queue.length || i >= queue.length;
+  const c = queue[i];
+  const rate = (lvl: number) => { if (!c) return; setDiagnosis(c, lvl); setLast(c); setI(i + 1); };
+  useHotkeys({
+    space: () => (done ? undefined : shown ? undefined : setShown(true)),
+    enter: () => { if (!done && !shown) setShown(true); else if (i >= queue.length && queue.length) { setRound(round + 1); setI(0); } },
+    ...Object.fromEntries(DIAG_LEVELS.map((_, k) => [String(k + 1), () => shown && rate(k)])),
+    s: () => !done && setI(i + 1),
+    arrowright: () => !done && setI(i + 1),
+    arrowleft: () => i > 0 && setI(i - 1),
+    backspace: () => i > 0 && setI(i - 1),
+  });
   if (!queue.length) return <div className="empty">{L('Todos os caracteres deste nível já foram avaliados. Você pode reavaliá-los na lista rápida.', 'Every character in this level is assessed. You can re-rate them in the quick list.')}</div>;
   if (i >= queue.length) return (
     <div className="empty">
       <p>{L('Lote concluído e salvo.', 'Batch complete and saved.')}</p>
-      <button className="btn primary" onClick={() => { setRound(round + 1); setI(0); }}>{L('Próximo lote', 'Next batch')}</button>
+      <button className="btn primary" onClick={() => { setRound(round + 1); setI(0); }}>{L('Próximo lote', 'Next batch')} <Kbd k="↵" /></button>
     </div>
   );
-  const c = queue[i];
   const e = lx.byChar.get(c)!;
   const w = candidateWords(lx, c, [level, 7])[0];
-  const rate = (lvl: number) => { setDiagnosis(c, lvl); setI(i + 1); };
   return (
-    <div className="diag-card">
-      <div className="muted small">{i + 1} / {queue.length} · <LevelTag lv={e.lv} /></div>
-      <div className="diag-prompt">
-        {w && (
-          <div className="boxes han">{[...w.s].map((ch, k) => <span key={k} className={`box ${ch === c ? 'target' : ''}`}>{ch === c ? (shown ? ch : '') : ch}</span>)}</div>
-        )}
-        <p className="py">{w ? w.py : e.py[0]}</p>
-        <p className="gloss">{w ? safeGloss(w.en) : gloss(e, lang)}</p>
+    <div className={`diag-card compact ${shown ? 'shown' : ''}`} ref={card}>
+      <div className="diag-top muted small">
+        <span>{i + 1} / {queue.length} · <LevelTag lv={e.lv} /></span>
+        <span className="hk-help">{L('atalhos', 'shortcuts')}: <Kbd k="espaço" /> {L('revelar', 'reveal')} · <Kbd k="1" />–<Kbd k="6" /> {L('avaliar', 'rate')} · <Kbd k="S" /> {L('pular', 'skip')} · <Kbd k="←" /> {L('voltar', 'back')}</span>
       </div>
-      {!shown ? (
-        <button className="btn primary big" onClick={() => setShown(true)}>{L('Revelar', 'Reveal')}</button>
-      ) : (
-        <>
-          <div className="diag-reveal"><Glyph c={c} size={130} mode="roles" grid="tian" /><CharLink c={c} className="huge" /></div>
-          <div className="diag-buttons">
-            {DIAG_LEVELS.map((d, k) => (
-              <button key={k} className={`btn diag d${k}`} onClick={() => rate(k)}><span className="han">{d.zh}</span><span>{d[lang]}</span></button>
-            ))}
+      <div className="diag-main">
+        <div className="diag-prompt">
+          {w && (
+            <div className="boxes han">{[...w.s].map((ch, k) => <span key={k} className={`box ${ch === c ? 'target' : ''}`}>{ch === c ? (shown ? ch : '') : ch}</span>)}</div>
+          )}
+          <p className="py">{w ? w.py : e.py[0]}</p>
+          <p className="gloss">{w ? safeGloss(w.en) : gloss(e, lang)}</p>
+          {!shown && <button className="btn primary big" onClick={() => setShown(true)}>{L('Revelar', 'Reveal')} <Kbd k="espaço" /></button>}
+        </div>
+        {shown && (
+          <div className="diag-answer">
+            <div className="diag-reveal"><Glyph c={c} size={110} mode="roles" grid="tian" /><CharLink c={c} className="huge" /></div>
+            <div className="diag-buttons">
+              {DIAG_LEVELS.map((d, k) => (
+                <button key={k} className={`btn diag d${k}`} onClick={() => rate(k)}><span className="han"><Kbd k={String(k + 1)} /> {d.zh}</span><span>{d[lang]}</span></button>
+              ))}
+            </div>
           </div>
-        </>
-      )}
-      <button className="btn ghost small" onClick={() => setI(i + 1)}>{L('Pular', 'Skip')}</button>
+        )}
+      </div>
+      <div className="row gap-s">
+        {i > 0 && <button className="btn ghost small" onClick={() => setI(i - 1)}>← {L('Voltar', 'Back')}</button>}
+        <button className="btn ghost small" onClick={() => setI(i + 1)}>{L('Pular', 'Skip')} <Kbd k="S" /></button>
+        {last && <span className="small muted">{L('salvo: ', 'saved: ')}<span className="han">{last}</span></span>}
+      </div>
     </div>
   );
 }

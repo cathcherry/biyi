@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import { useApp } from '../progress/AppContext';
+import { ChoiceHotkeys } from '../components/hotkeys';
 import { CharLink, Empty, href, LevelPicker, LevelTag, PageHead, SpeakButton, StageTag, Tabs, useStartSession } from '../components/ui';
 import { Glyph, RoleLegend } from '../components/Glyph';
 import { gloss, wordsOf } from '../data/store';
@@ -198,7 +199,8 @@ function DiffExercise({ f }: { f: Family }) {
     else record(it.c, { mode: 'identify', word: it.w.s }, ['confused'], { conf: c });
   };
   return (
-    <div className="panel diff-ex">
+    <div className="panel diff-ex fam-diff">
+      <ChoiceHotkeys scope=".fam-diff" />
       <p className="muted">{L('Qual membro completa a palavra? (exercício de identificação; erros entram no seu registro de confusões)', 'Which member completes the word? (identification; mistakes are logged as confusions)')}</p>
       <div className="boxes han">{[...it.w.s].map((ch, i) => <span key={i} className={`box ${ch === it.c ? 'target' : ''}`}>{ch === it.c ? (picked ? ch : '') : ch}</span>)}</div>
       <p className="py">{it.w.py} · {it.w.en}</p>

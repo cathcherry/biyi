@@ -4,6 +4,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from '../progress/AppContext';
+import { ChoiceHotkeys } from '../components/hotkeys';
 import { CUR_LONG, CUR_SHORT } from '../data/curriculum';
 import type { CurriculumId } from '../data/types';
 import { CharLink, Empty, go, href, PageHead, SpeakButton, Tabs } from '../components/ui';
@@ -228,7 +229,8 @@ function ContextChoice({ c }: { c: Comparison }) {
   };
   const parts = it.zh.split(it.word);
   return (
-    <div className="panel diff-ex">
+    <div className="panel diff-ex ctx-choice">
+      <ChoiceHotkeys scope=".ctx-choice" />
       <p className="muted small">{L('Qual palavra o texto original usa? (Escolha antes de ver.)', 'Which word does the original text use? (Choose before seeing.)')} {k + 1}/{pool.length}</p>
       <p className="sentence han">{parts.map((p, i) => <span key={i}>{p}{i < parts.length - 1 && <span className="gap-word">{picked ? it.word : '＿＿'}</span>}</span>)}</p>
       {picked && it.tr && <p className="tr">{it.tr}</p>}

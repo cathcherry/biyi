@@ -2,6 +2,7 @@
 
 import { Fragment, useMemo, useState } from 'react';
 import { useApp } from '../progress/AppContext';
+import { ChoiceHotkeys } from '../components/hotkeys';
 import { CharLink, Empty, href, PageHead, Tabs, useStartSession } from '../components/ui';
 import { Glyph } from '../components/Glyph';
 import { gloss } from '../data/store';
@@ -108,7 +109,8 @@ function Identify({ chars }: { chars: string[] }) {
   if (k >= items.length) return <div className="panel"><p>{score}/{items.length}</p><button className="btn" onClick={() => { setK(0); setScore(0); }}>{L('Repetir', 'Again')}</button></div>;
   const it = items[k];
   return (
-    <div className="panel diff-ex">
+    <div className="panel diff-ex sim-ident">
+      <ChoiceHotkeys scope=".sim-ident" />
       <div className="boxes han">{[...it.w.s].map((ch, i) => <span key={i} className={`box ${ch === it.c ? 'target' : ''}`}>{ch === it.c ? (picked ? ch : '') : ch}</span>)}</div>
       <p className="py">{it.w.py} · {it.w.en}</p>
       <div className="choices">

@@ -12,6 +12,14 @@ import { gloss, homophoneCount, isHan, STRUCTURES, type Lexicon } from '../data/
 import type { WordEntry } from '../data/types';
 import { makeItem } from '../pedagogy/session';
 import { PhotoCapture } from './Photos';
+import { Kbd, useHotkeys, useScrollTop } from '../components/hotkeys';
+
+/** One key per self-assessment option: digits for successes, letters (left hand rows) for error types. */
+export const ERROR_KEYS: Record<ErrorId, string> = {
+  easy: '1', hard: '2', order: '3',
+  forgot: 'q', shape: 'w', forgotRadical: 'e', swapRadical: 'r', forgotPhonetic: 't', confused: 'y',
+  missingStroke: 'a', extraStroke: 's', wrongStroke: 'd', position: 'f',
+};
 
 export const MODE_LABEL: Record<string, { zh: string; pt: string; en: string }> = {
   meaning: { zh: '看意思写', pt: 'Recuperação por significado', en: 'Recall from meaning' },
@@ -88,16 +96,6 @@ function Runner({ s }: { s: SessionState }) {
     advance();
   };
 
-  // keyboard: space/enter reveals
-  useEffect(() => {
-    const h = (ev: KeyboardEvent) => {
-      if ((ev.target as HTMLElement)?.tagName === 'INPUT' || (ev.target as HTMLElement)?.tagName === 'TEXTAREA') return;
-      if (!revealed && (ev.key === ' ' || ev.key === 'Enter')) { ev.preventDefault(); setRevealed(true); }
-    };
-    window.addEventListener('keydown', h);
-    return () => window.removeEventListener('keydown', h);
-  }, [revealed]);
-
   const done = s.items.filter((x) => x.done).length;
   const label = MODE_LABEL[item.mode] || MODE_LABEL.meaning;
   // "correct" verdicts (easy/hard) are exclusive; error types can be combined (and with "wrong stroke order")
@@ -107,8 +105,19 @@ function Runner({ s }: { s: SessionState }) {
     return [...x.filter((y) => y !== 'easy' && y !== 'hard'), id];
   });
 
+  // keyboard: one hand on the pen, the other on the keys
+  const top = useScrollTop<HTMLDivElement>(s.idx);
+  useHotkeys({
+    space: () => (item.mode === 'intro' ? finishIntro() : !revealed && setRevealed(true)),
+    enter: () => (item.mode === 'intro' ? finishIntro() : !revealed ? setRevealed(true) : errors.length ? submit() : undefined),
+    ...Object.fromEntries(ERROR_TYPES.map((t) => [ERROR_KEYS[t.id], () => revealed && toggle(t.id)])),
+    o: () => revealed && setShowStrokes((x) => !x),
+    p: () => revealed && (document.querySelector('.photo-capture button') as HTMLButtonElement | null)?.click(),
+    escape: () => go(''),
+  });
+
   return (
-    <div className="session">
+    <div className="session" ref={top}>
       <div className="session-bar">
         <button className="btn ghost" onClick={() => go('')}>← {L('Pausar', 'Pause')}</button>
         <div className="progressline" aria-label="progress"><span style={{ width: `${(done / s.items.length) * 100}%` }} /></div>
@@ -116,28 +125,29 @@ function Runner({ s }: { s: SessionState }) {
       </div>
       <div className="mode-label"><span className="han">{label.zh}</span> · {label[lang]}{item.retry && <em> · {L('nova tentativa', 'retry')}</em>}</div>
 
-      <section className="prompt-card">
+      {!(revealed && item.mode !== 'intro') && <section className="prompt-card">
         {item.mode === 'intro' ? <Intro c={item.c} /> : <Prompt item={item} w={w} sentence={sentence} hints={hints} setHints={setHints} revealed={revealed} />}
-      </section>
+      </section>}
 
       {item.mode !== 'intro' && !revealed && (
         <div className="reveal-row">
           <p className="muted">{item.mode === 'components'
             ? L('Escreva no papel os componentes e depois o caractere completo.', 'Write the components on paper, then the full character.')
             : L('Escreva a resposta no papel. Depois revele.', 'Write the answer on paper, then reveal.')}</p>
-          <button className="btn primary big" onClick={() => setRevealed(true)}>{L('Revelar resposta', 'Reveal answer')} <kbd>␣</kbd></button>
+          <button className="btn primary big" onClick={() => setRevealed(true)}>{L('Revelar resposta', 'Reveal answer')} <Kbd k={L('espaço', 'space')} /></button>
         </div>
       )}
 
       {item.mode === 'intro' && (
         <div className="reveal-row">
           <p className="muted">{L('Estude a forma e a ordem dos traços; copie 2–3 vezes no papel. Ele voltará mais adiante, oculto.', 'Study the form and stroke order; copy it 2–3 times. It will come back later, hidden.')}</p>
-          <button className="btn primary big" onClick={finishIntro}>{L('Continuar', 'Continue')}</button>
+          <button className="btn primary big" onClick={finishIntro}>{L('Continuar', 'Continue')} <Kbd k={L('espaço', 'space')} /></button>
         </div>
       )}
 
       {item.mode !== 'intro' && revealed && (
-        <section className="answer">
+        <section className="answer two-col">
+          <div className="answer-left">
           <div className="answer-main">
             <div className="answer-word han">
               {[...answerText].map((ch, i) => (
@@ -150,24 +160,25 @@ function Runner({ s }: { s: SessionState }) {
             {!sentence && w && <p className="tr">{safeGloss(w.en)}</p>}
           </div>
           <div className="answer-glyph">
-            <Glyph c={item.c} size={180} mode="roles" grid="mi" />
+            <Glyph c={item.c} size={150} mode="roles" grid="mi" />
             <div>
               <div className="row gap-s"><CharLink c={item.c} className="big-link" /> <LevelTag lv={e.lv} /> <StageTag c={item.c} /></div>
               <p className="py">{e.py.join(' · ')}</p>
               <p>{gloss(e, lang)}</p>
               <Decomp c={item.c} />
               <RoleLegend L={L} />
-              <button className="btn ghost" onClick={() => setShowStrokes((x) => !x)}>{showStrokes ? L('Ocultar ordem dos traços', 'Hide stroke order') : L('Ordem dos traços', 'Stroke order')} ({e.sc})</button>
+              <button className="btn ghost small" onClick={() => setShowStrokes((x) => !x)}>{showStrokes ? L('Ocultar ordem dos traços', 'Hide stroke order') : L('Ordem dos traços', 'Stroke order')} ({e.sc}) <Kbd k="O" /></button>
             </div>
           </div>
-          {showStrokes && <div className="strokes-box"><StrokeAnimation c={item.c} size={200} /><StrokeFrames c={item.c} size={56} /></div>}
+          {showStrokes && <div className="strokes-box"><StrokeAnimation c={item.c} size={180} /><StrokeFrames c={item.c} size={48} /></div>}
+          </div>
 
           <div className="grade">
             <h3>{L('Como foi a sua escrita de', 'How did you write')} <span className="han accent">{item.c}</span>?</h3>
-            <div className="err-grid">
-              {ERROR_TYPES.map((t) => (
-                <button key={t.id} className={`err ${errors.includes(t.id) ? 'on' : ''} ${t.ok ? 'ok' : ''}`} onClick={() => toggle(t.id)}>
-                  <span className="han">{t.zh}</span><span>{t[lang]}</span>
+            <div className="err-grid compact">
+              {[...ERROR_TYPES.filter((t) => t.ok).reverse(), ...ERROR_TYPES.filter((t) => !t.ok)].map((t) => (
+                <button key={t.id} aria-pressed={errors.includes(t.id)} className={`err ${errors.includes(t.id) ? 'on' : ''} ${t.ok ? 'ok' : ''}`} onClick={() => toggle(t.id)}>
+                  <Kbd k={ERROR_KEYS[t.id].toUpperCase()} /><span className="err-txt"><span className="han">{t.zh}</span><span>{t[lang]}</span></span>
                 </button>
               ))}
             </div>
@@ -196,9 +207,10 @@ function Runner({ s }: { s: SessionState }) {
                 </div>
               </div>
             )}
-            <PhotoCapture label={L('拍照记录 · fotografar o que escrevi', '拍照记录 · photograph what I wrote')} chars={[item.c]} onSaved={setPhoto} />
-            <div className="row end">
-              <button className="btn primary big" disabled={!errors.length} onClick={submit}>{L('Registrar e continuar', 'Save and continue')}</button>
+            <PhotoCapture label={L('拍照记录 · fotografar (P)', '拍照记录 · photograph (P)')} chars={[item.c]} onSaved={setPhoto} />
+            <div className="submit-bar">
+              <span className="small muted hk-help">1 {L('fácil', 'easy')} · 2 {L('com esforço', 'with effort')} · Q–F {L('erros', 'errors')} · ↵ {L('registrar', 'save')}</span>
+              <button className="btn primary big" disabled={!errors.length} onClick={submit}>{L('Registrar e continuar', 'Save and continue')} <Kbd k="↵" /></button>
             </div>
           </div>
         </section>

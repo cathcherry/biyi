@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from '../progress/AppContext';
+import { Kbd, useHotkeys } from '../components/hotkeys';
 import { CharLink, Empty, LevelPicker, PageHead, SpeakButton, useStartSession } from '../components/ui';
 import { speak, stopSpeaking, chineseVoices, ttsAvailable } from '../audio/tts';
 import { buildCustomSession, dueChars, pickWord, problemChars } from '../pedagogy/session';
@@ -96,6 +97,13 @@ function Batch({ items, onExit }: { items: DItem[]; onExit: () => void }) {
   } });
   useEffect(() => { if (phase === 'play') play(i); return () => window.clearTimeout(timer.current); }, [i, phase]);
   useEffect(() => () => stopSpeaking(), []);
+  useHotkeys({
+    space: () => phase === 'play' && play(i),
+    s: () => phase === 'play' && play(i, rate * 0.65),
+    arrowright: () => { if (phase !== 'play') return; if (i + 1 < items.length) setI(i + 1); else { stopSpeaking(); setPhase('check'); } },
+    enter: () => { if (phase !== 'play') return; if (i + 1 < items.length) setI(i + 1); else { stopSpeaking(); setPhase('check'); } },
+    arrowleft: () => phase === 'play' && i > 0 && setI(i - 1),
+  });
 
   const allChars = useMemo(() => items.map((it) => [...it.text].filter((c) => isHan(c) && lx.byChar.has(c))), [items]);
 
@@ -129,6 +137,7 @@ function Batch({ items, onExit }: { items: DItem[]; onExit: () => void }) {
         <label className="inline">{L('pausa', 'pause')} <input type="number" min={2} max={60} value={pause} onChange={(e) => setPause(Number(e.target.value))} style={{ width: 56 }} />s</label>
       </div>
       <p className="muted small">{L('Numere as linhas no papel. As respostas só aparecem ao final.', 'Number your lines on paper. Answers appear only at the end.')}</p>
+      <p className="small muted hk-help"><Kbd k={L('espaço', 'space')} /> {L('repetir', 'repeat')} · <Kbd k="S" /> {L('devagar', 'slow')} · <Kbd k="→" />/<Kbd k="↵" /> {L('próximo', 'next')} · <Kbd k="←" /> {L('anterior', 'previous')}</p>
       <button className="btn ghost small" onClick={onExit}>{L('Cancelar', 'Cancel')}</button>
     </div>
   );
